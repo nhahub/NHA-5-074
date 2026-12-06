@@ -382,10 +382,4 @@ public class CheckoutPage extends BasePage {
     public boolean isCardBrandIconVisible() {
         return driver.findElements(cardBrandIconCss).size() > 0;
     }
-
-    public boolean isPaymentFormEmpty() {
-        return getCardNumberValue().isEmpty()
-                && waitForVisible(cvcCssAttr).getDomProperty("value").isEmpty()
-                && waitForVisible(nameOnCardCssAttr).getDomProperty("value").isEmpty();
-    }
 }

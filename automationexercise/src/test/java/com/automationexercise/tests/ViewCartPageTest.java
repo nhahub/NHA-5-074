@@ -9,7 +9,7 @@ import org.testng.annotations.Test;
 
 import java.util.List;
 
-/** Automated coverage for the Epic 3 cart scenarios from Epic3_Test_Cases_Updated.xlsx. */
+/** Automated coverage for Jira epic AE-3 (Cart &amp; Bag Management). EP3_TC146 is Jira test case TC-146. */
 public class ViewCartPageTest extends BaseTest {
     private ProductsPage products;
     private ViewCartPage cart;
@@ -22,131 +22,132 @@ public class ViewCartPageTest extends BaseTest {
         cart = new ViewCartPage(driver);
     }
 
-    @Test(priority = 1, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_01")
-    public void tc_ep3_01_addProductToCartFromProductsPageViaHover() {
+    @Test(priority = 1, groups = {"epic3", "cart", "positive"}, description = "EP3_TC146")
+    public void ep3_tc146_addProductToCartFromProductsPageViaHover() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
-        Assert.assertTrue(products.isAddedModalDisplayed(), "[TC_EP3_01] The Added confirmation modal should be displayed.");
-        Assert.assertEquals(products.getAddedModalTitle(), "Added!", "[TC_EP3_01] Modal title should be Added!.");
+        Assert.assertTrue(products.isCartModalVisible(), "[EP3_TC146] The Added confirmation modal should be displayed.");
+        Assert.assertEquals(products.getAddedModalTitle(), "Added!", "[EP3_TC146] Modal title should be Added!.");
     }
 
-    @Test(priority = 2, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_02")
-    public void tc_ep3_02_modalShowsViewCartAndContinueShopping() {
+    @Test(priority = 2, groups = {"epic3", "cart", "positive"}, description = "EP3_TC147")
+    public void ep3_tc147_modalShowsViewCartAndContinueShopping() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
-        Assert.assertTrue(products.isViewCartOptionDisplayed(), "[TC_EP3_02] View Cart option should be visible.");
-        Assert.assertTrue(products.isContinueShoppingOptionDisplayed(), "[TC_EP3_02] Continue Shopping option should be visible.");
+        Assert.assertTrue(products.isViewCartOptionDisplayed(), "[EP3_TC147] View Cart option should be visible.");
+        Assert.assertTrue(products.isContinueShoppingOptionDisplayed(), "[EP3_TC147] Continue Shopping option should be visible.");
     }
 
-    @Test(priority = 3, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_03")
-    public void tc_ep3_03_addToCartOverlayAppearsOnProductHover() {
+    @Test(priority = 3, groups = {"epic3", "cart", "positive"}, description = "EP3_TC148")
+    public void ep3_tc148_addToCartOverlayAppearsOnProductHover() {
         products.openProductsPage();
         products.hoverProduct("Blue Top");
-        Assert.assertTrue(products.isAddToCartOverlayVisible("Blue Top"), "[TC_EP3_03] Add to cart overlay should appear for Blue Top after hover.");
+        Assert.assertTrue(products.isAddToCartOverlayVisible("Blue Top"), "[EP3_TC148] Add to cart overlay should appear for Blue Top after hover.");
     }
 
-    @Test(priority = 4, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_05")
-    public void tc_ep3_05_addedProductHasDefaultQuantityOne() {
+    @Test(priority = 4, groups = {"epic3", "cart", "positive"}, description = "EP3_TC150")
+    public void ep3_tc150_addedProductHasDefaultQuantityOne() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
         cart.openCartPage();
-        Assert.assertTrue(cart.containsProduct("Blue Top"), "[TC_EP3_05] Blue Top should be present in the cart.");
-        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[TC_EP3_05] Product card add should add one unit by default.");
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC150] Blue Top should be present in the cart.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[EP3_TC150] Product card add should add one unit by default.");
     }
 
-    @Test(priority = 5, groups = {"epic3", "cart", "negative"}, description = "TC_EP3_06")
-    public void tc_ep3_06_viewProductDoesNotAddItToCart() {
+    @Test(priority = 5, groups = {"epic3", "cart", "negative"}, description = "EP3_TC151")
+    public void ep3_tc151_viewProductDoesNotAddItToCart() {
         products.openProductsPage();
-        products.openProductDetails("Blue Top");
+        products.openProductDetailsByName("Blue Top");
         cart.openCartPage();
-        Assert.assertFalse(cart.containsProduct("Blue Top"), "[TC_EP3_06] Opening product details alone must not add it to the cart.");
+        Assert.assertFalse(cart.containsProduct("Blue Top"), "[EP3_TC151] Opening product details alone must not add it to the cart.");
     }
 
-    @Test(priority = 6, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_11")
-    public void tc_ep3_11_continueShoppingClosesModalAndKeepsProductsPage() {
+    @Test(priority = 6, groups = {"epic3", "cart", "positive"}, description = "EP3_TC158, EP3_TC163")
+    public void ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickContinueShopping();
-        Assert.assertTrue(driver.getCurrentUrl().contains("/products"), "[TC_EP3_11] User should remain on the Products page.");
+        Assert.assertTrue(driver.getCurrentUrl().contains("/products"), "[EP3_TC158] User should remain on the Products page.");
         cart.openCartPage();
-        Assert.assertTrue(cart.containsProduct("Blue Top"), "[TC_EP3_11] Continuing shopping must not remove the added product.");
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC163] Continuing shopping must not remove the added product.");
     }
 
-    @Test(priority = 7, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_12")
-    public void tc_ep3_12_viewCartOpensCartWithAddedProduct() {
+    @Test(priority = 7, groups = {"epic3", "cart", "positive"}, description = "EP3_TC159")
+    public void ep3_tc159_viewCartOpensCartWithAddedProduct() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
-        Assert.assertTrue(driver.getCurrentUrl().contains("/view_cart"), "[TC_EP3_12] View Cart should navigate to /view_cart.");
-        Assert.assertTrue(cart.containsProduct("Blue Top"), "[TC_EP3_12] Cart should list Blue Top.");
+        Assert.assertTrue(driver.getCurrentUrl().contains("/view_cart"), "[EP3_TC159] View Cart should navigate to /view_cart.");
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC159] Cart should list Blue Top.");
     }
 
-    @Test(priority = 8, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_19")
-    public void tc_ep3_19_productDetailsQuantityDefaultsToOne() {
+    @Test(priority = 8, groups = {"epic3", "cart", "positive"}, description = "EP3_TC168")
+    public void ep3_tc168_productDetailsQuantityDefaultsToOne() {
         products.openProductsPage();
-        products.openProductDetails("Blue Top");
-        Assert.assertEquals(products.getDefaultQuantity(), "1", "[TC_EP3_19] Quantity field should default to 1.");
+        products.openProductDetailsByName("Blue Top");
+        Assert.assertEquals(products.getDefaultProductQuantity(), "1", "[EP3_TC168] Quantity field should default to 1.");
     }
 
-    @Test(priority = 9, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_20/21")
-    public void tc_ep3_20_21_addFourUnitsFromProductDetails() {
+    @Test(priority = 9, groups = {"epic3", "cart", "positive"}, description = "EP3_TC169, EP3_TC170")
+    public void ep3_tc169_tc170_addFourUnitsFromProductDetails() {
         products.openProductsPage();
-        products.openProductDetails("Blue Top");
-        products.setQuantity("4");
-        products.addCurrentDetailProductToCart();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("4");
+        products.clickAddToCartOnDetailsPage();
+        Assert.assertTrue(products.isCartModalVisible(), "[EP3_TC169] The Added confirmation modal should be displayed after adding 4 units.");
         products.clickViewCartInModal();
-        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "4", "[TC_EP3_20/21] Cart should show quantity 4.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "4", "[EP3_TC170] Cart should show quantity 4.");
     }
 
-    @Test(priority = 10, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_35/37")
-    public void tc_ep3_35_37_cartShowsColumnsAndCheckoutButton() {
+    @Test(priority = 10, groups = {"epic3", "cart", "positive"}, description = "EP3_TC187, EP3_TC189")
+    public void ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
         List<String> headers = cart.getColumnHeaders();
-        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Item")), "[TC_EP3_35] Item column should be displayed.");
-        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Description")), "[TC_EP3_35] Description column should be displayed.");
-        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Price")), "[TC_EP3_35] Price column should be displayed.");
-        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Quantity")), "[TC_EP3_35] Quantity column should be displayed.");
-        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Total")), "[TC_EP3_35] Total column should be displayed.");
-        Assert.assertTrue(cart.isCheckoutButtonDisplayed(), "[TC_EP3_37] Proceed To Checkout should be displayed for a non-empty cart.");
+        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Item")), "[EP3_TC187] Item column should be displayed.");
+        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Description")), "[EP3_TC187] Description column should be displayed.");
+        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Price")), "[EP3_TC187] Price column should be displayed.");
+        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Quantity")), "[EP3_TC187] Quantity column should be displayed.");
+        Assert.assertTrue(headers.stream().anyMatch(h -> h.equalsIgnoreCase("Total")), "[EP3_TC187] Total column should be displayed.");
+        Assert.assertTrue(cart.isCheckoutButtonDisplayed(), "[EP3_TC189] Proceed To Checkout should be displayed for a non-empty cart.");
     }
 
-    @Test(priority = 11, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_44")
-    public void tc_ep3_44_lineTotalEqualsUnitPriceTimesQuantity() {
+    @Test(priority = 11, groups = {"epic3", "cart", "positive"}, description = "EP3_TC198")
+    public void ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity() {
         products.openProductsPage();
-        products.openProductDetails("Blue Top");
-        products.setQuantity("3");
-        products.addCurrentDetailProductToCart();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("3");
+        products.clickAddToCartOnDetailsPage();
         products.clickViewCartInModal();
-        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "3", "[TC_EP3_44] Quantity should be 3.");
-        Assert.assertEquals(cart.getProductLineTotal("Blue Top"), "Rs. 1500", "[TC_EP3_44] Blue Top line total should be Rs. 1500 when unit price is Rs. 500 and quantity is 3.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "3", "[EP3_TC198] Quantity should be 3.");
+        Assert.assertEquals(cart.getProductLineTotal("Blue Top"), "Rs. 1500", "[EP3_TC198] Blue Top line total should be Rs. 1500 when unit price is Rs. 500 and quantity is 3.");
     }
 
-    @Test(priority = 12, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_52")
-    public void tc_ep3_52_removeProductUsingXButton() {
+    @Test(priority = 12, groups = {"epic3", "cart", "positive"}, description = "EP3_TC207, EP3_TC208")
+    public void ep3_tc207_tc208_removeProductUsingXButton() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
         cart.removeProduct("Blue Top");
-        Assert.assertFalse(cart.containsProduct("Blue Top"), "[TC_EP3_52] Blue Top row should be removed after clicking X.");
-        Assert.assertTrue(cart.isEmptyCartMessageDisplayed(), "[TC_EP3_52] Removing the only product should show the empty-cart message.");
+        Assert.assertFalse(cart.containsProduct("Blue Top"), "[EP3_TC207] Blue Top row should be removed after clicking X.");
+        Assert.assertTrue(cart.isEmptyCartMessageDisplayed(), "[EP3_TC208] Removing the last product should show the empty-cart message.");
     }
 
-    @Test(priority = 13, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_61/62/63")
-    public void tc_ep3_61_63_emptyCartMessageAndBuyProductsLink() {
+    @Test(priority = 13, groups = {"epic3", "cart", "positive"}, description = "EP3_TC216, EP3_TC217, EP3_TC218")
+    public void ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink() {
         cart.openCartPage();
-        Assert.assertTrue(cart.isEmptyCartMessageDisplayed(), "[TC_EP3_61] Empty cart message should be displayed.");
-        Assert.assertTrue(cart.getEmptyCartMessage().contains("Cart is empty!"), "[TC_EP3_61] Empty cart message should start with Cart is empty!.");
-        Assert.assertFalse(cart.isCartTableDisplayed(), "[TC_EP3_63] Cart table should not be displayed when the cart is empty.");
-        Assert.assertFalse(cart.isCheckoutButtonDisplayed(), "[TC_EP3_63] Checkout button should not be displayed when the cart is empty.");
+        Assert.assertTrue(cart.isEmptyCartMessageDisplayed(), "[EP3_TC216] Empty cart message should be displayed.");
+        Assert.assertTrue(cart.getEmptyCartMessage().contains("Cart is empty!"), "[EP3_TC216] Empty cart message should start with Cart is empty!.");
+        Assert.assertFalse(cart.isCartTableDisplayed(), "[EP3_TC218] Cart table should not be displayed when the cart is empty.");
+        Assert.assertFalse(cart.isCheckoutButtonDisplayed(), "[EP3_TC218] Checkout button should not be displayed when the cart is empty.");
         cart.clickBuyProductsLink();
-        Assert.assertTrue(driver.getCurrentUrl().contains("/products"), "[TC_EP3_62] Click here should navigate to the Products page.");
+        Assert.assertTrue(driver.getCurrentUrl().contains("/products"), "[EP3_TC217] Click here should navigate to the Products page.");
     }
 
-    @Test(priority = 14, groups = {"epic3", "cart", "positive"}, description = "TC_EP3_55")
-    public void tc_ep3_55_reAddProductAfterRemovingIt() {
+    @Test(priority = 14, groups = {"epic3", "cart", "positive"}, description = "EP3_TC209")
+    public void ep3_tc209_reAddProductAfterRemovingIt() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
@@ -154,7 +155,7 @@ public class ViewCartPageTest extends BaseTest {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         products.clickViewCartInModal();
-        Assert.assertTrue(cart.containsProduct("Blue Top"), "[TC_EP3_55] Blue Top should be available in cart after re-adding it.");
-        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[TC_EP3_55] Re-added Blue Top should have quantity 1.");
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC209] Blue Top should be available in cart after re-adding it.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[EP3_TC209] Re-added Blue Top should have quantity 1.");
     }
 }

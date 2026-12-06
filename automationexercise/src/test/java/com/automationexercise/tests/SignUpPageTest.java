@@ -15,23 +15,23 @@ public class SignUpPageTest extends BaseTest {
             "O'Test-Smith-User-Testing-Very-Long-Full-Name-Entry-To-Check-One-Hundred-Character-Limit-On-SignupXY";
 
     @Test(priority = 1, groups = {"epic1", "signup"})
-    public void tc001_verifyStartRegistrationNavigatesToAccountInfoForm() {
+    public void ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
-        signUpPage.startSignup(DEFAULT_NAME, "tc001_" + System.currentTimeMillis() + "@gmail.com");
+        signUpPage.startSignup(DEFAULT_NAME, "ep1_tc001_" + System.currentTimeMillis() + "@gmail.com");
 
         String actualResult = "onSignUpPage=" + signUpPage.isOnSignUpPage()
                 + "; accountInfoHeaderVisible=" + signUpPage.isEnterAccountInfoHeaderVisible();
         Assert.assertEquals(
                 actualResult,
                 "onSignUpPage=true; accountInfoHeaderVisible=true",
-                "[TC-001 | epic1 | signup] Actual navigation/form state did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC001 | epic1 | signup] Actual navigation/form state did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 2, groups = {"epic1", "signup"})
-    public void tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage() {
-        String uniqueEmail = "tc002_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage() {
+        String uniqueEmail = "ep1_tc002_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -43,12 +43,12 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualPrefilled,
                 expectedPrefilled,
-                "[TC-002 | epic1 | signup] Actual pre-filled Name and Email did not match expected."
+                "[EP1_TC002 | epic1 | signup] Actual pre-filled Name and Email did not match expected."
         );
     }
 
     @Test(priority = 3, groups = {"epic1", "signup"})
-    public void tc008_verifyAccountCreationWithAllValidMandatoryFields() {
+    public void ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, DEFAULT_EMAIL);
@@ -56,7 +56,7 @@ public class SignUpPageTest extends BaseTest {
         if (!signUpPage.isEnterAccountInfoHeaderVisible()) {
             String dupError = signUpPage.getEmailAlreadyExistError();
             if ("Email Address already exist!".equals(dupError)) {
-                Assert.assertTrue(true, "[TC-008 | epic1 | signup] Account '" + DEFAULT_EMAIL + "' already exists.");
+                Assert.assertTrue(true, "[EP1_TC008 | epic1 | signup] Account '" + DEFAULT_EMAIL + "' already exists.");
                 return;
             }
         }
@@ -71,13 +71,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-008 | epic1 | signup] Actual 'ACCOUNT CREATED!' visibility did not match expected (true)."
+                "[EP1_TC008 | epic1 | signup] Actual 'ACCOUNT CREATED!' visibility did not match expected (true)."
         );
     }
 
     @Test(priority = 4, groups = {"epic1", "signup"})
-    public void tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader() {
-        String uniqueEmail = "tc009_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader() {
+        String uniqueEmail = "ep1_tc009_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -100,12 +100,12 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isLoggedInAsVisible(DEFAULT_NAME),
                 true,
-                "[TC-009 | epic1 | signup] Actual 'Logged in as " + DEFAULT_NAME + "' header state after Continue did not match expected (true)."
+                "[EP1_TC009 | epic1 | signup] Actual 'Logged in as " + DEFAULT_NAME + "' header state after Continue did not match expected (true)."
         );
     }
 
     @Test(priority = 5, groups = {"epic1", "signup"})
-    public void tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty() {
+    public void ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
 
@@ -113,26 +113,26 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isOnSignUpPage(),
                 false,
-                "[TC-003 | epic1 | signup] Case A (blank Name) actual navigation state did not match expected (false)."
+                "[EP1_TC003 | epic1 | signup] Case A (blank Name) actual navigation state did not match expected (false)."
         );
 
         signUpPage.startSignup(DEFAULT_NAME, "");
         Assert.assertEquals(
                 signUpPage.isOnSignUpPage(),
                 false,
-                "[TC-003 | epic1 | signup] Case B (blank Email) actual navigation state did not match expected (false)."
+                "[EP1_TC003 | epic1 | signup] Case B (blank Email) actual navigation state did not match expected (false)."
         );
 
         signUpPage.startSignup("", "");
         Assert.assertEquals(
                 signUpPage.isOnSignUpPage(),
                 false,
-                "[TC-003 | epic1 | signup] Case C (both blank) actual navigation state did not match expected (false)."
+                "[EP1_TC003 | epic1 | signup] Case C (both blank) actual navigation state did not match expected (false)."
         );
     }
 
     @Test(priority = 6, groups = {"epic1", "signup"})
-    public void tc004_verifySignupBlockedWhenEmailMissingAtOrDomain() {
+    public void ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
 
@@ -140,19 +140,19 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isOnSignUpPage(),
                 false,
-                "[TC-004 | epic1 | signup] Actual navigation state for 'Test.gmail.com' did not match expected (false)."
+                "[EP1_TC004 | epic1 | signup] Actual navigation state for 'Test.gmail.com' did not match expected (false)."
         );
 
         signUpPage.startSignup(DEFAULT_NAME, "Test@");
         Assert.assertEquals(
                 signUpPage.isOnSignUpPage(),
                 false,
-                "[TC-004 | epic1 | signup] Actual navigation state for 'Test@' did not match expected (false)."
+                "[EP1_TC004 | epic1 | signup] Actual navigation state for 'Test@' did not match expected (false)."
         );
     }
 
     @Test(priority = 7, groups = {"epic1", "signup"})
-    public void tc005_verifySignupBlockedWhenEmailMissingComExtension() {
+    public void ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, "Test@gmail");
@@ -161,13 +161,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualNavigated,
                 false,
-                "[TC-005 | epic1 | signup] [BUG-001] The live site accepts 'Test@gmail' and navigates to account information. URL: " + driver.getCurrentUrl()
+                "[EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts 'Test@gmail' and navigates to account information. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 8, groups = {"epic1", "signup"})
-    public void tc006_verifySignupSucceedsWithOneCharacterName() {
-        String uniqueEmail = "tc006_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc006_verifySignupSucceedsWithOneCharacterName() {
+        String uniqueEmail = "ep1_tc006_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup("A", uniqueEmail);
@@ -177,13 +177,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 "onSignUpPage=true; prefilledName=A",
-                "[TC-006 | epic1 | signup] Actual 1-character Name result did not match expected."
+                "[EP1_TC006 | epic1 | signup] Actual 1-character Name result did not match expected."
         );
     }
 
     @Test(priority = 9, groups = {"epic1", "signup"})
-    public void tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen() {
-        String uniqueEmail = "tc007_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen() {
+        String uniqueEmail = "ep1_tc007_" + System.currentTimeMillis() + "@gmail.com";
 
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -198,13 +198,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-007 | epic1 | signup] Actual 100-character Name result did not match expected."
+                "[EP1_TC007 | epic1 | signup] Actual 100-character Name result did not match expected."
         );
     }
 
     @Test(priority = 10, groups = {"epic1", "signup"})
-    public void tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty() {
-        String uniqueEmail = "tc010_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty() {
+        String uniqueEmail = "ep1_tc010_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -219,13 +219,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 false,
-                "[TC-010 | epic1 | signup] Actual account creation state with blank Password did not match expected (false)."
+                "[EP1_TC010 | epic1 | signup] Actual account creation state with blank Password did not match expected (false)."
         );
     }
 
     @Test(priority = 11, groups = {"epic1", "signup"})
-    public void tc011_verifySignupAcceptsOneCharacterMinimumPassword() {
-        String uniqueEmail = "tc011_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword() {
+        String uniqueEmail = "ep1_tc011_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -239,13 +239,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-011 | epic1 | signup] Actual account creation state for 1-character password '1' did not match expected (true)."
+                "[EP1_TC011 | epic1 | signup] Actual account creation state for 1-character password '1' did not match expected (true)."
         );
     }
 
     @Test(priority = 12, groups = {"epic1", "signup"})
-    public void tc012_verifySignupAcceptsLeapYearDateOfBirth() {
-        String uniqueEmail = "tc012_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth() {
+        String uniqueEmail = "ep1_tc012_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -259,14 +259,14 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-012 | epic1 | signup] Actual account creation state for leap-year DOB 29-February-2000 did not match expected (true)."
+                "[EP1_TC012 | epic1 | signup] Actual account creation state for leap-year DOB 29-February-2000 did not match expected (true)."
         );
     }
 
     @Test(priority = 13, groups = {"epic1", "signup"})
-    public void tc013_verifySignupAccepts200CharAddressAnd15DigitMobile() {
+    public void ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile() {
         String address200 = "123 QA Automation Testing Boulevard, Building 45, Floor 6, Apartment 12B, District Seven, Near Main Central Technology Park Plaza, North Wing Entrance, Suite 890, Alexandria Governorate, Zipcode 21500";
-        String uniqueEmail = "tc013_" + System.currentTimeMillis() + "@gmail.com";
+        String uniqueEmail = "ep1_tc013_" + System.currentTimeMillis() + "@gmail.com";
 
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -281,13 +281,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-013 | epic1 | signup] Actual account creation state for 200-char Address and 15-digit Mobile did not match expected (true)."
+                "[EP1_TC013 | epic1 | signup] Actual account creation state for 200-char Address and 15-digit Mobile did not match expected (true)."
         );
     }
 
     @Test(priority = 14, groups = {"epic1", "signup"})
-    public void tc014_verifyZipcodeFieldAcceptsValidPostalCodeData() {
-        String uniqueEmail = "tc014_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData() {
+        String uniqueEmail = "ep1_tc014_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -301,13 +301,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-014 | epic1 | signup] Actual account creation state for valid Zipcode 'A90001' did not match expected (true)."
+                "[EP1_TC014 | epic1 | signup] Actual account creation state for valid Zipcode 'A90001' did not match expected (true)."
         );
     }
 
     @Test(priority = 15, groups = {"epic1", "signup"})
-    public void tc015_verifyMobileNumberFieldRejectsNonNumericCharacters() {
-        String uniqueEmail = "tc015_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters() {
+        String uniqueEmail = "ep1_tc015_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -321,13 +321,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 false,
-                "[TC-015 | epic1 | signup] The live site allows account creation with non-numeric Mobile 'PhoneABC@#'."
+                "[EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile 'PhoneABC@#'."
         );
     }
 
     @Test(priority = 16, groups = {"epic1", "signup"})
-    public void tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank() {
-        String uniqueEmail = "tc016_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank() {
+        String uniqueEmail = "ep1_tc016_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -341,13 +341,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-016 | epic1 | signup] Actual account creation state with optional Title and DOB blank did not match expected (true)."
+                "[EP1_TC016 | epic1 | signup] Actual account creation state with optional Title and DOB blank did not match expected (true)."
         );
     }
 
     @Test(priority = 17, groups = {"epic1", "signup"})
-    public void tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked() {
-        String uniqueEmail = "tc017_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked() {
+        String uniqueEmail = "ep1_tc017_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -366,13 +366,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 "checkboxesChecked=true; accountCreated=true",
-                "[TC-017 | epic1 | signup] Actual result with both checkboxes checked did not match expected."
+                "[EP1_TC017 | epic1 | signup] Actual result with both checkboxes checked did not match expected."
         );
     }
 
     @Test(priority = 18, groups = {"epic1", "signup"})
-    public void tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked() {
-        String uniqueEmail = "tc018_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked() {
+        String uniqueEmail = "ep1_tc018_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -391,13 +391,13 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 "checkboxesUnchecked=true; accountCreated=true",
-                "[TC-018 | epic1 | signup] Actual result with both checkboxes unchecked did not match expected."
+                "[EP1_TC018 | epic1 | signup] Actual result with both checkboxes unchecked did not match expected."
         );
     }
 
     @Test(priority = 19, groups = {"epic1", "signup"})
-    public void tc019_verifyIndependentSelectionAndTogglingOfCheckboxes() {
-        String uniqueEmail = "tc019_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes() {
+        String uniqueEmail = "ep1_tc019_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, uniqueEmail);
@@ -418,12 +418,12 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 "stateMatch=true; accountCreated=true",
-                "[TC-019 | epic1 | signup] Actual toggling and account creation result did not match expected."
+                "[EP1_TC019 | epic1 | signup] Actual toggling and account creation result did not match expected."
         );
     }
 
     @Test(priority = 20, groups = {"epic1", "signup"})
-    public void tc020_verifyErrorMessageWhenRegisteringWithExistingEmail() {
+    public void ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, DEFAULT_EMAIL);
@@ -434,12 +434,12 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualError,
                 expectedError,
-                "[TC-020 | epic1 | signup] Actual duplicate email error did not match expected for '" + DEFAULT_EMAIL + "'."
+                "[EP1_TC020 | epic1 | signup] Actual duplicate email error did not match expected for '" + DEFAULT_EMAIL + "'."
         );
     }
 
     @Test(priority = 21, groups = {"epic1", "signup"})
-    public void tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError() {
+    public void ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, DEFAULT_EMAIL);
@@ -451,12 +451,12 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-021 | epic1 | signup] Actual post-duplicate-error state did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC021 | epic1 | signup] Actual post-duplicate-error state did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 22, groups = {"epic1", "signup"})
-    public void tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming() {
+    public void ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
 
@@ -465,11 +465,11 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualCaseA,
                 "",
-                "[TC-022 | epic1 | signup] The live site does not report a duplicate for case-variant email 'Test@gmail.COM'."
+                "[EP1_TC022 | epic1 | signup] The live site does not report a duplicate for case-variant email 'Test@gmail.COM'."
         );
         Assert.assertTrue(
                 signUpPage.isEnterAccountInfoHeaderVisible(),
-                "[TC-022 | epic1 | signup] The live site should proceed to account information for case-variant email 'Test@gmail.COM'."
+                "[EP1_TC022 | epic1 | signup] The live site should proceed to account information for case-variant email 'Test@gmail.COM'."
         );
 
         signUpPage.openSignupLoginPage();
@@ -478,19 +478,19 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 actualCaseB,
                 "Email Address already exist!",
-                "[TC-022 | epic1 | signup] [BUG-004] Case B ('  Test@gmail.com  ') actual error did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC022 | epic1 | signup] [BUG-004] Case B ('  Test@gmail.com  ') actual error did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 23, groups = {"epic1", "signup"})
-    public void tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount() {
-        String reusableEmail = "tc038_" + System.currentTimeMillis() + "@gmail.com";
+    public void ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount() {
+        String reusableEmail = "ep1_tc038_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, reusableEmail);
 
         if (!signUpPage.isEnterAccountInfoHeaderVisible()) {
-            Assert.fail("[TC-038 | epic1 | signup] Could not start registration for email '"
+            Assert.fail("[EP1_TC038 | epic1 | signup] Could not start registration for email '"
                     + reusableEmail + "' (message: '" + signUpPage.getEmailAlreadyExistError() + "').");
         }
 
@@ -502,7 +502,7 @@ public class SignUpPageTest extends BaseTest {
         signUpPage.clickCreateAccount();
         Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                "[TC-038 | epic1 | signup] Initial account creation failed for '" + reusableEmail + "'."
+                "[EP1_TC038 | epic1 | signup] Initial account creation failed for '" + reusableEmail + "'."
         );
 
         signUpPage.clickContinue();
@@ -516,14 +516,14 @@ public class SignUpPageTest extends BaseTest {
         loginPage.clickDeleteAccount();
         Assert.assertTrue(
                 loginPage.isAccountDeletedVisible(),
-                "[TC-038 | epic1 | signup] Account deletion failed for '" + reusableEmail + "'."
+                "[EP1_TC038 | epic1 | signup] Account deletion failed for '" + reusableEmail + "'."
         );
         loginPage.clickContinueAfterDelete();
 
         signUpPage.openSignupLoginPage();
         signUpPage.startSignup(DEFAULT_NAME, reusableEmail);
         if (!signUpPage.isEnterAccountInfoHeaderVisible()) {
-            Assert.fail("[TC-038 | epic1 | signup] Deleted email could not be reused: '"
+            Assert.fail("[EP1_TC038 | epic1 | signup] Deleted email could not be reused: '"
                     + reusableEmail + "' (message: '" + signUpPage.getEmailAlreadyExistError() + "').");
         }
 
@@ -537,7 +537,7 @@ public class SignUpPageTest extends BaseTest {
         Assert.assertEquals(
                 signUpPage.isAccountCreatedVisible(),
                 true,
-                "[TC-038 | epic1 | signup] Actual account creation state for reused email '" + reusableEmail + "' did not match expected (true)."
+                "[EP1_TC038 | epic1 | signup] Actual account creation state for reused email '" + reusableEmail + "' did not match expected (true)."
         );
     }
 }

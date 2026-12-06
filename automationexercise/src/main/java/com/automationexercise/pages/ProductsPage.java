@@ -48,6 +48,8 @@ public class ProductsPage extends BasePage {
     private final By firstProductAddToCartCss = By.cssSelector(".features_items .product-image-wrapper .productinfo a.add-to-cart");
     private final By cartModalCss = By.id("cartModal");
     private final By cartModalMessageCss = By.cssSelector("#cartModal .modal-body p");
+    private final By cartModalTitleCss = By.cssSelector("#cartModal .modal-title");
+    private final By viewCartInModalCss = By.cssSelector("#cartModal a[href='/view_cart']");
     private final By continueShoppingButtonCss = By.cssSelector("#cartModal button.close-modal");
 
     private final By leftSidebarCss = By.cssSelector(".left-sidebar");
@@ -169,6 +171,19 @@ public class ProductsPage extends BasePage {
             String text = headings.get(0).getText().trim().replaceAll("\\s+", " ").toUpperCase();
             return text.contains(expectedUpper);
         });
+    }
+
+    private boolean isVisible(By locator) {
+        try {
+            return shortWait.until(ExpectedConditions.visibilityOfElementLocated(locator)).isDisplayed();
+        } catch (TimeoutException e) {
+            return false;
+        }
+    }
+
+    private String productCardXpath(String productName) {
+        return "//div[contains(@class,'features_items')]//div[contains(@class,'product-image-wrapper')]"
+                + "[.//div[contains(@class,'productinfo')]/p[normalize-space()='" + productName + "']]";
     }
 
     public void openProductsPage() {
@@ -363,6 +378,42 @@ public class ProductsPage extends BasePage {
     public void addFirstProductToCartFromList() {
         safeClick(firstProductAddToCartCss);
         waitForVisible(cartModalCss);
+    }
+
+    public void hoverProduct(String productName) {
+        WebElement card = waitForVisible(By.xpath(productCardXpath(productName)));
+        new Actions(driver).moveToElement(card).perform();
+    }
+
+    public boolean isAddToCartOverlayVisible(String productName) {
+        By overlayAddToCart = By.xpath(
+                "(" + productCardXpath(productName) + ")//div[contains(@class,'product-overlay')]//a[contains(@class,'add-to-cart')]"
+        );
+        return isVisible(overlayAddToCart);
+    }
+
+    public void addProductFromCard(String productName) {
+        By addToCart = By.xpath(
+                "(" + productCardXpath(productName) + ")//div[contains(@class,'productinfo')]//a[contains(@class,'add-to-cart')]"
+        );
+        safeClick(addToCart);
+        waitForVisible(cartModalCss);
+    }
+
+    public String getAddedModalTitle() {
+        return waitForVisible(cartModalTitleCss).getText().trim();
+    }
+
+    public boolean isViewCartOptionDisplayed() {
+        return isVisible(viewCartInModalCss);
+    }
+
+    public boolean isContinueShoppingOptionDisplayed() {
+        return isVisible(continueShoppingButtonCss);
+    }
+
+    public void clickViewCartInModal() {
+        clickAndEnsureUrlContains(viewCartInModalCss, "/view_cart");
     }
 
     public boolean isCartModalVisible() {

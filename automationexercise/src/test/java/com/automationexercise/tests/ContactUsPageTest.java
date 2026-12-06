@@ -14,6 +14,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
+import com.automationexercise.basetest.BaseTest;
 import com.automationexercise.pages.ContactUsPage;
 
 
@@ -53,7 +54,7 @@ public class ContactUsPageTest {
     @BeforeMethod
     public void openBrowser() {
         ChromeOptions options = new ChromeOptions();
-        options.addArguments("--window-size=1280,900");
+        options.addArguments("--window-size=1280,900", BaseTest.BLOCK_ADS);
         driver = new ChromeDriver(options);
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
         page = new ContactUsPage(driver);
@@ -67,20 +68,20 @@ public class ContactUsPageTest {
     // ---------- sheet "Test Cases" ----------
 
     @Test
-    public void ep5_01_headerLinkOpensContactUs() {
+    public void ep5_tc318_headerLinkOpensContactUs() {
         page.open(home);
         page.clickHeaderContactLink();
         assertTrue(page.headingVisible(), "GET IN TOUCH heading");
     }
 
     @Test
-    public void ep5_02_formShowsAllFields() {
+    public void ep5_tc319_formShowsAllFields() {
         page.open(contact);
         assertTrue(page.formComplete(), "name, email, subject, message, file, submit");
     }
 
     @Test
-    public void ep5_04_submitShowsConfirmDialog() {
+    public void ep5_tc321_submitShowsConfirmDialog() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -90,7 +91,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_05_submitShowsSuccessMessage() {
+    public void ep5_tc322_submitShowsSuccessMessage() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -101,7 +102,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_06_cancelDialogKeepsForm() {
+    public void ep5_tc323_cancelDialogKeepsForm() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -113,7 +114,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_07_specialCharactersInMessageRefused() {
+    public void ep5_tc324_specialCharactersInMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -127,14 +128,14 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_08_uploadedFileNameShown() {
+    public void ep5_tc326_uploadedFileNameShown() {
         page.open(contact);
         page.upload(new File(files, "sample.png").getAbsolutePath());
         assertTrue(page.uploadedFileName().contains("sample.png"), "file name shown");
     }
 
     @Test
-    public void ep5_09_submitWithAttachment() {
+    public void ep5_tc327_submitWithAttachment() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -146,7 +147,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_10_allowedFileTypesAccepted() {
+    public void ep5_tc328_allowedFileTypesAccepted() {
         for (String file : new String[]{"sample.png", "sample.jpg", "document.pdf", "notes.txt"}) {
             page.open(contact);
             page.fillName("Test User");
@@ -160,7 +161,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_11_oversizedFileRefused() {
+    public void ep5_tc329_oversizedFileRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -171,7 +172,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_12_submitWithoutAttachment() {
+    public void ep5_tc330_submitWithoutAttachment() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -182,7 +183,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_13_exeFileRefused() {
+    public void ep5_tc331_exeFileRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -193,7 +194,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_14_blankEmailBlocksSubmit() {
+    public void ep5_tc332_blankEmailBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.fillSubject("Inquiry");
@@ -203,7 +204,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_15_blankNameBlocksSubmit() {
+    public void ep5_tc333_blankNameBlocksSubmit() {
         page.open(contact);
         page.fillEmail("test@example.com");
         page.fillSubject("Inquiry");
@@ -212,7 +213,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_16_blankSubjectBlocksSubmit() {
+    public void ep5_tc334_blankSubjectBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -221,7 +222,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_17_blankMessageBlocksSubmit() {
+    public void ep5_tc335_blankMessageBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -230,7 +231,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_18_malformedEmailBlocksSubmit() {
+    public void ep5_tc336_malformedEmailBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test.@gmail");
@@ -241,21 +242,21 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_19_allBlankBlocksSubmit() {
+    public void ep5_tc337_allBlankBlocksSubmit() {
         page.open(contact);
         assertFalse(page.submit(), "all blank blocks submit");
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
     @Test
-    public void ep5_20_homeLinkLeavesContactPage() {
+    public void ep5_tc352_homeLinkLeavesContactPage() {
         page.open(contact);
         page.clickHomeNavLink();
         assertFalse(page.currentUrl().contains("contact_us"), "back on the home page");
     }
 
     @Test
-    public void ep5_21_homeButtonAfterSubmit() {
+    public void ep5_tc353_homeButtonAfterSubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -267,20 +268,20 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_22_subscriptionBoxOnHome() {
+    public void ep5_tc354_subscriptionBoxOnHome() {
         page.open(home);
         assertTrue(page.subscriptionVisible(), "SUBSCRIPTION box in footer");
     }
 
     @Test
-    public void ep5_23_subscribeFromHome() {
+    public void ep5_tc355_subscribeFromHome() {
         page.open(home);
         page.subscribe("subscriber_home@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from home footer");
     }
 
     @Test
-    public void ep5_24_duplicateSubscriptionRefused() {
+    public void ep5_tc356_duplicateSubscriptionRefused() {
         page.open(home);
         page.subscribe("subscriber_twice@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "first subscribe");
@@ -290,48 +291,48 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_25_subscriptionBoxOnCart() {
+    public void ep5_tc358_subscriptionBoxOnCart() {
         page.open(home + "/view_cart");
         assertTrue(page.subscriptionVisible(), "SUBSCRIPTION box in cart footer");
     }
 
     @Test
-    public void ep5_26_subscribeFromCart() {
+    public void ep5_tc359_subscribeFromCart() {
         page.open(home + "/view_cart");
         page.subscribe("subscriber_cart@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from cart footer");
     }
 
     @Test
-    public void ep5_27_blankSubscriptionEmailRefused() {
+    public void ep5_tc360_blankSubscriptionEmailRefused() {
         page.open(contact);
         page.subscribe("");
         assertTrue(page.subscribeResult().isEmpty(), "blank email refused");
     }
 
     @Test
-    public void ep5_28_malformedSubscriptionEmailRefused() {
+    public void ep5_tc361_malformedSubscriptionEmailRefused() {
         page.open(contact);
         page.subscribe("invalid-subscription-email");
         assertTrue(page.subscribeResult().isEmpty(), "malformed email refused");
     }
 
     @Test
-    public void ep5_29_subscribeFromContactPage() {
+    public void ep5_tc357_subscribeFromContactPage() {
         page.open(contact);
         page.subscribe("subscriber_contact@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from contact footer");
     }
 
     @Test
-    public void ep5_30_malformedSubscriptionEmailRefusedOnContactPage() {
+    public void ep5_tc362_malformedSubscriptionEmailRefusedOnContactPage() {
         page.open(contact);
         page.subscribe("invalid-subscription-email");
         assertTrue(page.subscribeResult().isEmpty(), "malformed email refused on contact page");
     }
 
     @Test
-    public void ep5_37_emailWithoutAtRefused() {
+    public void ep5_tc338_emailWithoutAtRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("testexample.com");
@@ -342,7 +343,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_38_emailWithoutDomainRefused() {
+    public void ep5_tc339_emailWithoutDomainRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("testuser@");
@@ -353,7 +354,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_39_doubleAtRefused() {
+    public void ep5_tc340_doubleAtRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@@example.com");
@@ -364,7 +365,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_40_digitsAndSymbolsInNameRefused() {
+    public void ep5_tc341_digitsAndSymbolsInNameRefused() {
         page.open(contact);
         page.fillName("Test 123 @#$%");
         page.fillEmail("test@example.com");
@@ -374,7 +375,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_41_oneCharacterNameAccepted() {
+    public void ep5_tc342_oneCharacterNameAccepted() {
         page.open(contact);
         page.fillName("A");
         page.fillEmail("test@example.com");
@@ -385,7 +386,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_42_longNameAccepted() {
+    public void ep5_tc343_longNameAccepted() {
         page.open(contact);
         StringBuilder text2 = new StringBuilder();
         for (int i = 0; i < 255; i++) {
@@ -400,7 +401,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_43_tooLongNameRefused() {
+    public void ep5_tc344_tooLongNameRefused() {
         page.open(contact);
         StringBuilder text3 = new StringBuilder();
         for (int i = 0; i < 1000; i++) {
@@ -414,7 +415,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_44_longSubjectAccepted() {
+    public void ep5_tc345_longSubjectAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -429,7 +430,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_45_oneCharacterMessageAccepted() {
+    public void ep5_tc346_oneCharacterMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -440,7 +441,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_46_longMessageAccepted() {
+    public void ep5_tc347_longMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -455,7 +456,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_47_tooLongMessageRefused() {
+    public void ep5_tc348_tooLongMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -469,7 +470,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_48_whitespaceOnlyMessageRefused() {
+    public void ep5_tc349_whitespaceOnlyMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -483,7 +484,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_49_whitespaceOnlyNameRefused() {
+    public void ep5_tc350_whitespaceOnlyNameRefused() {
         page.open(contact);
         StringBuilder text8 = new StringBuilder();
         for (int i = 0; i < 10; i++) {
@@ -497,7 +498,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_50_longestEmailAccepted() {
+    public void ep5_tc351_longestEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
         StringBuilder email = new StringBuilder();
@@ -517,7 +518,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_51_arabicTextAccepted() {
+    public void ep5_tc325_arabicTextAccepted() {
         page.open(contact);
         page.fillName("بركات احد");
         page.fillEmail("test@example.com");
@@ -530,7 +531,7 @@ public class ContactUsPageTest {
     // ---------- sheet "Extra Test Cases" ----------
 
     @Test
-    public void ep5_52_plusTagSubdomainEmailAccepted() {
+    public void ep5_tc429_plusTagSubdomainEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test+support@mail.example.co.uk");
@@ -541,7 +542,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_53_uppercaseEmailAccepted() {
+    public void ep5_tc430_uppercaseEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("TEST@EXAMPLE.COM");
@@ -552,7 +553,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_54_multiLineMessageAccepted() {
+    public void ep5_tc431_multiLineMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -563,7 +564,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_55_keyboardOnlySubmit() {
+    public void ep5_tc432_keyboardOnlySubmit() {
         page.open(contact);
         page.fillName("Test User");
         page.pressTab();
@@ -585,7 +586,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_56_spaceInsideEmailRefused() {
+    public void ep5_tc433_spaceInsideEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test user@example.com");
@@ -596,7 +597,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_57_emailWithoutTldRefused() {
+    public void ep5_tc434_emailWithoutTldRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example");
@@ -607,7 +608,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_58_domainStartingWithDotRefused() {
+    public void ep5_tc435_domainStartingWithDotRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@.com");
@@ -618,7 +619,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_59_whitespaceOnlySubjectRefused() {
+    public void ep5_tc436_whitespaceOnlySubjectRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -632,7 +633,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_60_whitespaceOnlyEmailRefused() {
+    public void ep5_tc437_whitespaceOnlyEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
         StringBuilder text10 = new StringBuilder();
@@ -647,7 +648,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_61_tooLongSubjectRefused() {
+    public void ep5_tc438_tooLongSubjectRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -661,7 +662,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_62_tooLongEmailRefused() {
+    public void ep5_tc439_tooLongEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
         StringBuilder text12 = new StringBuilder();
@@ -675,7 +676,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_63_paddedValuesAccepted() {
+    public void ep5_tc440_paddedValuesAccepted() {
         page.open(contact);
         page.fillName("  Test User  ");
         page.fillEmail("  test@example.com  ");
@@ -686,7 +687,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_64_htmlTagsTreatedAsText() {
+    public void ep5_tc441_htmlTagsTreatedAsText() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -697,7 +698,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_65_sqlTextTreatedAsText() {
+    public void ep5_tc442_sqlTextTreatedAsText() {
         page.open(contact);
         page.fillName("' OR '1'='1");
         page.fillEmail("test@example.com");
@@ -708,7 +709,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_66_emojiAccepted() {
+    public void ep5_tc443_emojiAccepted() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -719,7 +720,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_70_secondFileReplacesFirst() {
+    public void ep5_tc447_secondFileReplacesFirst() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -733,7 +734,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_71_emptyFileHandled() {
+    public void ep5_tc448_emptyFileHandled() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -745,7 +746,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_73_exeRenamedAsImageRefused() {
+    public void ep5_tc450_exeRenamedAsImageRefused() {
         page.open(contact);
         page.fillName("Test User");
         page.fillEmail("test@example.com");
@@ -756,7 +757,7 @@ public class ContactUsPageTest {
     }
 
     @Test
-    public void ep5_74_directUrlShowsForm() {
+    public void ep5_tc451_directUrlShowsForm() {
         page.open(contact);
         assertTrue(page.headingVisible(), "GET IN TOUCH heading");
         assertTrue(page.formComplete(), "form visible from the direct URL");

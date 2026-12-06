@@ -23,7 +23,7 @@ public class LogInPageTest extends BaseTest {
     @BeforeClass(alwaysRun = true)
     public void ensureTestAccountExists() {
         EdgeOptions options = new EdgeOptions();
-        options.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--window-size=1920,1080");
+        options.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--window-size=1920,1080", BLOCK_ADS);
         WebDriver setupDriver = new EdgeDriver(options);
         try {
             setupDriver.get(BASE_URL);
@@ -58,7 +58,7 @@ public class LogInPageTest extends BaseTest {
     }
 
     @Test(priority = 1, groups = {"epic1", "login"})
-    public void tc023_verifyLoginWithValidCredentialsAndHeaderUpdate() {
+    public void ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -76,12 +76,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-023 | epic1 | login] Actual login header state did not match expected (" + expectedResult + ") on URL: " + driver.getCurrentUrl()
+                "[EP1_TC023 | epic1 | login] Actual login header state did not match expected (" + expectedResult + ") on URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 2, groups = {"epic1", "login"})
-    public void tc024_verifyLoginIsCaseSensitiveForEmailAndPassword() {
+    public void ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
 
@@ -89,7 +89,7 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualInputType,
                 "password",
-                "[TC-024 | epic1 | login] Password field input type mismatch."
+                "[EP1_TC024 | epic1 | login] Password field input type mismatch."
         );
 
         loginPage.enterLoginEmail("Test@gmail.COM");
@@ -101,7 +101,7 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualUppercaseEmailResult,
                 expectedError,
-                "[TC-024 | epic1 | login] Actual error for uppercase email 'Test@gmail.COM' did not match expected."
+                "[EP1_TC024 | epic1 | login] Actual error for uppercase email 'Test@gmail.COM' did not match expected."
         );
 
         loginPage.login(VALID_EMAIL, VALID_PASSWORD.toLowerCase());
@@ -110,12 +110,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualLowercasePasswordResult,
                 expectedError,
-                "[TC-024 | epic1 | login] Actual error for mismatched password casing did not match expected."
+                "[EP1_TC024 | epic1 | login] Actual error for mismatched password casing did not match expected."
         );
     }
 
     @Test(priority = 3, groups = {"epic1", "login"})
-    public void tc025_verifyErrorForRegisteredEmailWithWrongPassword() {
+    public void ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, "WrongPassword999");
@@ -125,19 +125,19 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualError,
                 expectedError,
-                "[TC-025 | epic1 | login] Actual error message for wrong password did not match expected."
+                "[EP1_TC025 | epic1 | login] Actual error message for wrong password did not match expected."
         );
 
         boolean actualLoggedIn = loginPage.isLoggedInAsVisible(VALID_USERNAME);
         Assert.assertEquals(
                 actualLoggedIn,
                 false,
-                "[TC-025 | epic1 | login] Expected logged-in state to be false after wrong password, but user appeared logged in."
+                "[EP1_TC025 | epic1 | login] Expected logged-in state to be false after wrong password, but user appeared logged in."
         );
     }
 
     @Test(priority = 4, groups = {"epic1", "login"})
-    public void tc026_verifyIdenticalErrorForUnregisteredEmail() {
+    public void ep1_tc026_verifyIdenticalErrorForUnregisteredEmail() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login("unregistered.user999@gmail.com", "AnyPassword123");
@@ -147,19 +147,19 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualError,
                 expectedError,
-                "[TC-026 | epic1 | login] Actual error message for unregistered email did not match expected generic error."
+                "[EP1_TC026 | epic1 | login] Actual error message for unregistered email did not match expected generic error."
         );
 
         boolean actualLoggedIn = loginPage.isLoggedInAsVisible(VALID_USERNAME);
         Assert.assertEquals(
                 actualLoggedIn,
                 false,
-                "[TC-026 | epic1 | login] Expected logged-in state to be false for unregistered email."
+                "[EP1_TC026 | epic1 | login] Expected logged-in state to be false for unregistered email."
         );
     }
 
     @Test(priority = 5, groups = {"epic1", "login"})
-    public void tc027_verifySqlInjectionStringsAreSafelyRejected() {
+    public void ep1_tc027_verifySqlInjectionStringsAreSafelyRejected() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login("' OR '1'='1@gmail.com", "' OR '1'='1");
@@ -175,12 +175,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-027 | epic1 | login] Actual SQL injection security outcome did not match expected."
+                "[EP1_TC027 | epic1 | login] Actual SQL injection security outcome did not match expected."
         );
     }
 
     @Test(priority = 6, groups = {"epic1", "login"})
-    public void tc028_verifyBlankEmailAndPasswordBlocksLogin() {
+    public void ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login("", "");
@@ -191,12 +191,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-028 | epic1 | login] Actual blank-credentials behavior did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC028 | epic1 | login] Actual blank-credentials behavior did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 7, groups = {"epic1", "login"})
-    public void tc029_verifyValidEmailWithBlankPasswordBlocksLogin() {
+    public void ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, "");
@@ -207,12 +207,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-029 | epic1 | login] Actual blank-password behavior did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC029 | epic1 | login] Actual blank-password behavior did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 8, groups = {"epic1", "login"})
-    public void tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected() {
+    public void ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
 
@@ -221,7 +221,7 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualCaseA,
                 "stayedOnLogin=true; loggedIn=false",
-                "[TC-030 | epic1 | login] Case A (blank email + password) actual result did not match expected."
+                "[EP1_TC030 | epic1 | login] Case A (blank email + password) actual result did not match expected."
         );
 
         loginPage.login("     ", "     ");
@@ -229,12 +229,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualCaseB,
                 "stayedOnLogin=true; loggedIn=false",
-                "[TC-030 | epic1 | login] Case B (whitespace-only inputs) actual result did not match expected."
+                "[EP1_TC030 | epic1 | login] Case B (whitespace-only inputs) actual result did not match expected."
         );
     }
 
     @Test(priority = 9, groups = {"epic1", "login"})
-    public void tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation() {
+    public void ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -249,13 +249,13 @@ public class LogInPageTest extends BaseTest {
             Assert.assertEquals(
                     actualResult,
                     expectedResult,
-                    "[TC-031 | epic1 | login] Actual session header on route '" + route + "' did not match expected."
+                    "[EP1_TC031 | epic1 | login] Actual session header on route '" + route + "' did not match expected."
             );
         }
     }
 
     @Test(priority = 10, groups = {"epic1", "login"})
-    public void tc032_verifySessionRemainsIntactAfterPageReload() {
+    public void ep1_tc032_verifySessionRemainsIntactAfterPageReload() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -265,12 +265,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualLoggedIn,
                 true,
-                "[TC-032 | epic1 | login] Actual logged-in state after page reload did not match expected (true)."
+                "[EP1_TC032 | epic1 | login] Actual logged-in state after page reload did not match expected (true)."
         );
     }
 
     @Test(priority = 11, groups = {"epic1", "login"})
-    public void tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab() {
+    public void ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -286,12 +286,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualLoggedInInNewTab,
                 true,
-                "[TC-033 | epic1 | login] Actual session state in new browser tab did not match expected (true)."
+                "[EP1_TC033 | epic1 | login] Actual session state in new browser tab did not match expected (true)."
         );
     }
 
     @Test(priority = 12, groups = {"epic1", "login"})
-    public void tc034_verifyLogoutRedirectsToLoginAndResetsHeader() {
+    public void ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -305,12 +305,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualResult,
                 expectedResult,
-                "[TC-034 | epic1 | login] Actual post-logout state did not match expected. URL: " + driver.getCurrentUrl()
+                "[EP1_TC034 | epic1 | login] Actual post-logout state did not match expected. URL: " + driver.getCurrentUrl()
         );
     }
 
     @Test(priority = 13, groups = {"epic1", "login"})
-    public void tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession() {
+    public void ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -330,7 +330,7 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualTab1Result,
                 "signupLoginVisible=true; loggedIn=false",
-                "[TC-035 | epic1 | login] Actual Tab 1 state after Back + refresh did not match expected."
+                "[EP1_TC035 | epic1 | login] Actual Tab 1 state after Back + refresh did not match expected."
         );
 
         driver.switchTo().window(secondTab);
@@ -347,12 +347,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualTab2Result,
                 "signupLoginVisible=true; loggedIn=false",
-                "[TC-035 | epic1 | login] Actual Tab 2 state after refresh did not match expected."
+                "[EP1_TC035 | epic1 | login] Actual Tab 2 state after refresh did not match expected."
         );
     }
 
     @Test(priority = 14, groups = {"epic1", "login"})
-    public void tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest() {
+    public void ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -362,7 +362,7 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualDeletedHeader,
                 true,
-                "[TC-036 | epic1 | login] Actual 'ACCOUNT DELETED!' visibility did not match expected (true)."
+                "[EP1_TC036 | epic1 | login] Actual 'ACCOUNT DELETED!' visibility did not match expected (true)."
         );
 
         loginPage.clickContinueAfterDelete();
@@ -370,12 +370,12 @@ public class LogInPageTest extends BaseTest {
         Assert.assertEquals(
                 actualGuestHeader,
                 true,
-                "[TC-036 | epic1 | login] Actual guest header ('Signup / Login') after Continue did not match expected (true)."
+                "[EP1_TC036 | epic1 | login] Actual guest header ('Signup / Login') after Continue did not match expected (true)."
         );
     }
 
-    @Test(priority = 15, dependsOnMethods = "tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest", groups = {"epic1", "login"})
-    public void tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn() {
+    @Test(priority = 15, dependsOnMethods = "ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest", groups = {"epic1", "login"})
+    public void ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
         loginPage.login(VALID_EMAIL, VALID_PASSWORD);
@@ -383,6 +383,6 @@ public class LogInPageTest extends BaseTest {
         String errorMsg = loginPage.getInvalidLoginErrorMessage();
         String actualResult = "error=" + errorMsg;
         String expectedResult = "error=Your email or password is incorrect!";
-        Assert.assertEquals(actualResult, expectedResult, "[TC-037 | epic1 | login] Mismatch: " + errorMsg);
+        Assert.assertEquals(actualResult, expectedResult, "[EP1_TC037 | epic1 | login] Mismatch: " + errorMsg);
     }
 }

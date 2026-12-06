@@ -5,6 +5,7 @@ import org.openqa.selenium.Keys;
 import org.openqa.selenium.NoAlertPresentException;
 import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.interactions.Actions;
 
 /** The Contact Us page plus the footer subscription box that every page shares. */
 public class ContactUsPage {
@@ -84,7 +85,7 @@ public class ContactUsPage {
 
     public String focusedFieldName() { return String.valueOf(driver.switchTo().activeElement().getAttribute("name")); }
 
-    public void pressTab() { driver.switchTo().activeElement().sendKeys(Keys.TAB); }
+    public void pressTab() { new Actions(driver).sendKeys(Keys.TAB).perform(); }
 
-    public void pressEnter() { driver.switchTo().activeElement().sendKeys(Keys.ENTER); }
+    public void pressEnter() { new Actions(driver).sendKeys(Keys.ENTER).perform(); }
 }
