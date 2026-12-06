@@ -1,4 +1,5 @@
 name: Maven Selenium TestNG CI
+run-name: ${{ inputs.run_name != '' && inputs.run_name || (inputs.test_class != '' && format('Test Run - {0}', inputs.test_class) || format('Full Test Suite ({0})', github.event_name)) }}
 
 on:
   schedule:
@@ -11,6 +12,11 @@ on:
     inputs:
       test_class:
         description: "Test class to run (e.g. LogInPageTest). Leave empty to run all classes."
+        required: false
+        default: ""
+        type: string
+      run_name:
+        description: "Custom CI run title (optional)."
         required: false
         default: ""
         type: string
