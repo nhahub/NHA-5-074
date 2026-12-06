@@ -15,7 +15,7 @@ public class ProductsPageTest extends BaseTest {
     private static final String SEARCH_TSHIRT = "Tshirt";
     private static final String SEARCH_DRESS = "Dress";
 
-    @Test(priority = 1, groups = {"epic2", "products"})
+    @Test(priority = 1, groups = {"epic2", "products"}, description = "EP2_TC039 Access All Products Page from Header")
     public void ep2_tc039_accessAllProductsPageFromHeader() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -30,7 +30,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 2, groups = {"epic2", "products"})
+    @Test(priority = 2, groups = {"epic2", "products"}, description = "EP2_TC040 Verify Product Card Elements on All Products Page")
     public void ep2_tc040_verifyProductCardElementsOnAllProductsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -42,7 +42,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 3, groups = {"epic2", "products"})
+    @Test(priority = 3, groups = {"epic2", "products"}, description = "EP2_TC045 Open Product Details Page from All Products Page")
     public void ep2_tc045_openProductDetailsPageFromAllProductsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -54,7 +54,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 4, groups = {"epic2", "products"})
+    @Test(priority = 4, groups = {"epic2", "products"}, description = "EP2_TC046 Verify Product Information")
     public void ep2_tc046_verifyProductInformationOnDetailsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -75,7 +75,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 5, groups = {"epic2", "products"})
+    @Test(priority = 5, groups = {"epic2", "products"}, description = "EP2_TC047 Verify Product Image on Details Page")
     public void ep2_tc047_verifyProductImageOnDetailsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -87,7 +87,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 6, groups = {"epic2", "products"})
+    @Test(priority = 6, groups = {"epic2", "products"}, description = "EP2_TC050 Search Product by Full Name")
     public void ep2_tc050_searchProductByFullName() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -103,7 +103,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 7, groups = {"epic2", "products"})
+    @Test(priority = 7, groups = {"epic2", "products"}, description = "EP2_TC051 Search Product by Partial Keyword")
     public void ep2_tc051_searchProductByPartialKeyword() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -120,7 +120,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 8, groups = {"epic2", "products"})
+    @Test(priority = 8, groups = {"epic2", "products"}, description = "EP2_TC052 Open Product Details from Search Results")
     public void ep2_tc052_openProductDetailsFromSearchResults() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -138,7 +138,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 9, groups = {"epic2", "products"})
+    @Test(priority = 9, groups = {"epic2", "products"}, description = "EP2_TC053 Perform Consecutive Searches with Different Keywords")
     public void ep2_tc053_performConsecutiveSearchesWithDifferentKeywords() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -156,7 +156,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 10, groups = {"epic2", "products"})
+    @Test(priority = 10, groups = {"epic2", "products"}, description = "EP2_TC057 Verify Results Match Keyword 'Tshirt'")
     public void ep2_tc057_verifyResultsMatchKeywordTshirt() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -173,7 +173,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 11, groups = {"epic2", "products"})
+    @Test(priority = 11, groups = {"epic2", "products"}, description = "EP2_TC067 Verify Category Sidebar Lists Women, Men and Kids")
     public void ep2_tc067_verifyCategorySidebarListsWomenMenAndKids() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -185,7 +185,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 12, groups = {"epic2", "products"})
+    @Test(priority = 12, groups = {"epic2", "products"}, description = "EP2_TC068 Expand Women Category")
     public void ep2_tc068_expandWomenCategory() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -199,7 +199,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 13, groups = {"epic2", "products"})
+    @Test(priority = 13, groups = {"epic2", "products"}, description = "EP2_TC071 Expand Categories from the All Products Page")
     public void ep2_tc071_expandCategoriesFromAllProductsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -227,7 +227,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 14, groups = {"epic2", "products"})
+    @Test(priority = 14, groups = {"epic2", "products"}, description = "EP2_TC075 Filter Products by Women > Tops")
     public void ep2_tc075_filterProductsByWomenTops() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -243,7 +243,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 15, groups = {"epic2", "products"})
+    @Test(priority = 15, groups = {"epic2", "products"}, description = "EP2_TC076 Filter Products by Men > Jeans")
     public void ep2_tc076_filterProductsByMenJeans() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -259,7 +259,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 16, groups = {"epic2", "products"})
+    @Test(priority = 16, groups = {"epic2", "products"}, description = "EP2_TC082 Verify Breadcrumb on Sub-Category Page")
     public void ep2_tc082_verifyBreadcrumbOnSubCategoryPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -276,7 +276,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 17, groups = {"epic2", "products"})
+    @Test(priority = 17, groups = {"epic2", "products"}, description = "EP2_TC086 Verify Brand Names in Brands Sidebar")
     public void ep2_tc086_verifyBrandNamesInBrandsSidebar() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -292,7 +292,7 @@ public class ProductsPageTest extends BaseTest {
         }
     }
 
-    @Test(priority = 18, groups = {"epic2", "products"})
+    @Test(priority = 18, groups = {"epic2", "products"}, description = "EP2_TC090 Filter Products by Brand Polo")
     public void ep2_tc090_filterProductsByBrandPolo() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -308,7 +308,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 19, groups = {"epic2", "products"})
+    @Test(priority = 19, groups = {"epic2", "products"}, description = "EP2_TC091 Switch from Polo to H&M Brand")
     public void ep2_tc091_switchFromPoloToHmBrand() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -325,7 +325,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 20, groups = {"epic2", "products"})
+    @Test(priority = 20, groups = {"epic2", "products"}, description = "EP2_TC096 Verify Brand on Product Details Matches Selected Brand")
     public void ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -338,7 +338,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 22, groups = {"epic2", "products"})
+    @Test(priority = 22, groups = {"epic2", "products"}, description = "EP2_TC108 Add a Product to Cart from All Products Page")
     public void ep2_tc108_addProductToCartFromAllProductsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -355,7 +355,7 @@ public class ProductsPageTest extends BaseTest {
         productsPage.clickContinueShopping();
     }
 
-    @Test(priority = 23, groups = {"epic2", "products"})
+    @Test(priority = 23, groups = {"epic2", "products"}, description = "EP2_TC110 Continue Shopping After Adding a Product")
     public void ep2_tc110_continueShoppingAfterAddingProductFromList() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -368,7 +368,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 24, groups = {"epic2", "products"})
+    @Test(priority = 24, groups = {"epic2", "products"}, description = "EP2_TC123 Add a Product to Cart from Product Details Page")
     public void ep2_tc123_addProductToCartFromProductDetailsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -385,7 +385,7 @@ public class ProductsPageTest extends BaseTest {
         productsPage.clickContinueShopping();
     }
 
-    @Test(priority = 25, groups = {"epic2", "products"})
+    @Test(priority = 25, groups = {"epic2", "products"}, description = "EP2_TC125 Continue Shopping After Adding from Details Page")
     public void ep2_tc125_continueShoppingAfterAddingFromDetailsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -399,7 +399,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 26, groups = {"epic2", "products"})
+    @Test(priority = 26, groups = {"epic2", "products"}, description = "EP2_TC127 Verify Default Quantity on Details Page")
     public void ep2_tc127_verifyDefaultQuantityOnDetailsPage() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -411,7 +411,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 27, groups = {"epic2", "products"})
+    @Test(priority = 27, groups = {"epic2", "products"}, description = "EP2_TC137 Submit a Review with Valid Data")
     public void ep2_tc137_submitProductReviewWithValidData() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -424,7 +424,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 28, groups = {"epic2", "products"})
+    @Test(priority = 28, groups = {"epic2", "products"}, description = "EP2_TC055 Search with Leading and Trailing Spaces")
     public void ep2_tc055_searchWithLeadingAndTrailingSpaces() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -440,7 +440,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 29, groups = {"epic2", "products"})
+    @Test(priority = 29, groups = {"epic2", "products"}, description = "EP2_TC058 Verify Results Match Keyword 'Dress'")
     public void ep2_tc058_verifyResultsMatchKeywordDress() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -462,7 +462,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 30, groups = {"epic2", "products"})
+    @Test(priority = 30, groups = {"epic2", "products"}, description = "EP2_TC060 Search with an Empty Search Box")
     public void ep2_tc060_searchWithEmptySearchBox() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -475,7 +475,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 31, groups = {"epic2", "products"})
+    @Test(priority = 31, groups = {"epic2", "products"}, description = "EP2_TC061 Search with Spaces Only")
     public void ep2_tc061_searchWithSpacesOnly() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -488,7 +488,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 32, groups = {"epic2", "products"})
+    @Test(priority = 32, groups = {"epic2", "products"}, description = "EP2_TC080 Filter Products by Kids > Dress")
     public void ep2_tc080_filterProductsByKidsDress() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -506,7 +506,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 33, groups = {"epic2", "products"})
+    @Test(priority = 33, groups = {"epic2", "products"}, description = "EP2_TC056 Search product using Enter Key")
     public void ep2_tc056_searchProductUsingEnterKey() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductsPage();
@@ -522,7 +522,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 34, groups = {"epic2", "products"})
+    @Test(priority = 34, groups = {"epic2", "products"}, description = "EP2_TC128 Add a Product with Quantity Zero")
     public void ep2_tc128_addProductWithQuantityZero() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -535,7 +535,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 35, groups = {"epic2", "products"})
+    @Test(priority = 35, groups = {"epic2", "products"}, description = "EP2_TC129 Add a Product with a Negative Quantity")
     public void ep2_tc129_addProductWithNegativeQuantity() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -548,7 +548,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 36, groups = {"epic2", "products"})
+    @Test(priority = 36, groups = {"epic2", "products"}, description = "EP2_TC130 Add a Product with an Empty Quantity")
     public void ep2_tc130_addProductWithEmptyQuantity() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);
@@ -561,7 +561,7 @@ public class ProductsPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 37, groups = {"epic2", "products"})
+    @Test(priority = 37, groups = {"epic2", "products"}, description = "EP2_TC145 Submit Review with Script Tags in the Name Field")
     public void ep2_tc145_submitReviewWithScriptTagsInNameField() {
         ProductsPage productsPage = new ProductsPage(driver);
         productsPage.openProductDetailsById(1);

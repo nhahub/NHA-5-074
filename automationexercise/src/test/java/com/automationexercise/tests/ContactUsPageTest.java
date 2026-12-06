@@ -1,8 +1,5 @@
 package com.automationexercise.tests;
 
-import static org.testng.Assert.assertEquals;
-import static org.testng.Assert.assertFalse;
-import static org.testng.Assert.assertTrue;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -14,6 +11,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
+import org.testng.Assert;
 import com.automationexercise.basetest.BaseTest;
 import com.automationexercise.pages.ContactUsPage;
 
@@ -28,6 +26,31 @@ public class ContactUsPageTest {
     private WebDriver driver;
     private ContactUsPage page;
     private File files;
+
+    private String assertionPrefix() {
+        for (StackTraceElement frame : Thread.currentThread().getStackTrace()) {
+            java.util.regex.Matcher matcher = java.util.regex.Pattern
+                    .compile("ep([1-9][0-9]*)_tc([0-9]+)")
+                    .matcher(frame.getMethodName());
+            if (matcher.find()) {
+                return "[EP" + matcher.group(1) + "_TC" + String.format("%03d", Integer.parseInt(matcher.group(2)))
+                        + " | epic" + matcher.group(1) + " | contactus] ";
+            }
+        }
+        return "[EP5 | epic5 | contactus] ";
+    }
+
+    private void assertTrue(boolean condition, String message) {
+        Assert.assertTrue(condition, assertionPrefix() + message);
+    }
+
+    private void assertFalse(boolean condition, String message) {
+        Assert.assertFalse(condition, assertionPrefix() + message);
+    }
+
+    private void assertEquals(String actual, String expected, String message) {
+        Assert.assertEquals(actual, expected, assertionPrefix() + message);
+    }
 
     @BeforeClass
     public void createUploadFiles() throws Exception {
@@ -67,20 +90,20 @@ public class ContactUsPageTest {
 
     // ---------- sheet "Test Cases" ----------
 
-    @Test
+    @Test(description = "EP5_TC318 Access Contact Us Page from Header")
     public void ep5_tc318_headerLinkOpensContactUs() {
         page.open(home);
         page.clickHeaderContactLink();
         assertTrue(page.headingVisible(), "GET IN TOUCH heading");
     }
 
-    @Test
+    @Test(description = "EP5_TC319 Verify Contact Form Elements Are Available")
     public void ep5_tc319_formShowsAllFields() {
         page.open(contact);
         assertTrue(page.formComplete(), "name, email, subject, message, file, submit");
     }
 
-    @Test
+    @Test(description = "EP5_TC321 Submit Support Inquiry with Valid Data & Confirm Alert Message (OK)")
     public void ep5_tc321_submitShowsConfirmDialog() {
         page.open(contact);
         page.fillName("Test User");
@@ -90,7 +113,7 @@ public class ContactUsPageTest {
         assertTrue(page.submit(), "confirm dialog appears");
     }
 
-    @Test
+    @Test(description = "EP5_TC322 Verify Success Message After Submitting Support Inquiry")
     public void ep5_tc322_submitShowsSuccessMessage() {
         page.open(contact);
         page.fillName("Test User");
@@ -101,7 +124,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "success message");
     }
 
-    @Test
+    @Test(description = "EP5_TC323 Cancel Support Inquiry Submission via Alert")
     public void ep5_tc323_cancelDialogKeepsForm() {
         page.open(contact);
         page.fillName("Test User");
@@ -113,7 +136,7 @@ public class ContactUsPageTest {
         assertTrue(page.formStillShown(), "form stays filled");
     }
 
-    @Test
+    @Test(description = "EP5_TC324 Submit Inquiry with Long Text and Special Characters in Message")
     public void ep5_tc324_specialCharactersInMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -127,14 +150,14 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "message with special characters is refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC326 Attach Valid File to Contact Form")
     public void ep5_tc326_uploadedFileNameShown() {
         page.open(contact);
         page.upload(new File(files, "sample.png").getAbsolutePath());
         assertTrue(page.uploadedFileName().contains("sample.png"), "file name shown");
     }
 
-    @Test
+    @Test(description = "EP5_TC327 Submit Contact Form with Attached File")
     public void ep5_tc327_submitWithAttachment() {
         page.open(contact);
         page.fillName("Test User");
@@ -146,7 +169,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "success with attachment");
     }
 
-    @Test
+    @Test(description = "EP5_TC328 Attach Different File Formats (png, jpg, pdf, txt)")
     public void ep5_tc328_allowedFileTypesAccepted() {
         for (String file : new String[]{"sample.png", "sample.jpg", "document.pdf", "notes.txt"}) {
             page.open(contact);
@@ -160,7 +183,7 @@ public class ContactUsPageTest {
         }
     }
 
-    @Test
+    @Test(description = "EP5_TC329 Attach Large File")
     public void ep5_tc329_oversizedFileRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -171,7 +194,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "oversized file is refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC330 Submit Contact Form Without Attachment")
     public void ep5_tc330_submitWithoutAttachment() {
         page.open(contact);
         page.fillName("Test User");
@@ -182,7 +205,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "success without attachment");
     }
 
-    @Test
+    @Test(description = "EP5_TC331 Attach Unsupported File Type (.exe)")
     public void ep5_tc331_exeFileRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -193,7 +216,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), ".exe file is refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC332 Submit Contact Form with Blank Email Field")
     public void ep5_tc332_blankEmailBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -203,7 +226,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC333 Submit Contact Form with Blank Name Field")
     public void ep5_tc333_blankNameBlocksSubmit() {
         page.open(contact);
         page.fillEmail("test@example.com");
@@ -212,7 +235,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "blank name blocks submit");
     }
 
-    @Test
+    @Test(description = "EP5_TC334 Submit Contact Form with Blank Subject Field")
     public void ep5_tc334_blankSubjectBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -221,7 +244,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "blank subject blocks submit");
     }
 
-    @Test
+    @Test(description = "EP5_TC335 Submit Contact Form with Blank Message Field")
     public void ep5_tc335_blankMessageBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -230,7 +253,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "blank message blocks submit");
     }
 
-    @Test
+    @Test(description = "EP5_TC336 Submit Contact Form with Invalid Email Format")
     public void ep5_tc336_malformedEmailBlocksSubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -241,21 +264,21 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC337 Submit Contact Form with All Fields Blank")
     public void ep5_tc337_allBlankBlocksSubmit() {
         page.open(contact);
         assertFalse(page.submit(), "all blank blocks submit");
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC352 Return Home After Contacting Support")
     public void ep5_tc352_homeLinkLeavesContactPage() {
         page.open(contact);
         page.clickHomeNavLink();
         assertFalse(page.currentUrl().contains("contact_us"), "back on the home page");
     }
 
-    @Test
+    @Test(description = "EP5_TC353 Return Home After Successful Submission")
     public void ep5_tc353_homeButtonAfterSubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -267,20 +290,20 @@ public class ContactUsPageTest {
         assertFalse(page.currentUrl().contains("contact_us"), "home page after submit");
     }
 
-    @Test
+    @Test(description = "EP5_TC354 Verify Subscription Section in Home Footer")
     public void ep5_tc354_subscriptionBoxOnHome() {
         page.open(home);
         assertTrue(page.subscriptionVisible(), "SUBSCRIPTION box in footer");
     }
 
-    @Test
+    @Test(description = "EP5_TC355 Subscribe to Newsletter from Home Footer")
     public void ep5_tc355_subscribeFromHome() {
         page.open(home);
         page.subscribe("subscriber_home@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from home footer");
     }
 
-    @Test
+    @Test(description = "EP5_TC356 Subscribe Twice with the Same Registered Email")
     public void ep5_tc356_duplicateSubscriptionRefused() {
         page.open(home);
         page.subscribe("subscriber_twice@example.com");
@@ -290,48 +313,48 @@ public class ContactUsPageTest {
         assertFalse(page.subscribeResult().contains(subscribed), "duplicate email refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC358 Verify Subscription Section in Cart Page Footer")
     public void ep5_tc358_subscriptionBoxOnCart() {
         page.open(home + "/view_cart");
         assertTrue(page.subscriptionVisible(), "SUBSCRIPTION box in cart footer");
     }
 
-    @Test
+    @Test(description = "EP5_TC359 Subscribe to Newsletter from Cart Page Footer")
     public void ep5_tc359_subscribeFromCart() {
         page.open(home + "/view_cart");
         page.subscribe("subscriber_cart@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from cart footer");
     }
 
-    @Test
+    @Test(description = "EP5_TC360 Submit Subscription Box with Blank Email")
     public void ep5_tc360_blankSubscriptionEmailRefused() {
         page.open(contact);
         page.subscribe("");
         assertTrue(page.subscribeResult().isEmpty(), "blank email refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC361 Submit Subscription Box with Invalid Email Format")
     public void ep5_tc361_malformedSubscriptionEmailRefused() {
         page.open(contact);
         page.subscribe("invalid-subscription-email");
         assertTrue(page.subscribeResult().isEmpty(), "malformed email refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC357 Subscribe to Newsletter from Contact Us Page Footer")
     public void ep5_tc357_subscribeFromContactPage() {
         page.open(contact);
         page.subscribe("subscriber_contact@example.com");
         assertTrue(page.subscribeResult().contains(subscribed), "subscribed from contact footer");
     }
 
-    @Test
+    @Test(description = "EP5_TC362 Submit Subscription Box with Invalid Email on Contact Us Page")
     public void ep5_tc362_malformedSubscriptionEmailRefusedOnContactPage() {
         page.open(contact);
         page.subscribe("invalid-subscription-email");
         assertTrue(page.subscribeResult().isEmpty(), "malformed email refused on contact page");
     }
 
-    @Test
+    @Test(description = "EP5_TC338 Submit Contact Form with Email Missing the '@' Symbol")
     public void ep5_tc338_emailWithoutAtRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -342,7 +365,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC339 Submit Contact Form with Email Missing the Domain")
     public void ep5_tc339_emailWithoutDomainRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -353,7 +376,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC340 Submit Contact Form with Two '@' Symbols in Email")
     public void ep5_tc340_doubleAtRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -364,7 +387,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC341 Submit Contact Form with Digits and Symbols in Name")
     public void ep5_tc341_digitsAndSymbolsInNameRefused() {
         page.open(contact);
         page.fillName("Test 123 @#$%");
@@ -374,7 +397,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "digits and symbols in name refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC342 Submit Contact Form with Minimum Name Length (1 Character)")
     public void ep5_tc342_oneCharacterNameAccepted() {
         page.open(contact);
         page.fillName("A");
@@ -385,7 +408,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "1-character name accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC343 Submit Contact Form with Name at Maximum Length (255 Characters)")
     public void ep5_tc343_longNameAccepted() {
         page.open(contact);
         StringBuilder text2 = new StringBuilder();
@@ -400,7 +423,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "255-character name accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC344 Submit Contact Form with Name Beyond Maximum Length (1000 Characters)")
     public void ep5_tc344_tooLongNameRefused() {
         page.open(contact);
         StringBuilder text3 = new StringBuilder();
@@ -414,7 +437,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "1000-character name refused or flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC345 Submit Contact Form with Subject at Maximum Length (255 Characters)")
     public void ep5_tc345_longSubjectAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -429,7 +452,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "255-character subject accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC346 Submit Contact Form with Minimum Message Length (1 Character)")
     public void ep5_tc346_oneCharacterMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -440,7 +463,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "1-character message accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC347 Submit Contact Form with Message at Maximum Length (5000 Characters)")
     public void ep5_tc347_longMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -455,7 +478,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "5000-character message accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC348 Submit Contact Form with Message Beyond Maximum Length (10000 Characters)")
     public void ep5_tc348_tooLongMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -469,7 +492,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "10000-character message refused or flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC349 Submit Contact Form with a Whitespace-Only Message")
     public void ep5_tc349_whitespaceOnlyMessageRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -483,7 +506,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "whitespace-only message treated as empty");
     }
 
-    @Test
+    @Test(description = "EP5_TC350 Submit Contact Form with a Whitespace-Only Name")
     public void ep5_tc350_whitespaceOnlyNameRefused() {
         page.open(contact);
         StringBuilder text8 = new StringBuilder();
@@ -497,7 +520,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "whitespace-only name treated as empty");
     }
 
-    @Test
+    @Test(description = "EP5_TC351 Submit Contact Form with Email at Maximum Length (254 Characters)")
     public void ep5_tc351_longestEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -517,7 +540,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "254-character email accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC325 Submit Contact Form with Arabic and Unicode Text")
     public void ep5_tc325_arabicTextAccepted() {
         page.open(contact);
         page.fillName("بركات احد");
@@ -530,7 +553,7 @@ public class ContactUsPageTest {
 
     // ---------- sheet "Extra Test Cases" ----------
 
-    @Test
+    @Test(description = "EP5_TC429 Submit Contact Form with Plus-Tag Email on a Subdomain")
     public void ep5_tc429_plusTagSubdomainEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -541,7 +564,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "plus-tag subdomain email accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC430 Submit Contact Form with Uppercase Letters in Email")
     public void ep5_tc430_uppercaseEmailAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -552,7 +575,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "uppercase email accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC431 Submit Contact Form with a Multi-Line Message")
     public void ep5_tc431_multiLineMessageAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -563,7 +586,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "multi-line message accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC432 Submit Contact Form Using Keyboard Only")
     public void ep5_tc432_keyboardOnlySubmit() {
         page.open(contact);
         page.fillName("Test User");
@@ -585,7 +608,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "success from keyboard only");
     }
 
-    @Test
+    @Test(description = "EP5_TC433 Submit Contact Form with a Space Inside the Email")
     public void ep5_tc433_spaceInsideEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -596,7 +619,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC434 Submit Contact Form with Email Missing the Top-Level Domain")
     public void ep5_tc434_emailWithoutTldRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -607,7 +630,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC435 Submit Contact Form with Email Starting the Domain with a Dot")
     public void ep5_tc435_domainStartingWithDotRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -618,7 +641,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC436 Submit Contact Form with a Whitespace-Only Subject")
     public void ep5_tc436_whitespaceOnlySubjectRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -632,7 +655,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "whitespace-only subject treated as empty");
     }
 
-    @Test
+    @Test(description = "EP5_TC437 Submit Contact Form with a Whitespace-Only Email")
     public void ep5_tc437_whitespaceOnlyEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -647,7 +670,7 @@ public class ContactUsPageTest {
         assertTrue(page.emailInvalid(), "email field is flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC438 Submit Contact Form with Subject Beyond Maximum Length (1000 Characters)")
     public void ep5_tc438_tooLongSubjectRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -661,7 +684,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "1000-character subject refused or flagged");
     }
 
-    @Test
+    @Test(description = "EP5_TC439 Submit Contact Form with Email Beyond Maximum Length (255+ Characters)")
     public void ep5_tc439_tooLongEmailRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -675,7 +698,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "email over 254 characters refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC440 Submit Contact Form with Leading and Trailing Spaces in Fields")
     public void ep5_tc440_paddedValuesAccepted() {
         page.open(contact);
         page.fillName("  Test User  ");
@@ -686,7 +709,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "padded values accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC441 Submit Contact Form with HTML/Script Tags in Message")
     public void ep5_tc441_htmlTagsTreatedAsText() {
         page.open(contact);
         page.fillName("Test User");
@@ -697,7 +720,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "tags treated as text");
     }
 
-    @Test
+    @Test(description = "EP5_TC442 Submit Contact Form with SQL Injection Text")
     public void ep5_tc442_sqlTextTreatedAsText() {
         page.open(contact);
         page.fillName("' OR '1'='1");
@@ -708,7 +731,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "SQL text handled as plain text");
     }
 
-    @Test
+    @Test(description = "EP5_TC443 Submit Contact Form with Emojis in Message")
     public void ep5_tc443_emojiAccepted() {
         page.open(contact);
         page.fillName("Test User");
@@ -719,7 +742,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "emoji accepted");
     }
 
-    @Test
+    @Test(description = "EP5_TC447 Replace the Selected File Before Submitting")
     public void ep5_tc447_secondFileReplacesFirst() {
         page.open(contact);
         page.fillName("Test User");
@@ -733,7 +756,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "success with one file");
     }
 
-    @Test
+    @Test(description = "EP5_TC448 Attach an Empty (0 KB) File")
     public void ep5_tc448_emptyFileHandled() {
         page.open(contact);
         page.fillName("Test User");
@@ -745,7 +768,7 @@ public class ContactUsPageTest {
         assertTrue(page.successText().contains(success), "empty file handled without error");
     }
 
-    @Test
+    @Test(description = "EP5_TC450 Attach an Executable Renamed as an Image")
     public void ep5_tc450_exeRenamedAsImageRefused() {
         page.open(contact);
         page.fillName("Test User");
@@ -756,7 +779,7 @@ public class ContactUsPageTest {
         assertFalse(page.submit(), "executable renamed as image refused");
     }
 
-    @Test
+    @Test(description = "EP5_TC451 Open Contact Us Page Directly by URL")
     public void ep5_tc451_directUrlShowsForm() {
         page.open(contact);
         assertTrue(page.headingVisible(), "GET IN TOUCH heading");

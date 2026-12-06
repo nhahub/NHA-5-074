@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 
 public class HomePageTest extends BaseTest {
 
-    @Test
+    @Test(description = "EP6_TC379 Verify the browser tab title of the home page")
     public void ep6_tc379_verifyHomePageTitle() {
         HomePage homePage = new HomePage(driver);
         Assert.assertTrue(homePage.getPageTitle().contains("Automation Exercise"),"[EP6_TC379] home page failed to load");

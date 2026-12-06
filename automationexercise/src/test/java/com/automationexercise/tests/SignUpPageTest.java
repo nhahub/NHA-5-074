@@ -14,7 +14,7 @@ public class SignUpPageTest extends BaseTest {
     private static final String NAME_100 =
             "O'Test-Smith-User-Testing-Very-Long-Full-Name-Entry-To-Check-One-Hundred-Character-Limit-On-SignupXY";
 
-    @Test(priority = 1, groups = {"epic1", "signup"})
+    @Test(priority = 1, groups = {"epic1", "signup"}, description = "EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email")
     public void ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -29,7 +29,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 2, groups = {"epic1", "signup"})
+    @Test(priority = 2, groups = {"epic1", "signup"}, description = "EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page")
     public void ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage() {
         String uniqueEmail = "ep1_tc002_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -47,7 +47,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 3, groups = {"epic1", "signup"})
+    @Test(priority = 3, groups = {"epic1", "signup"}, description = "EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields")
     public void ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -75,7 +75,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 4, groups = {"epic1", "signup"})
+    @Test(priority = 4, groups = {"epic1", "signup"}, description = "EP1_TC009 Complete Account Info - Verify 'Continue' button logs user in and displays username in header")
     public void ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader() {
         String uniqueEmail = "ep1_tc009_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -104,7 +104,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 5, groups = {"epic1", "signup"})
+    @Test(priority = 5, groups = {"epic1", "signup"}, description = "EP1_TC003 Start Registration - Verify submission is blocked when Name or Email is left empty")
     public void ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -131,7 +131,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 6, groups = {"epic1", "signup"})
+    @Test(priority = 6, groups = {"epic1", "signup"}, description = "EP1_TC004 Start Registration - Verify signup is blocked when email is missing '@' or domain name")
     public void ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -151,7 +151,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 7, groups = {"epic1", "signup"})
+    @Test(priority = 7, groups = {"epic1", "signup"}, description = "EP1_TC005 Start Registration - Verify signup is blocked when email is missing '.com' extension")
     public void ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -165,7 +165,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 8, groups = {"epic1", "signup"})
+    @Test(priority = 8, groups = {"epic1", "signup"}, description = "EP1_TC006 Start Registration - Verify signup succeeds with a 1-character minimum Name")
     public void ep1_tc006_verifySignupSucceedsWithOneCharacterName() {
         String uniqueEmail = "ep1_tc006_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -181,7 +181,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 9, groups = {"epic1", "signup"})
+    @Test(priority = 9, groups = {"epic1", "signup"}, description = "EP1_TC007 Start Registration - Verify signup succeeds with a 100-character Name containing apostrophe and hyphen")
     public void ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen() {
         String uniqueEmail = "ep1_tc007_" + System.currentTimeMillis() + "@gmail.com";
 
@@ -202,7 +202,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 10, groups = {"epic1", "signup"})
+    @Test(priority = 10, groups = {"epic1", "signup"}, description = "EP1_TC010 Complete Account Info - Verify submission is blocked when mandatory fields are left empty")
     public void ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty() {
         String uniqueEmail = "ep1_tc010_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -223,7 +223,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 11, groups = {"epic1", "signup"})
+    @Test(priority = 11, groups = {"epic1", "signup"}, description = "EP1_TC011 Complete Account Info - Verify signup accepts a 1-character minimum password")
     public void ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword() {
         String uniqueEmail = "ep1_tc011_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -243,7 +243,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 12, groups = {"epic1", "signup"})
+    @Test(priority = 12, groups = {"epic1", "signup"}, description = "EP1_TC012 Complete Account Info - Verify signup accepts a leap-year Date of Birth (29-Feb-2000)")
     public void ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth() {
         String uniqueEmail = "ep1_tc012_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -263,7 +263,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 13, groups = {"epic1", "signup"})
+    @Test(priority = 13, groups = {"epic1", "signup"}, description = "EP1_TC013 Complete Account Info - Verify signup accepts a 200-character Address and 15-digit Mobile Number")
     public void ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile() {
         String address200 = "123 QA Automation Testing Boulevard, Building 45, Floor 6, Apartment 12B, District Seven, Near Main Central Technology Park Plaza, North Wing Entrance, Suite 890, Alexandria Governorate, Zipcode 21500";
         String uniqueEmail = "ep1_tc013_" + System.currentTimeMillis() + "@gmail.com";
@@ -285,7 +285,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 14, groups = {"epic1", "signup"})
+    @Test(priority = 14, groups = {"epic1", "signup"}, description = "EP1_TC014 Complete Account Info - Verify Zipcode field accepts numbers only")
     public void ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData() {
         String uniqueEmail = "ep1_tc014_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -305,7 +305,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 15, groups = {"epic1", "signup"})
+    @Test(priority = 15, groups = {"epic1", "signup"}, description = "EP1_TC015 Complete Account Info - Verify Mobile Number field accepts numbers only")
     public void ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters() {
         String uniqueEmail = "ep1_tc015_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -325,7 +325,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 16, groups = {"epic1", "signup"})
+    @Test(priority = 16, groups = {"epic1", "signup"}, description = "EP1_TC016 Complete Account Info - Verify account creation succeeds when optional Title (Mr./Mrs.) and Date of Birth are left blank")
     public void ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank() {
         String uniqueEmail = "ep1_tc016_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -345,7 +345,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 17, groups = {"epic1", "signup"})
+    @Test(priority = 17, groups = {"epic1", "signup"}, description = "EP1_TC017 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are ticked")
     public void ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked() {
         String uniqueEmail = "ep1_tc017_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -370,7 +370,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 18, groups = {"epic1", "signup"})
+    @Test(priority = 18, groups = {"epic1", "signup"}, description = "EP1_TC018 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are left unticked")
     public void ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked() {
         String uniqueEmail = "ep1_tc018_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -395,7 +395,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 19, groups = {"epic1", "signup"})
+    @Test(priority = 19, groups = {"epic1", "signup"}, description = "EP1_TC019 Newsletter & Partner Offers - Verify independent selection and rapid toggling of checkboxes")
     public void ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes() {
         String uniqueEmail = "ep1_tc019_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -422,7 +422,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 20, groups = {"epic1", "signup"})
+    @Test(priority = 20, groups = {"epic1", "signup"}, description = "EP1_TC020 Prevent Duplicate Registration - Verify error message when registering with an existing email")
     public void ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -438,7 +438,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 21, groups = {"epic1", "signup"})
+    @Test(priority = 21, groups = {"epic1", "signup"}, description = "EP1_TC021 Prevent Duplicate Registration - Verify user remains on Signup/Login page after duplicate error")
     public void ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -455,7 +455,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 22, groups = {"epic1", "signup"})
+    @Test(priority = 22, groups = {"epic1", "signup"}, description = "EP1_TC022 Prevent Duplicate Registration - Verify case-insensitive email match and whitespace trimming")
     public void ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -482,7 +482,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 23, groups = {"epic1", "signup"})
+    @Test(priority = 23, groups = {"epic1", "signup"}, description = "EP1_TC038 Delete Account Permanently - Verify deleted email address can be re-used to register a new account")
     public void ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount() {
         String reusableEmail = "ep1_tc038_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);

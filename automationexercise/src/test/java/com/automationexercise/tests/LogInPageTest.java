@@ -57,7 +57,7 @@ public class LogInPageTest extends BaseTest {
         }
     }
 
-    @Test(priority = 1, groups = {"epic1", "login"})
+    @Test(priority = 1, groups = {"epic1", "login"}, description = "EP1_TC023 Log In with Valid Credentials - Verify registered user can log in and header updates")
     public void ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -80,7 +80,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 2, groups = {"epic1", "login"})
+    @Test(priority = 2, groups = {"epic1", "login"}, description = "EP1_TC024 Log In - Verify login is case-sensitive and rejects mismatched email or password casing")
     public void ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -114,7 +114,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 3, groups = {"epic1", "login"})
+    @Test(priority = 3, groups = {"epic1", "login"}, description = "EP1_TC025 Reject Invalid Login - Verify error message for registered email with wrong password")
     public void ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -136,7 +136,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 4, groups = {"epic1", "login"})
+    @Test(priority = 4, groups = {"epic1", "login"}, description = "EP1_TC026 Reject Invalid Login - Verify identical generic error message for unregistered email")
     public void ep1_tc026_verifyIdenticalErrorForUnregisteredEmail() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -158,7 +158,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 5, groups = {"epic1", "login"})
+    @Test(priority = 5, groups = {"epic1", "login"}, description = "EP1_TC027 Reject Invalid Login - Verify SQL injection strings are safely rejected")
     public void ep1_tc027_verifySqlInjectionStringsAreSafelyRejected() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -179,7 +179,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 6, groups = {"epic1", "login"})
+    @Test(priority = 6, groups = {"epic1", "login"}, description = "EP1_TC028 Validate Empty Login Fields - Verify blank Email and Password fields trigger required prompt")
     public void ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -195,7 +195,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 7, groups = {"epic1", "login"})
+    @Test(priority = 7, groups = {"epic1", "login"}, description = "EP1_TC029 Validate Empty Login Fields - Verify valid Email with blank Password blocks submission")
     public void ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -211,7 +211,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 8, groups = {"epic1", "login"})
+    @Test(priority = 8, groups = {"epic1", "login"}, description = "EP1_TC030 Validate Empty Login Fields - Verify blank Email with filled Password and whitespace-only inputs")
     public void ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -233,7 +233,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 9, groups = {"epic1", "login"})
+    @Test(priority = 9, groups = {"epic1", "login"}, description = "EP1_TC031 Keep Session Active - Verify 'Logged in as [username]' persists across Products, Cart, and Contact us")
     public void ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -254,7 +254,7 @@ public class LogInPageTest extends BaseTest {
         }
     }
 
-    @Test(priority = 10, groups = {"epic1", "login"})
+    @Test(priority = 10, groups = {"epic1", "login"}, description = "EP1_TC032 Keep Session Active - Verify login session remains intact after browser page reload")
     public void ep1_tc032_verifySessionRemainsIntactAfterPageReload() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -269,7 +269,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 11, groups = {"epic1", "login"})
+    @Test(priority = 11, groups = {"epic1", "login"}, description = "EP1_TC033 Keep Session Active - Verify active session is shared across a newly opened browser tab")
     public void ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -290,7 +290,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 12, groups = {"epic1", "login"})
+    @Test(priority = 12, groups = {"epic1", "login"}, description = "EP1_TC034 Log Out Securely - Verify clicking 'Logout' redirects to Signup/Login and resets header")
     public void ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -309,7 +309,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 13, groups = {"epic1", "login"})
+    @Test(priority = 13, groups = {"epic1", "login"}, description = "EP1_TC035 Log Out Securely - Verify browser Back button and second tab cannot resume logged-out session")
     public void ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -351,7 +351,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 14, groups = {"epic1", "login"})
+    @Test(priority = 14, groups = {"epic1", "login"}, description = "EP1_TC036 Delete Account Permanently - Verify 'Delete Account' displays 'ACCOUNT DELETED!' and returns to Home as guest")
     public void ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();
@@ -374,7 +374,7 @@ public class LogInPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 15, dependsOnMethods = "ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest", groups = {"epic1", "login"})
+    @Test(priority = 15, dependsOnMethods = "ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest", groups = {"epic1", "login"}, description = "EP1_TC037 Delete Account Permanently - Verify deleted account credentials can no longer log in")
     public void ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn() {
         LogInPage loginPage = new LogInPage(driver);
         loginPage.openLoginPage();

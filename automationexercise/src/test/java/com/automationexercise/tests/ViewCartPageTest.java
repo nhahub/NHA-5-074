@@ -22,7 +22,7 @@ public class ViewCartPageTest extends BaseTest {
         cart = new ViewCartPage(driver);
     }
 
-    @Test(priority = 1, groups = {"epic3", "cart", "positive"}, description = "EP3_TC146")
+    @Test(priority = 1, groups = {"epic3", "cart", "positive"}, description = "EP3_TC146 Add Product to Cart from Products Page via Hover")
     public void ep3_tc146_addProductToCartFromProductsPageViaHover() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
@@ -30,7 +30,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertEquals(products.getAddedModalTitle(), "Added!", "[EP3_TC146] Modal title should be Added!.");
     }
 
-    @Test(priority = 2, groups = {"epic3", "cart", "positive"}, description = "EP3_TC147")
+    @Test(priority = 2, groups = {"epic3", "cart", "positive"}, description = "EP3_TC147 Verify Add-to-Cart Modal Provides View Cart and Continue Shopping Options")
     public void ep3_tc147_modalShowsViewCartAndContinueShopping() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
@@ -38,14 +38,14 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertTrue(products.isContinueShoppingOptionDisplayed(), "[EP3_TC147] Continue Shopping option should be visible.");
     }
 
-    @Test(priority = 3, groups = {"epic3", "cart", "positive"}, description = "EP3_TC148")
+    @Test(priority = 3, groups = {"epic3", "cart", "positive"}, description = "EP3_TC148 Verify Add to Cart Overlay Appears on Product Card Hover")
     public void ep3_tc148_addToCartOverlayAppearsOnProductHover() {
         products.openProductsPage();
         products.hoverProduct("Blue Top");
         Assert.assertTrue(products.isAddToCartOverlayVisible("Blue Top"), "[EP3_TC148] Add to cart overlay should appear for Blue Top after hover.");
     }
 
-    @Test(priority = 4, groups = {"epic3", "cart", "positive"}, description = "EP3_TC150")
+    @Test(priority = 4, groups = {"epic3", "cart", "positive"}, description = "EP3_TC150 Verify Added Product Appears in Cart with Default Quantity 1")
     public void ep3_tc150_addedProductHasDefaultQuantityOne() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
@@ -55,7 +55,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[EP3_TC150] Product card add should add one unit by default.");
     }
 
-    @Test(priority = 5, groups = {"epic3", "cart", "negative"}, description = "EP3_TC151")
+    @Test(priority = 5, groups = {"epic3", "cart", "negative"}, description = "EP3_TC151 Verify Clicking 'View Product' Does Not Add the Product to Cart")
     public void ep3_tc151_viewProductDoesNotAddItToCart() {
         products.openProductsPage();
         products.openProductDetailsByName("Blue Top");
@@ -73,7 +73,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC163] Continuing shopping must not remove the added product.");
     }
 
-    @Test(priority = 7, groups = {"epic3", "cart", "positive"}, description = "EP3_TC159")
+    @Test(priority = 7, groups = {"epic3", "cart", "positive"}, description = "EP3_TC159 View Cart Opens Cart Page Listing the Added Product")
     public void ep3_tc159_viewCartOpensCartWithAddedProduct() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
@@ -82,7 +82,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC159] Cart should list Blue Top.");
     }
 
-    @Test(priority = 8, groups = {"epic3", "cart", "positive"}, description = "EP3_TC168")
+    @Test(priority = 8, groups = {"epic3", "cart", "positive"}, description = "EP3_TC168 Verify Default Quantity on Product Detail Page Is 1")
     public void ep3_tc168_productDetailsQuantityDefaultsToOne() {
         products.openProductsPage();
         products.openProductDetailsByName("Blue Top");
@@ -114,7 +114,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertTrue(cart.isCheckoutButtonDisplayed(), "[EP3_TC189] Proceed To Checkout should be displayed for a non-empty cart.");
     }
 
-    @Test(priority = 11, groups = {"epic3", "cart", "positive"}, description = "EP3_TC198")
+    @Test(priority = 11, groups = {"epic3", "cart", "positive"}, description = "EP3_TC198 Verify Line Total for Blue Top with Quantity 3")
     public void ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity() {
         products.openProductsPage();
         products.openProductDetailsByName("Blue Top");
@@ -146,7 +146,7 @@ public class ViewCartPageTest extends BaseTest {
         Assert.assertTrue(driver.getCurrentUrl().contains("/products"), "[EP3_TC217] Click here should navigate to the Products page.");
     }
 
-    @Test(priority = 14, groups = {"epic3", "cart", "positive"}, description = "EP3_TC209")
+    @Test(priority = 14, groups = {"epic3", "cart", "positive"}, description = "EP3_TC209 Re-add a Product After Removing It")
     public void ep3_tc209_reAddProductAfterRemovingIt() {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");

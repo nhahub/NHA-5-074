@@ -59,23 +59,8 @@ public class CheckoutPage extends BasePage {
     private final By orderCommentCss = By.cssSelector("textarea[name='message']");
     private final By placeOrderCss = By.cssSelector("a[href='/payment']");
 
-    private final By nameOnCardCssAttr = By.cssSelector("[data-qa='name-on-card']");
-    private final By cardNumberCssAttr = By.cssSelector("[data-qa='card-number']");
-    private final By cvcCssAttr = By.cssSelector("[data-qa='cvc']");
-    private final By expiryMonthCssAttr = By.cssSelector("[data-qa='expiry-month']");
-    private final By expiryYearCssAttr = By.cssSelector("[data-qa='expiry-year']");
-    private final By payButtonCssAttr = By.cssSelector("[data-qa='pay-button']");
-
-    private final By orderPlacedTitleCssAttr = By.cssSelector("[data-qa='order-placed']");
-    private final By confirmationMessageCss = By.cssSelector("#form p");
-    private final By downloadInvoiceCss = By.cssSelector("a[href^='/download_invoice']");
-
-    // ---- Payment-related locators ----
-    private final By cardBrandIconCss = By.cssSelector(
-            "i[class*='fa-cc-'], img[alt*='visa'], img[alt*='master'], img[alt*='amex']");
     private final By checkoutItemRowsCss = By.cssSelector("#cart_info_table tbody tr[id^='product-']");
     private final By checkoutTotalXpath = By.xpath("(//p[@class='cart_total_price'])[last()]");
-    private final By bodyCss = By.tagName("body");
 
     public CheckoutPage(WebDriver driver) {
         super(driver);
@@ -295,64 +280,6 @@ public class CheckoutPage extends BasePage {
         safeClick(placeOrderCss);
     }
 
-    public boolean isPaymentPageVisible() {
-        return driver.getCurrentUrl().contains("/payment") && isVisible(cardNumberCssAttr);
-    }
-
-    public void enterCardDetails(String nameOnCard, String cardNumber, String cvc, String month, String year) {
-        enterText(nameOnCardCssAttr, nameOnCard);
-        enterText(cardNumberCssAttr, cardNumber);
-        enterText(cvcCssAttr, cvc);
-        enterText(expiryMonthCssAttr, month);
-        enterText(expiryYearCssAttr, year);
-    }
-
-    public void clickPay() {
-        safeClick(payButtonCssAttr);
-    }
-
-    public boolean isOrderPlacedVisible() {
-        return driver.getCurrentUrl().contains("/payment_done") && isVisible(orderPlacedTitleCssAttr);
-    }
-
-    public String getOrderPlacedTitle() {
-        return waitForVisible(orderPlacedTitleCssAttr).getText().trim();
-    }
-
-    public String getConfirmationMessage() {
-        return waitForVisible(confirmationMessageCss).getText().trim();
-    }
-
-    public boolean isDownloadInvoiceVisible() {
-        return isVisible(downloadInvoiceCss);
-    }
-
-    // ================= Payment helpers =================
-
-    public boolean isHttps() {
-        return driver.getCurrentUrl().startsWith("https://");
-    }
-
-    public void openPreviousPage() {
-        driver.navigate().back();
-    }
-
-    public void reloadPage() {
-        driver.navigate().refresh();
-    }
-
-    public void openPaymentDonePage(int amount) {
-        driver.get(SITE_ORIGIN + "/payment_done/" + amount);
-    }
-
-    public void openPageByUrl(String url) {
-        driver.get(url);
-    }
-
-    public String getPageText() {
-        return waitForVisible(bodyCss).getText();
-    }
-
     public int getCheckoutItemsCount() {
         return driver.findElements(checkoutItemRowsCss).size();
     }
@@ -364,22 +291,5 @@ public class CheckoutPage extends BasePage {
     public int getCheckoutTotalAmount() {
         String text = waitForVisible(checkoutTotalXpath).getText();
         return Integer.parseInt(text.replaceAll("\\D", ""));
-    }
-
-    public int getAmountFromPaymentDoneUrl() {
-        String url = driver.getCurrentUrl();
-        return Integer.parseInt(url.substring(url.lastIndexOf("/") + 1));
-    }
-
-    public void enterCardNumber(String cardNumber) {
-        enterText(cardNumberCssAttr, cardNumber);
-    }
-
-    public String getCardNumberValue() {
-        return waitForVisible(cardNumberCssAttr).getDomProperty("value");
-    }
-
-    public boolean isCardBrandIconVisible() {
-        return driver.findElements(cardBrandIconCss).size() > 0;
     }
 }
