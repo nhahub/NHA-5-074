@@ -4,6 +4,7 @@ import com.automationexercise.basetest.BaseTest;
 import com.automationexercise.pages.LogInPage;
 import com.automationexercise.pages.SignUpPage;
 import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.Test;
 
 public class SignUpPageTest extends BaseTest {
@@ -13,8 +14,63 @@ public class SignUpPageTest extends BaseTest {
     private static final String DEFAULT_PASSWORD = "Test";
     private static final String NAME_100 =
             "O'Test-Smith-User-Testing-Very-Long-Full-Name-Entry-To-Check-One-Hundred-Character-Limit-On-SignupXY";
+    private String createdAccountUsername;
+    private String createdAccountEmail;
+    private String createdAccountPassword;
 
-    @Test(priority = 1, groups = {"epic1", "signup"}, description = "EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email")
+    @AfterMethod(alwaysRun = true)
+    public void deleteAccountCreatedByTest() {
+        if (createdAccountEmail == null) {
+            return;
+        }
+
+        try {
+            SignUpPage signUpPage = new SignUpPage(driver);
+            LogInPage loginPage = new LogInPage(driver);
+
+            if (!loginPage.isLoggedInAsVisible(createdAccountUsername)) {
+                if (driver.getCurrentUrl().contains("/account_created")) {
+                    signUpPage.clickContinue();
+                }
+                if (!loginPage.isLoggedInAsVisible(createdAccountUsername)) {
+                    loginPage.openLoginPage();
+                    loginPage.login(createdAccountEmail, createdAccountPassword);
+                }
+            }
+
+            if (!loginPage.isLoggedInAsVisible(createdAccountUsername)) {
+                String loginError = loginPage.getInvalidLoginErrorMessage();
+                if ("Your email or password is incorrect!".equals(loginError)) {
+                    return;
+                }
+                throw new IllegalStateException(
+                        "Could not log in to delete test account " + createdAccountEmail
+                                + "; login error was '" + loginError + "'"
+                );
+            }
+
+            loginPage.clickDeleteAccount();
+            loginPage.isAccountDeletedVisible();
+            loginPage.clickContinueAfterDelete();
+            if (!loginPage.isSignupLoginLinkVisible()) {
+                throw new IllegalStateException(
+                        "Account deletion did not return to the guest state for " + createdAccountEmail
+                );
+            }
+        } finally {
+            createdAccountUsername = null;
+            createdAccountEmail = null;
+            createdAccountPassword = null;
+        }
+    }
+
+    private void trackCreatedAccount(String username, String email, String password) {
+        createdAccountUsername = username;
+        createdAccountEmail = email;
+        createdAccountPassword = password;
+    }
+
+    @Test(priority = 2, groups = {"epic1", "signup"}, description = "EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email")
     public void ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -29,7 +85,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 2, groups = {"epic1", "signup"}, description = "EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page")
+    @Test(priority = 3, groups = {"epic1", "signup"}, description = "EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page")
     public void ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage() {
         String uniqueEmail = "ep1_tc002_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -47,7 +103,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 3, groups = {"epic1", "signup"}, description = "EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields")
+    @Test(priority = 4, groups = {"epic1", "signup"}, description = "EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields")
     public void ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields() {
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
@@ -66,6 +122,7 @@ public class SignUpPageTest extends BaseTest {
                 "John", "Doe", "QA Co", "123 Main St", "Apt 4",
                 "United States", "California", "Los Angeles", "90001", "+12135550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, DEFAULT_EMAIL, DEFAULT_PASSWORD);
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -75,7 +132,7 @@ public class SignUpPageTest extends BaseTest {
         );
     }
 
-    @Test(priority = 4, groups = {"epic1", "signup"}, description = "EP1_TC009 Complete Account Info - Verify 'Continue' button logs user in and displays username in header")
+    @Test(priority = 1, groups = {"epic1", "signup"}, description = "EP1_TC009 Complete Account Info - Verify 'Continue' button logs user in and displays username in header")
     public void ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader() {
         String uniqueEmail = "ep1_tc009_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
@@ -86,6 +143,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "User", "Company", "100 Test Rd", "",
                 "Canada", "Ontario", "Toronto", "M5V2T6", "4165550100"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
         signUpPage.clickContinue();
 
@@ -234,6 +292,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "1");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -254,6 +313,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -276,6 +336,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", address200, "",
                 "United States", "Texas", "Austin", "73301", "123456789012345"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -296,6 +357,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "A90001", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -316,6 +378,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "PhoneABC@#"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -336,6 +399,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(
@@ -359,6 +423,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         String actualResult = "checkboxesChecked=" + checkboxesChecked
@@ -384,6 +449,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         String actualResult = "checkboxesUnchecked=" + checkboxesUnchecked
@@ -411,6 +477,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
         String actualResult = "stateMatch=" + stateMatch
@@ -499,6 +566,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, reusableEmail, DEFAULT_PASSWORD);
         signUpPage.clickCreateAccount();
         Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
@@ -518,6 +586,9 @@ public class SignUpPageTest extends BaseTest {
                 loginPage.isAccountDeletedVisible(),
                 "[EP1_TC038 | epic1 | signup] Account deletion failed for '" + reusableEmail + "'."
         );
+        createdAccountUsername = null;
+        createdAccountEmail = null;
+        createdAccountPassword = null;
         loginPage.clickContinueAfterDelete();
 
         signUpPage.openSignupLoginPage();
@@ -532,6 +603,7 @@ public class SignUpPageTest extends BaseTest {
                 DEFAULT_NAME, "Doe", "Org", "123 Main St", "",
                 "United States", "Texas", "Austin", "73301", "5125550199"
         );
+        trackCreatedAccount(DEFAULT_NAME, reusableEmail, DEFAULT_PASSWORD);
         signUpPage.clickCreateAccount();
 
         Assert.assertEquals(

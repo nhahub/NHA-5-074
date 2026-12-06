@@ -8,6 +8,7 @@ import org.openqa.selenium.WindowType;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
 import org.testng.Assert;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -19,6 +20,7 @@ public class LogInPageTest extends BaseTest {
     private static final String VALID_USERNAME = "Test";
     private static final String VALID_EMAIL = "tc_login_" + System.currentTimeMillis() + "@gmail.com";
     private static final String VALID_PASSWORD = "Test";
+    private boolean testAccountCreated;
 
     @BeforeClass(alwaysRun = true)
     public void ensureTestAccountExists() {
@@ -46,6 +48,7 @@ public class LogInPageTest extends BaseTest {
                     "John", "Doe", "QA Co", "123 Main St", "Apt 4",
                     "United States", "California", "Los Angeles", "90001", "+12135550199"
             );
+            testAccountCreated = true;
             signUpPage.clickCreateAccount();
             if (!signUpPage.isAccountCreatedVisible()) {
                 throw new IllegalStateException(
@@ -54,6 +57,46 @@ public class LogInPageTest extends BaseTest {
             }
         } finally {
             setupDriver.quit();
+        }
+    }
+
+    @AfterClass(alwaysRun = true)
+    public void deleteTestAccount() {
+        if (!testAccountCreated) {
+            return;
+        }
+
+        EdgeOptions options = new EdgeOptions();
+        options.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage", "--window-size=1920,1080", BLOCK_ADS);
+        WebDriver cleanupDriver = new EdgeDriver(options);
+        try {
+            cleanupDriver.get(BASE_URL);
+            LogInPage loginPage = new LogInPage(cleanupDriver);
+            loginPage.openLoginPage();
+            loginPage.login(VALID_EMAIL, VALID_PASSWORD);
+
+            if (!loginPage.isLoggedInAsVisible(VALID_USERNAME)) {
+                String loginError = loginPage.getInvalidLoginErrorMessage();
+                if (!"Your email or password is incorrect!".equals(loginError)) {
+                    throw new IllegalStateException(
+                            "Unable to verify cleanup state for login test account " + VALID_EMAIL
+                                    + "; login error was '" + loginError + "'"
+                    );
+                }
+                return;
+            }
+
+            loginPage.clickDeleteAccount();
+            loginPage.isAccountDeletedVisible();
+            loginPage.clickContinueAfterDelete();
+            if (!loginPage.isSignupLoginLinkVisible()) {
+                throw new IllegalStateException(
+                        "Account deletion did not return to the guest state for " + VALID_EMAIL
+                );
+            }
+        } finally {
+            cleanupDriver.quit();
+            testAccountCreated = false;
         }
     }
 

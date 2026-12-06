@@ -8,6 +8,12 @@ on:
   pull_request:
     branches: [ "main" ]
   workflow_dispatch:
+    inputs:
+      test_class:
+        description: "Test class to run (e.g. LogInPageTest). Leave empty to run all classes."
+        required: false
+        default: ""
+        type: string
 
 jobs:
   test:
@@ -36,7 +42,14 @@ jobs:
 
       - name: Run Maven tests
         working-directory: automationexercise
-        run: xvfb-run --auto-servernum --server-args="-screen 0 1920x1080x24" mvn -B test
+        env:
+          TEST_CLASS: ${{ inputs.test_class }}
+        run: |
+          if [ -n "$TEST_CLASS" ]; then
+            xvfb-run --auto-servernum --server-args="-screen 0 1920x1080x24" mvn -B test -Dtest="$TEST_CLASS"
+          else
+            xvfb-run --auto-servernum --server-args="-screen 0 1920x1080x24" mvn -B test
+          fi
 
       - name: Upload test reports
         if: always()
