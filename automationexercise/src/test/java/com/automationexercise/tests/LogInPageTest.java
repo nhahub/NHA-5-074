@@ -172,9 +172,8 @@ public class LogInPageTest extends BaseTest {
         );
 
         boolean actualLoggedIn = loginPage.isLoggedInAsVisible(VALID_USERNAME);
-        Assert.assertEquals(
+        Assert.assertFalse(
                 actualLoggedIn,
-                false,
                 "[EP1_TC025 | epic1 | login] Expected logged-in state to be false after wrong password, but user appeared logged in."
         );
     }
@@ -194,9 +193,8 @@ public class LogInPageTest extends BaseTest {
         );
 
         boolean actualLoggedIn = loginPage.isLoggedInAsVisible(VALID_USERNAME);
-        Assert.assertEquals(
+        Assert.assertFalse(
                 actualLoggedIn,
-                false,
                 "[EP1_TC026 | epic1 | login] Expected logged-in state to be false for unregistered email."
         );
     }
@@ -305,9 +303,8 @@ public class LogInPageTest extends BaseTest {
         driver.navigate().refresh();
 
         boolean actualLoggedIn = loginPage.isLoggedInAsVisible(VALID_USERNAME);
-        Assert.assertEquals(
+        Assert.assertTrue(
                 actualLoggedIn,
-                true,
                 "[EP1_TC032 | epic1 | login] Actual logged-in state after page reload did not match expected (true)."
         );
     }
@@ -326,9 +323,8 @@ public class LogInPageTest extends BaseTest {
         driver.close();
         driver.switchTo().window(originalTab);
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 actualLoggedInInNewTab,
-                true,
                 "[EP1_TC033 | epic1 | login] Actual session state in new browser tab did not match expected (true)."
         );
     }
@@ -402,17 +398,15 @@ public class LogInPageTest extends BaseTest {
         loginPage.clickDeleteAccount();
 
         boolean actualDeletedHeader = loginPage.isAccountDeletedVisible();
-        Assert.assertEquals(
+        Assert.assertTrue(
                 actualDeletedHeader,
-                true,
                 "[EP1_TC036 | epic1 | login] Actual 'ACCOUNT DELETED!' visibility did not match expected (true)."
         );
 
         loginPage.clickContinueAfterDelete();
         boolean actualGuestHeader = loginPage.isSignupLoginLinkVisible();
-        Assert.assertEquals(
+        Assert.assertTrue(
                 actualGuestHeader,
-                true,
                 "[EP1_TC036 | epic1 | login] Actual guest header ('Signup / Login') after Continue did not match expected (true)."
         );
     }

@@ -126,9 +126,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, DEFAULT_EMAIL, DEFAULT_PASSWORD);
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC008 | epic1 | signup] Actual 'ACCOUNT CREATED!' visibility did not match expected (true)."
         );
     }
@@ -156,9 +155,8 @@ public class SignUpPageTest extends BaseTest {
             }
         }
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isLoggedInAsVisible(DEFAULT_NAME),
-                true,
                 "[EP1_TC009 | epic1 | signup] Actual 'Logged in as " + DEFAULT_NAME + "' header state after Continue did not match expected (true)."
         );
     }
@@ -169,23 +167,20 @@ public class SignUpPageTest extends BaseTest {
         signUpPage.openSignupLoginPage();
 
         signUpPage.startSignup("", DEFAULT_EMAIL);
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isOnSignUpPage(),
-                false,
                 "[EP1_TC003 | epic1 | signup] Case A (blank Name) actual navigation state did not match expected (false)."
         );
 
         signUpPage.startSignup(DEFAULT_NAME, "");
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isOnSignUpPage(),
-                false,
                 "[EP1_TC003 | epic1 | signup] Case B (blank Email) actual navigation state did not match expected (false)."
         );
 
         signUpPage.startSignup("", "");
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isOnSignUpPage(),
-                false,
                 "[EP1_TC003 | epic1 | signup] Case C (both blank) actual navigation state did not match expected (false)."
         );
     }
@@ -196,16 +191,14 @@ public class SignUpPageTest extends BaseTest {
         signUpPage.openSignupLoginPage();
 
         signUpPage.startSignup(DEFAULT_NAME, "Test.gmail.com");
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isOnSignUpPage(),
-                false,
                 "[EP1_TC004 | epic1 | signup] Actual navigation state for 'Test.gmail.com' did not match expected (false)."
         );
 
         signUpPage.startSignup(DEFAULT_NAME, "Test@");
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isOnSignUpPage(),
-                false,
                 "[EP1_TC004 | epic1 | signup] Actual navigation state for 'Test@' did not match expected (false)."
         );
     }
@@ -217,9 +210,8 @@ public class SignUpPageTest extends BaseTest {
         signUpPage.startSignup(DEFAULT_NAME, "Test@gmail");
 
         boolean actualNavigated = signUpPage.isOnSignUpPage();
-        Assert.assertEquals(
+        Assert.assertFalse(
                 actualNavigated,
-                false,
                 "[EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts 'Test@gmail' and navigates to account information. URL: " + driver.getCurrentUrl()
         );
     }
@@ -275,9 +267,8 @@ public class SignUpPageTest extends BaseTest {
         );
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isAccountCreatedVisible(),
-                false,
                 "[EP1_TC010 | epic1 | signup] Actual account creation state with blank Password did not match expected (false)."
         );
     }
@@ -296,9 +287,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "1");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC011 | epic1 | signup] Actual account creation state for 1-character password '1' did not match expected (true)."
         );
     }
@@ -317,9 +307,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC012 | epic1 | signup] Actual account creation state for leap-year DOB 29-February-2000 did not match expected (true)."
         );
     }
@@ -340,9 +329,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC013 | epic1 | signup] Actual account creation state for 200-char Address and 15-digit Mobile did not match expected (true)."
         );
     }
@@ -361,9 +349,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC014 | epic1 | signup] Actual account creation state for valid Zipcode 'A90001' did not match expected (true)."
         );
     }
@@ -382,9 +369,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertFalse(
                 signUpPage.isAccountCreatedVisible(),
-                false,
                 "[EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile 'PhoneABC@#'."
         );
     }
@@ -403,9 +389,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, uniqueEmail, "Test@1234");
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC016 | epic1 | signup] Actual account creation state with optional Title and DOB blank did not match expected (true)."
         );
     }
@@ -607,9 +592,8 @@ public class SignUpPageTest extends BaseTest {
         trackCreatedAccount(DEFAULT_NAME, reusableEmail, DEFAULT_PASSWORD);
         signUpPage.clickCreateAccount();
 
-        Assert.assertEquals(
+        Assert.assertTrue(
                 signUpPage.isAccountCreatedVisible(),
-                true,
                 "[EP1_TC038 | epic1 | signup] Actual account creation state for reused email '" + reusableEmail + "' did not match expected (true)."
         );
     }
