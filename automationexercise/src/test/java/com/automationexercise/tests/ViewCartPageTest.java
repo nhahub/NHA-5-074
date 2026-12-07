@@ -9,7 +9,7 @@ import org.testng.annotations.Test;
 
 import java.util.List;
 
-/** Automated coverage for Jira epic AE-3 (Cart &amp; Bag Management). EP3_TC146 is Jira test case TC-146. */
+
 public class ViewCartPageTest extends BaseTest {
     private ProductsPage products;
     private ViewCartPage cart;
@@ -157,5 +157,196 @@ public class ViewCartPageTest extends BaseTest {
         products.clickViewCartInModal();
         Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC209] Blue Top should be available in cart after re-adding it.");
         Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[EP3_TC209] Re-added Blue Top should have quantity 1.");
+    }
+
+    // --- 7 Additional Cart Test Cases from Malak's range (TC-147 to TC-242) ---
+
+    @Test(priority = 15, groups = {"epic3", "cart", "positive"}, description = "EP3_TC160 Add a Second Product After Continue Shopping")
+    public void ep3_tc160_addSecondProductAfterContinueShopping() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickContinueShopping();
+        products.addProductFromCard("Men Tshirt");
+        products.clickViewCartInModal();
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC160] Blue Top should be listed in the cart.");
+        Assert.assertTrue(cart.containsProduct("Men Tshirt"), "[EP3_TC160] Men Tshirt should be listed in the cart.");
+        Assert.assertEquals(cart.getCartItemCount(), 2, "[EP3_TC160] Cart should list both products as separate rows.");
+    }
+
+    @Test(priority = 16, groups = {"epic3", "cart", "positive"}, description = "EP3_TC161 View Cart After Adding Multiple Products Lists All of Them")
+    public void ep3_tc161_viewCartAfterAddingMultipleProductsListsAll() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickContinueShopping();
+        products.addProductFromCard("Men Tshirt");
+        products.clickContinueShopping();
+        products.addProductFromCard("Sleeveless Dress");
+        products.clickViewCartInModal();
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC161] Blue Top should be present in cart.");
+        Assert.assertTrue(cart.containsProduct("Men Tshirt"), "[EP3_TC161] Men Tshirt should be present in cart.");
+        Assert.assertTrue(cart.containsProduct("Sleeveless Dress"), "[EP3_TC161] Sleeveless Dress should be present in cart.");
+        Assert.assertEquals(cart.getCartItemCount(), 3, "[EP3_TC161] Cart should contain all three added products.");
+    }
+
+    @Test(priority = 17, groups = {"epic3", "cart", "positive"}, description = "EP3_TC172 Verify Quantities Accumulate When Same Product Is Added Twice from Detail Page")
+    public void ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails() {
+        products.openProductsPage();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("2");
+        products.clickAddToCartOnDetailsPage();
+        products.clickContinueShopping();
+        products.setProductQuantity("3");
+        products.clickAddToCartOnDetailsPage();
+        products.clickViewCartInModal();
+        Assert.assertEquals(cart.getCartItemCount(), 1, "[EP3_TC172] Blue Top should appear in a single row.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "5", "[EP3_TC172] Accumulated quantity should be 5.");
+        Assert.assertEquals(cart.getProductLineTotal("Blue Top"), "Rs. 2500", "[EP3_TC172] Line total should be Rs. 2500.");
+    }
+
+    @Test(priority = 18, groups = {"epic3", "cart", "positive"}, description = "EP3_TC199 Verify Line Totals for Two Different Products")
+    public void ep3_tc199_lineTotalsForTwoDifferentProducts() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickContinueShopping();
+        products.openProductDetailsByName("Men Tshirt");
+        products.setProductQuantity("2");
+        products.clickAddToCartOnDetailsPage();
+        products.clickViewCartInModal();
+        Assert.assertEquals(cart.getProductLineTotal("Blue Top"), "Rs. 500", "[EP3_TC199] Blue Top line total should be Rs. 500.");
+        Assert.assertEquals(cart.getProductLineTotal("Men Tshirt"), "Rs. 800", "[EP3_TC199] Men Tshirt line total for quantity 2 should be Rs. 800.");
+    }
+
+    @Test(priority = 19, groups = {"epic3", "cart", "positive"}, description = "EP3_TC200 Verify Line Total Equals Unit Price for Quantity 1")
+    public void ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne() {
+        products.openProductsPage();
+        products.addProductFromCard("Sleeveless Dress");
+        products.clickViewCartInModal();
+        Assert.assertEquals(cart.getProductQuantity("Sleeveless Dress"), "1", "[EP3_TC200] Quantity should be 1.");
+        Assert.assertEquals(cart.getProductLineTotal("Sleeveless Dress"), cart.getProductUnitPrice("Sleeveless Dress"), "[EP3_TC200] Line total should equal unit price for quantity 1.");
+    }
+
+    @Test(priority = 20, groups = {"epic3", "cart", "positive"}, description = "EP3_TC201 Verify Line Total Updates After Quantity Increases by Re-adding")
+    public void ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickContinueShopping();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("2");
+        products.clickAddToCartOnDetailsPage();
+        products.clickViewCartInModal();
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "3", "[EP3_TC201] Blue Top quantity should be 3.");
+        Assert.assertEquals(cart.getProductLineTotal("Blue Top"), "Rs. 1500", "[EP3_TC201] Blue Top line total should update to Rs. 1500.");
+    }
+
+    @Test(priority = 21, groups = {"epic3", "cart", "negative"}, description = "EP3_TC210 Removed Product Does Not Reappear After Page Refresh")
+    public void ep3_tc210_removedProductDoesNotReappearAfterRefresh() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickContinueShopping();
+        products.addProductFromCard("Sleeveless Dress");
+        products.clickViewCartInModal();
+        cart.removeProduct("Sleeveless Dress");
+        driver.navigate().refresh();
+        Assert.assertFalse(cart.containsProduct("Sleeveless Dress"), "[EP3_TC210] Removed product should not reappear after refresh.");
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[EP3_TC210] Remaining product Blue Top should still be present.");
+    }
+
+    // --- 9 Bug Test Cases from Malak's Bug Report (BUG-021 to BUG-029) ---
+
+    @Test(priority = 22, groups = {"epic3", "cart", "bug"}, description = "BUG-021 (TC-154) Pressing Esc Should Close Confirmation Modal")
+    public void bug021_escKeyClosesConfirmationModal() {
+        products.openProductsPage();
+        products.hoverProduct("Blue Top");
+        products.addProductFromCard("Blue Top");
+        Assert.assertTrue(products.isCartModalVisible(), "[BUG-021] Confirmation modal should be visible before pressing Esc.");
+        new org.openqa.selenium.interactions.Actions(driver).sendKeys(org.openqa.selenium.Keys.ESCAPE).perform();
+        Assert.assertFalse(products.isCartModalVisible(), "[BUG-021] Confirmation modal should close after pressing Esc.");
+    }
+
+    @Test(priority = 23, groups = {"epic3", "cart", "bug"}, description = "BUG-022 (TC-162) Confirmation Modal Should Not Re-appear on Browser Back from Cart")
+    public void bug022_modalDoesNotReappearOnBrowserBackFromCart() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        products.clickViewCartInModal();
+        driver.navigate().back();
+        Assert.assertFalse(products.isCartModalVisible(), "[BUG-022] Added modal should not re-appear when navigating back from Cart.");
+        cart.openCartPage();
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[BUG-022] Cart should still list Blue Top.");
+        Assert.assertEquals(cart.getProductQuantity("Blue Top"), "1", "[BUG-022] Blue Top quantity should remain 1.");
+    }
+
+    @Test(priority = 24, groups = {"epic3", "cart", "bug"}, description = "BUG-023 (TC-164) Modal Actions Should Be Keyboard Accessible via Tab and Enter")
+    public void bug023_modalButtonsKeyboardAccessible() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        Assert.assertTrue(products.isCartModalVisible(), "[BUG-023] Confirmation modal should be displayed.");
+        new org.openqa.selenium.interactions.Actions(driver)
+                .sendKeys(org.openqa.selenium.Keys.TAB)
+                .sendKeys(org.openqa.selenium.Keys.ENTER)
+                .perform();
+        boolean navigatedToCart = driver.getCurrentUrl().contains("/view_cart");
+        boolean modalClosed = !products.isCartModalVisible();
+        Assert.assertTrue(navigatedToCart || modalClosed, "[BUG-023] Modal buttons should respond to Tab and Enter keyboard navigation.");
+    }
+
+    @Test(priority = 25, groups = {"epic3", "cart", "bug"}, description = "BUG-024 (TC-173) Product Detail Page Should Not Add Quantity 0 to Cart")
+    public void bug024_rejectZeroQuantityFromProductDetails() {
+        products.openProductsPage();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("0");
+        products.clickAddToCartOnDetailsPageWithoutModalWait();
+        cart.openCartPage();
+        Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-024] Product with quantity 0 should not be added to the cart.");
+    }
+
+    @Test(priority = 26, groups = {"epic3", "cart", "bug"}, description = "BUG-025 (TC-174) Product Detail Page Should Not Add Negative Quantity to Cart")
+    public void bug025_rejectNegativeQuantityFromProductDetails() {
+        products.openProductsPage();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("-3");
+        products.clickAddToCartOnDetailsPageWithoutModalWait();
+        cart.openCartPage();
+        Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-025] Product with negative quantity should not be added to the cart.");
+    }
+
+    @Test(priority = 27, groups = {"epic3", "cart", "bug"}, description = "BUG-026 (TC-177) Out of Limit Quantity '99999999999' Handled Gracefully")
+    public void bug026_extremeQuantityHandledGracefully() {
+        products.openProductsPage();
+        products.openProductDetailsByName("Blue Top");
+        products.setProductQuantity("99999999999");
+        products.clickAddToCartOnDetailsPageWithoutModalWait();
+        cart.openCartPage();
+        Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-026] Extreme out-of-limit quantity should not be added to cart.");
+    }
+
+    @Test(priority = 28, groups = {"epic3", "cart", "bug"}, description = "BUG-027 (TC-203) Cart Page Should Support Decreasing Quantity by One")
+    public void bug027_decreaseQuantityByOneInCart() {
+        products.openProductsPage();
+        products.openProductDetailsByName("Men Tshirt");
+        products.setProductQuantity("4");
+        products.clickAddToCartOnDetailsPage();
+        products.clickViewCartInModal();
+        Assert.assertEquals(cart.getProductQuantity("Men Tshirt"), "4", "[BUG-027] Initial Men Tshirt quantity should be 4.");
+        Assert.assertFalse(driver.findElements(org.openqa.selenium.By.xpath("//tr[starts-with(@id,'product-')][.//a[normalize-space()='Men Tshirt']]//button[contains(@class,'dec') or normalize-space()='-']")).isEmpty(),
+                "[BUG-027] A decrease quantity control should be available on the cart row.");
+    }
+
+    @Test(priority = 29, groups = {"epic3", "cart", "bug"}, description = "BUG-028 (TC-242) Wrong Cart URL '/view_ar' Should Not Redirect to Home")
+    public void bug028_wrongCartUrlShouldNotRedirectToHome() {
+        driver.navigate().to("https://automationexercise.com/view_ar");
+        String currentUrl = driver.getCurrentUrl();
+        boolean redirectedToHome = currentUrl.equals("https://automationexercise.com/")
+                || currentUrl.equals("https://www.automationexercise.com/");
+        Assert.assertFalse(redirectedToHome, "[BUG-028] Invalid cart URL /view_ar should not redirect silently to Home page.");
+    }
+
+    @Test(priority = 30, groups = {"epic3", "cart", "bug"}, description = "BUG-029 (TC-215) Non-Existent Product ID Request Should Not Render Incomplete Product Page")
+    public void bug029_nonExistentProductIdShouldNotRenderIncompletePage() {
+        products.openProductsPage();
+        products.addProductFromCard("Blue Top");
+        driver.navigate().to("https://automationexercise.com/9999");
+        Assert.assertFalse(products.isProductDetailsVisible(), "[BUG-029] Invalid URL /9999 should not render a product details view.");
+        cart.openCartPage();
+        Assert.assertTrue(cart.containsProduct("Blue Top"), "[BUG-029] Existing cart items should remain intact.");
     }
 }

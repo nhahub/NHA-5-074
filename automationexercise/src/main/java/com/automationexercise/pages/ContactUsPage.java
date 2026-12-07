@@ -7,14 +7,13 @@ import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.interactions.Actions;
 
-/** The Contact Us page plus the footer subscription box that every page shares. */
+
 public class ContactUsPage {
 
     private final WebDriver driver;
 
     private final By headerContactLink = By.cssSelector(".navbar-nav a[href='/contact_us']");
     private final By getInTouchHeading = By.xpath("//h2[normalize-space()='Get In Touch']");
-    private final By feedbackHeading = By.xpath("//h2[normalize-space()='Feedback For Us']");
     private final By nameField = By.cssSelector("input[data-qa='name']");
     private final By emailField = By.cssSelector("input[data-qa='email']");
     private final By subjectField = By.cssSelector("input[data-qa='subject']");
@@ -41,8 +40,6 @@ public class ContactUsPage {
 
     public boolean formComplete() { return driver.findElement(nameField).isDisplayed() && driver.findElement(emailField).isDisplayed() && driver.findElement(subjectField).isDisplayed() && driver.findElement(messageField).isDisplayed() && driver.findElement(uploadField).isDisplayed() && driver.findElement(submitButton).isDisplayed(); }
 
-    public boolean feedbackVisible() { return driver.findElement(feedbackHeading).isDisplayed(); }
-
     public void fillName(String value) { driver.findElement(nameField).sendKeys(value); }
 
     public void fillEmail(String value) { driver.findElement(emailField).sendKeys(value); }
@@ -51,25 +48,19 @@ public class ContactUsPage {
 
     public void fillMessage(String value) { driver.findElement(messageField).sendKeys(value); }
 
-    public void upload(String path) { driver.findElement(uploadField).sendKeys(path); }
-
-    public String uploadedFileName() { return driver.findElement(uploadField).getAttribute("value"); }
-
     public boolean emailInvalid() { return !driver.findElements(invalidEmailField).isEmpty(); }
 
     public boolean submit() { driver.findElement(submitButton).click(); return acceptDialog(); }
 
     public boolean submitAndCancel() { driver.findElement(submitButton).click(); return dismissDialog(); }
 
-    public boolean acceptDialog() { pause(); try { driver.switchTo().alert().accept(); return true; } catch (NoAlertPresentException e) { return false; } }
+    public boolean acceptDialog() { try { driver.switchTo().alert().accept(); return true; } catch (NoAlertPresentException e) { return false; } }
 
-    public boolean dismissDialog() { pause(); try { driver.switchTo().alert().dismiss(); return true; } catch (NoAlertPresentException e) { return false; } }
+    public boolean dismissDialog() { try { driver.switchTo().alert().dismiss(); return true; } catch (NoAlertPresentException e) { return false; } }
 
-    public String successText() { pause(); try { return driver.findElement(successAlert).isDisplayed() ? driver.findElement(successAlert).getText() : ""; } catch (NoSuchElementException e) { return ""; } }
+    public String successText() { try { return driver.findElement(successAlert).getText(); } catch (NoSuchElementException e) { return ""; } }
 
     public boolean formStillShown() { return !driver.findElements(nameField).isEmpty() && driver.findElement(nameField).isDisplayed(); }
-
-    private void pause() { try { Thread.sleep(500); } catch (InterruptedException e) { Thread.currentThread().interrupt(); } }
 
     public String currentUrl() { return driver.getCurrentUrl(); }
 
@@ -81,7 +72,7 @@ public class ContactUsPage {
 
     public void subscribe(String email) { driver.findElement(subscribeEmailField).sendKeys(email); driver.findElement(subscribeButton).click(); }
 
-    public String subscribeResult() { pause(); try { return driver.findElement(subscribeSuccess).getText(); } catch (NoSuchElementException e) { return ""; } }
+    public String subscribeResult() { try { return driver.findElement(subscribeSuccess).getText(); } catch (NoSuchElementException e) { return ""; } }
 
     public String focusedFieldName() { return String.valueOf(driver.switchTo().activeElement().getAttribute("name")); }
 

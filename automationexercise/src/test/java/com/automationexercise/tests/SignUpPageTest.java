@@ -86,7 +86,8 @@ public class SignUpPageTest extends BaseTest {
     }
 
     @Test(priority = 3, groups = {"epic1", "signup"}, description = "EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page")
-    public void ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage() {
+    public void ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage()
+    {
         String uniqueEmail = "ep1_tc002_" + System.currentTimeMillis() + "@gmail.com";
         SignUpPage signUpPage = new SignUpPage(driver);
         signUpPage.openSignupLoginPage();
