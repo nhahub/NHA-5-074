@@ -1,5 +1,5 @@
 name: Maven Selenium TestNG CI
-run-name: ${{ inputs.run_name != '' && inputs.run_name || (inputs.test_class != '' && format('Test Run - {0}', inputs.test_class) || format('Full Test Suite ({0})', github.event_name)) }}
+run-name: ${{ inputs.run_name != '' && inputs.run_name || (inputs.test_class != '' && format('Test Run - {0}', inputs.test_class) || github.event.head_commit.message) }}
 
 on:
   schedule:
