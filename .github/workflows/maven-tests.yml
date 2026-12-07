@@ -85,3 +85,45 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  save-history:
+    needs: test
+    if: always() && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: save-history
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: test-reports
+          path: report
+
+      - name: Save report to reports branch
+        env:
+          RUN_TITLE: ${{ inputs.run_name != '' && inputs.run_name || (inputs.test_class != '' && format('Test Run - {0}', inputs.test_class) || github.event.head_commit.message) }}
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@github.com"
+
+          DATE=$(date -u +%Y-%m-%d_%H-%M)
+          NAME=$(echo "$RUN_TITLE" | head -n 1 | tr -cs 'A-Za-z0-9' '-' | cut -c1-50)
+          [ -z "$NAME" ] && NAME="scheduled-run"
+          FOLDER="${DATE}_run-${{ github.run_number }}_${NAME}"
+
+          REPO_URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$REPO_URL" reports > /dev/null; then
+            git clone --depth 1 --branch reports "$REPO_URL" history
+          else
+            git init history
+            git -C history checkout -b reports
+            git -C history remote add origin "$REPO_URL"
+          fi
+
+          mkdir -p "history/$FOLDER"
+          cp -r report/. "history/$FOLDER/"
+          cd history
+          git add .
+          git commit -m "Report: $FOLDER"
+          git push origin reports
