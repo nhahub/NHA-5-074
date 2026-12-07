@@ -3,6 +3,10 @@ package com.automationexercise.tests;
 import com.automationexercise.basetest.BaseTest;
 import com.automationexercise.pages.ProductsPage;
 import com.automationexercise.pages.ViewCartPage;
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
@@ -259,7 +263,7 @@ public class ViewCartPageTest extends BaseTest {
         products.hoverProduct("Blue Top");
         products.addProductFromCard("Blue Top");
         Assert.assertTrue(products.isCartModalVisible(), "[BUG-021] Confirmation modal should be visible before pressing Esc.");
-        new org.openqa.selenium.interactions.Actions(driver).sendKeys(org.openqa.selenium.Keys.ESCAPE).perform();
+        new Actions(driver).sendKeys(Keys.ESCAPE).perform();
         Assert.assertFalse(products.isCartModalVisible(), "[BUG-021] Confirmation modal should close after pressing Esc.");
     }
 
@@ -280,13 +284,12 @@ public class ViewCartPageTest extends BaseTest {
         products.openProductsPage();
         products.addProductFromCard("Blue Top");
         Assert.assertTrue(products.isCartModalVisible(), "[BUG-023] Confirmation modal should be displayed.");
-        new org.openqa.selenium.interactions.Actions(driver)
-                .sendKeys(org.openqa.selenium.Keys.TAB)
-                .sendKeys(org.openqa.selenium.Keys.ENTER)
-                .perform();
-        boolean navigatedToCart = driver.getCurrentUrl().contains("/view_cart");
-        boolean modalClosed = !products.isCartModalVisible();
-        Assert.assertTrue(navigatedToCart || modalClosed, "[BUG-023] Modal buttons should respond to Tab and Enter keyboard navigation.");
+        new Actions(driver).sendKeys(Keys.TAB).perform();
+        WebElement focused = driver.switchTo().activeElement();
+        boolean modalButtonFocused = focused != null
+                && ("View Cart".equalsIgnoreCase(focused.getText().trim())
+                || "Continue Shopping".equalsIgnoreCase(focused.getText().trim()));
+        Assert.assertTrue(modalButtonFocused, "[BUG-023] Pressing Tab should move keyboard focus to View Cart or Continue Shopping inside the modal.");
     }
 
     @Test(priority = 25, groups = {"epic3", "cart", "bug"}, description = "BUG-024 (TC-173) Product Detail Page Should Not Add Quantity 0 to Cart")
@@ -295,6 +298,7 @@ public class ViewCartPageTest extends BaseTest {
         products.openProductDetailsByName("Blue Top");
         products.setProductQuantity("0");
         products.clickAddToCartOnDetailsPageWithoutModalWait();
+        products.isCartModalVisible();
         cart.openCartPage();
         Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-024] Product with quantity 0 should not be added to the cart.");
     }
@@ -305,6 +309,7 @@ public class ViewCartPageTest extends BaseTest {
         products.openProductDetailsByName("Blue Top");
         products.setProductQuantity("-3");
         products.clickAddToCartOnDetailsPageWithoutModalWait();
+        products.isCartModalVisible();
         cart.openCartPage();
         Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-025] Product with negative quantity should not be added to the cart.");
     }
@@ -315,6 +320,7 @@ public class ViewCartPageTest extends BaseTest {
         products.openProductDetailsByName("Blue Top");
         products.setProductQuantity("99999999999");
         products.clickAddToCartOnDetailsPageWithoutModalWait();
+        products.isCartModalVisible();
         cart.openCartPage();
         Assert.assertFalse(cart.containsProduct("Blue Top"), "[BUG-026] Extreme out-of-limit quantity should not be added to cart.");
     }
@@ -327,7 +333,7 @@ public class ViewCartPageTest extends BaseTest {
         products.clickAddToCartOnDetailsPage();
         products.clickViewCartInModal();
         Assert.assertEquals(cart.getProductQuantity("Men Tshirt"), "4", "[BUG-027] Initial Men Tshirt quantity should be 4.");
-        Assert.assertFalse(driver.findElements(org.openqa.selenium.By.xpath("//tr[starts-with(@id,'product-')][.//a[normalize-space()='Men Tshirt']]//button[contains(@class,'dec') or normalize-space()='-']")).isEmpty(),
+        Assert.assertFalse(driver.findElements(By.xpath("//tr[starts-with(@id,'product-')][.//a[normalize-space()='Men Tshirt']]//button[contains(@class,'dec') or normalize-space()='-']")).isEmpty(),
                 "[BUG-027] A decrease quantity control should be available on the cart row.");
     }
 
