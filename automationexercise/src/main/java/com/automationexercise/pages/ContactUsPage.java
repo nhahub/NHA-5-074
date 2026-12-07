@@ -6,11 +6,10 @@ import org.openqa.selenium.NoAlertPresentException;
 import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.interactions.Actions;
+import com.automationexercise.base.BasePage;
 
 
-public class ContactUsPage {
-
-    private final WebDriver driver;
+public class ContactUsPage extends BasePage {
 
     private final By headerContactLink = By.cssSelector(".navbar-nav a[href='/contact_us']");
     private final By getInTouchHeading = By.xpath("//h2[normalize-space()='Get In Touch']");
@@ -27,9 +26,10 @@ public class ContactUsPage {
     private final By subscribeEmailField = By.id("susbscribe_email");
     private final By subscribeButton = By.id("subscribe");
     private final By subscribeSuccess = By.cssSelector("#success-subscribe .alert-success");
+    private final By invalidSubscribeEmailField = By.cssSelector("#susbscribe_email:invalid");
 
     public ContactUsPage(WebDriver driver) {
-        this.driver = driver;
+        super(driver);
     }
 
     public void open(String url) { driver.get(url); }
@@ -73,6 +73,8 @@ public class ContactUsPage {
     public void subscribe(String email) { driver.findElement(subscribeEmailField).sendKeys(email); driver.findElement(subscribeButton).click(); }
 
     public String subscribeResult() { try { return driver.findElement(subscribeSuccess).getText(); } catch (NoSuchElementException e) { return ""; } }
+
+    public boolean subscribeEmailInvalid() { return !driver.findElements(invalidSubscribeEmailField).isEmpty(); }
 
     public String focusedFieldName() { return String.valueOf(driver.switchTo().activeElement().getAttribute("name")); }
 

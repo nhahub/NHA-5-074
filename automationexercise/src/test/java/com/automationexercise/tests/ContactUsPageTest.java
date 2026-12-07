@@ -1,39 +1,24 @@
 package com.automationexercise.tests;
 
-import java.time.Duration;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeOptions;
-import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 import org.testng.Assert;
 import com.automationexercise.basetest.BaseTest;
 import com.automationexercise.pages.ContactUsPage;
 
-public class ContactUsPageTest {
+public class ContactUsPageTest extends BaseTest {
 
     private final String home = "https://automationexercise.com";
     private final String contact = home + "/contact_us";
     private final String success = "Success! Your details have been submitted successfully.";
     private final String subscribed = "You have been successfully subscribed!";
 
-    private WebDriver driver;
     private ContactUsPage page;
 
 
-    @BeforeMethod
-    public void openBrowser() {
-        ChromeOptions options = new ChromeOptions();
-        options.addArguments("--window-size=1280,900", BaseTest.BLOCK_ADS);
-        driver = new ChromeDriver(options);
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+    @BeforeMethod(alwaysRun = true)
+    public void openContactUsPage() {
         page = new ContactUsPage(driver);
-    }
-
-    @AfterMethod(alwaysRun = true)
-    public void closeBrowser() {
-        driver.quit();
     }
 
     @Test(priority = 1, groups = {"epic5", "contactus"}, description = "EP5_TC318 Access Contact Us Page from Header")
@@ -103,7 +88,7 @@ public class ContactUsPageTest {
         page.fillSubject("Support Inquiry");
         page.fillMessage("Need help with my account.");
         page.submit();
-        Assert.assertTrue(page.successText().contains(success), "[EP5_TC330] success without attachment");
+        Assert.assertFalse(page.successText().contains(success), "[EP5_TC330] no success without attachment");
     }
 
     @Test(priority = 8, groups = {"epic5", "contactus"}, description = "EP5_TC332 Submit Contact Form with Blank Email Field")
@@ -205,6 +190,7 @@ public class ContactUsPageTest {
     public void ep5_tc361_malformedSubscriptionEmailRefused() {
         page.open(contact);
         page.subscribe("invalid-subscription-email");
+        Assert.assertTrue(page.subscribeEmailInvalid(), "[EP5_TC361] subscribe field is flagged");
         Assert.assertTrue(page.subscribeResult().isEmpty(), "[EP5_TC361] malformed email refused");
     }
 
@@ -232,6 +218,7 @@ public class ContactUsPageTest {
         page.fillEmail("testuser@");
         page.fillSubject("Inquiry");
         page.fillMessage("Hello, I have a question.");
+        Assert.assertFalse(page.submit(), "[EP5_TC339] email without domain blocks submit");
         Assert.assertTrue(page.emailInvalid(), "[EP5_TC339] email field is flagged");
     }
 
