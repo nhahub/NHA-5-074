@@ -1,0 +1,1231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="30" passed="17" failed="13" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T12:55:38 UTC" name="Surefire suite" finished-at="2026-12-08T13:04:21 UTC" duration-ms="523102">
+    <groups>
+      <group name="negative">
+        <method signature="ViewCartPageTest.ep3_tc151_viewProductDoesNotAddItToCart()[pri:5, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc151_viewProductDoesNotAddItToCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc210_removedProductDoesNotReappearAfterRefresh()[pri:21, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc210_removedProductDoesNotReappearAfterRefresh" class="com.automationexercise.tests.ViewCartPageTest"/>
+      </group> <!-- negative -->
+      <group name="bug">
+        <method signature="ViewCartPageTest.bug021_escKeyClosesConfirmationModal()[pri:22, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug021_escKeyClosesConfirmationModal" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug022_modalDoesNotReappearOnBrowserBackFromCart()[pri:23, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug022_modalDoesNotReappearOnBrowserBackFromCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug023_modalButtonsKeyboardAccessible()[pri:24, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug023_modalButtonsKeyboardAccessible" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug024_rejectZeroQuantityFromProductDetails()[pri:25, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug024_rejectZeroQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug025_rejectNegativeQuantityFromProductDetails()[pri:26, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug025_rejectNegativeQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug026_extremeQuantityHandledGracefully()[pri:27, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug026_extremeQuantityHandledGracefully" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug027_decreaseQuantityByOneInCart()[pri:28, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug027_decreaseQuantityByOneInCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug028_wrongCartUrlShouldNotRedirectToHome()[pri:29, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug028_wrongCartUrlShouldNotRedirectToHome" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug029_nonExistentProductIdShouldNotRenderIncompletePage()[pri:30, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug029_nonExistentProductIdShouldNotRenderIncompletePage" class="com.automationexercise.tests.ViewCartPageTest"/>
+      </group> <!-- bug -->
+      <group name="positive">
+        <method signature="ViewCartPageTest.ep3_tc146_addProductToCartFromProductsPageViaHover()[pri:1, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc146_addProductToCartFromProductsPageViaHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc147_modalShowsViewCartAndContinueShopping()[pri:2, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc147_modalShowsViewCartAndContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc148_addToCartOverlayAppearsOnProductHover()[pri:3, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc148_addToCartOverlayAppearsOnProductHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc150_addedProductHasDefaultQuantityOne()[pri:4, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc150_addedProductHasDefaultQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct()[pri:6, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc159_viewCartOpensCartWithAddedProduct()[pri:7, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc159_viewCartOpensCartWithAddedProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc168_productDetailsQuantityDefaultsToOne()[pri:8, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc168_productDetailsQuantityDefaultsToOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc169_tc170_addFourUnitsFromProductDetails()[pri:9, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc169_tc170_addFourUnitsFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton()[pri:10, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity()[pri:11, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc207_tc208_removeProductUsingXButton()[pri:12, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc207_tc208_removeProductUsingXButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink()[pri:13, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc209_reAddProductAfterRemovingIt()[pri:14, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc209_reAddProductAfterRemovingIt" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc160_addSecondProductAfterContinueShopping()[pri:15, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc160_addSecondProductAfterContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc161_viewCartAfterAddingMultipleProductsListsAll()[pri:16, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails()[pri:17, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc199_lineTotalsForTwoDifferentProducts()[pri:18, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc199_lineTotalsForTwoDifferentProducts" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne()[pri:19, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding()[pri:20, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding" class="com.automationexercise.tests.ViewCartPageTest"/>
+      </group> <!-- positive -->
+      <group name="epic3">
+        <method signature="ViewCartPageTest.ep3_tc146_addProductToCartFromProductsPageViaHover()[pri:1, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc146_addProductToCartFromProductsPageViaHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc147_modalShowsViewCartAndContinueShopping()[pri:2, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc147_modalShowsViewCartAndContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc148_addToCartOverlayAppearsOnProductHover()[pri:3, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc148_addToCartOverlayAppearsOnProductHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc150_addedProductHasDefaultQuantityOne()[pri:4, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc150_addedProductHasDefaultQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc151_viewProductDoesNotAddItToCart()[pri:5, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc151_viewProductDoesNotAddItToCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct()[pri:6, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc159_viewCartOpensCartWithAddedProduct()[pri:7, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc159_viewCartOpensCartWithAddedProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc168_productDetailsQuantityDefaultsToOne()[pri:8, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc168_productDetailsQuantityDefaultsToOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc169_tc170_addFourUnitsFromProductDetails()[pri:9, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc169_tc170_addFourUnitsFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton()[pri:10, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity()[pri:11, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc207_tc208_removeProductUsingXButton()[pri:12, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc207_tc208_removeProductUsingXButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink()[pri:13, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc209_reAddProductAfterRemovingIt()[pri:14, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc209_reAddProductAfterRemovingIt" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc160_addSecondProductAfterContinueShopping()[pri:15, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc160_addSecondProductAfterContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc161_viewCartAfterAddingMultipleProductsListsAll()[pri:16, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails()[pri:17, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc199_lineTotalsForTwoDifferentProducts()[pri:18, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc199_lineTotalsForTwoDifferentProducts" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne()[pri:19, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding()[pri:20, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc210_removedProductDoesNotReappearAfterRefresh()[pri:21, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc210_removedProductDoesNotReappearAfterRefresh" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug021_escKeyClosesConfirmationModal()[pri:22, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug021_escKeyClosesConfirmationModal" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug022_modalDoesNotReappearOnBrowserBackFromCart()[pri:23, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug022_modalDoesNotReappearOnBrowserBackFromCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug023_modalButtonsKeyboardAccessible()[pri:24, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug023_modalButtonsKeyboardAccessible" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug024_rejectZeroQuantityFromProductDetails()[pri:25, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug024_rejectZeroQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug025_rejectNegativeQuantityFromProductDetails()[pri:26, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug025_rejectNegativeQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug026_extremeQuantityHandledGracefully()[pri:27, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug026_extremeQuantityHandledGracefully" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug027_decreaseQuantityByOneInCart()[pri:28, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug027_decreaseQuantityByOneInCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug028_wrongCartUrlShouldNotRedirectToHome()[pri:29, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug028_wrongCartUrlShouldNotRedirectToHome" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug029_nonExistentProductIdShouldNotRenderIncompletePage()[pri:30, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug029_nonExistentProductIdShouldNotRenderIncompletePage" class="com.automationexercise.tests.ViewCartPageTest"/>
+      </group> <!-- epic3 -->
+      <group name="cart">
+        <method signature="ViewCartPageTest.ep3_tc146_addProductToCartFromProductsPageViaHover()[pri:1, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc146_addProductToCartFromProductsPageViaHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc147_modalShowsViewCartAndContinueShopping()[pri:2, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc147_modalShowsViewCartAndContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc148_addToCartOverlayAppearsOnProductHover()[pri:3, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc148_addToCartOverlayAppearsOnProductHover" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc150_addedProductHasDefaultQuantityOne()[pri:4, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc150_addedProductHasDefaultQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc151_viewProductDoesNotAddItToCart()[pri:5, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc151_viewProductDoesNotAddItToCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct()[pri:6, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc159_viewCartOpensCartWithAddedProduct()[pri:7, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc159_viewCartOpensCartWithAddedProduct" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc168_productDetailsQuantityDefaultsToOne()[pri:8, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc168_productDetailsQuantityDefaultsToOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc169_tc170_addFourUnitsFromProductDetails()[pri:9, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc169_tc170_addFourUnitsFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton()[pri:10, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity()[pri:11, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc207_tc208_removeProductUsingXButton()[pri:12, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc207_tc208_removeProductUsingXButton" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink()[pri:13, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc209_reAddProductAfterRemovingIt()[pri:14, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc209_reAddProductAfterRemovingIt" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc160_addSecondProductAfterContinueShopping()[pri:15, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc160_addSecondProductAfterContinueShopping" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc161_viewCartAfterAddingMultipleProductsListsAll()[pri:16, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails()[pri:17, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc199_lineTotalsForTwoDifferentProducts()[pri:18, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc199_lineTotalsForTwoDifferentProducts" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne()[pri:19, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding()[pri:20, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.ep3_tc210_removedProductDoesNotReappearAfterRefresh()[pri:21, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="ep3_tc210_removedProductDoesNotReappearAfterRefresh" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug021_escKeyClosesConfirmationModal()[pri:22, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug021_escKeyClosesConfirmationModal" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug022_modalDoesNotReappearOnBrowserBackFromCart()[pri:23, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug022_modalDoesNotReappearOnBrowserBackFromCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug023_modalButtonsKeyboardAccessible()[pri:24, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug023_modalButtonsKeyboardAccessible" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug024_rejectZeroQuantityFromProductDetails()[pri:25, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug024_rejectZeroQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug025_rejectNegativeQuantityFromProductDetails()[pri:26, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug025_rejectNegativeQuantityFromProductDetails" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug026_extremeQuantityHandledGracefully()[pri:27, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug026_extremeQuantityHandledGracefully" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug027_decreaseQuantityByOneInCart()[pri:28, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug027_decreaseQuantityByOneInCart" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug028_wrongCartUrlShouldNotRedirectToHome()[pri:29, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug028_wrongCartUrlShouldNotRedirectToHome" class="com.automationexercise.tests.ViewCartPageTest"/>
+        <method signature="ViewCartPageTest.bug029_nonExistentProductIdShouldNotRenderIncompletePage()[pri:30, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" name="bug029_nonExistentProductIdShouldNotRenderIncompletePage" class="com.automationexercise.tests.ViewCartPageTest"/>
+      </group> <!-- cart -->
+    </groups>
+    <test started-at="2026-12-08T12:55:38 UTC" name="Surefire test" finished-at="2026-12-08T13:04:21 UTC" duration-ms="523102">
+      <class name="com.automationexercise.tests.ViewCartPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:38 UTC" name="setUp" finished-at="2026-12-08T12:55:40 UTC" duration-ms="2550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:40 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:55:43 UTC" duration-ms="2369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc146_addProductToCartFromProductsPageViaHover()[pri:1, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:43 UTC" name="ep3_tc146_addProductToCartFromProductsPageViaHover" description="EP3_TC146 Add Product to Cart from Products Page via Hover" finished-at="2026-12-08T12:55:47 UTC" duration-ms="4584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc146_addProductToCartFromProductsPageViaHover -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:47 UTC" name="tearDown" finished-at="2026-12-08T12:55:47 UTC" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:47 UTC" name="setUp" finished-at="2026-12-08T12:55:51 UTC" duration-ms="3195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:51 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:55:53 UTC" duration-ms="2380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc147_modalShowsViewCartAndContinueShopping()[pri:2, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:53 UTC" name="ep3_tc147_modalShowsViewCartAndContinueShopping" description="EP3_TC147 Verify Add-to-Cart Modal Provides View Cart and Continue Shopping Options" finished-at="2026-12-08T12:55:58 UTC" duration-ms="5072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc147_modalShowsViewCartAndContinueShopping -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:58 UTC" name="tearDown" finished-at="2026-12-08T12:55:58 UTC" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:55:58 UTC" name="setUp" finished-at="2026-12-08T12:56:02 UTC" duration-ms="3694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:02 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:56:05 UTC" duration-ms="3387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc148_addToCartOverlayAppearsOnProductHover()[pri:3, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:05 UTC" name="ep3_tc148_addToCartOverlayAppearsOnProductHover" description="EP3_TC148 Verify Add to Cart Overlay Appears on Product Card Hover" finished-at="2026-12-08T12:56:08 UTC" duration-ms="2381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc148_addToCartOverlayAppearsOnProductHover -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:08 UTC" name="tearDown" finished-at="2026-12-08T12:56:08 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:08 UTC" name="setUp" finished-at="2026-12-08T12:56:11 UTC" duration-ms="2950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:11 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:56:13 UTC" duration-ms="2203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc150_addedProductHasDefaultQuantityOne()[pri:4, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:13 UTC" name="ep3_tc150_addedProductHasDefaultQuantityOne" description="EP3_TC150 Verify Added Product Appears in Cart with Default Quantity 1" finished-at="2026-12-08T12:56:18 UTC" duration-ms="5251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc150_addedProductHasDefaultQuantityOne -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:18 UTC" name="tearDown" finished-at="2026-12-08T12:56:18 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:18 UTC" name="setUp" finished-at="2026-12-08T12:56:20 UTC" duration-ms="2040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:20 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:56:24 UTC" duration-ms="3233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc151_viewProductDoesNotAddItToCart()[pri:5, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:24 UTC" name="ep3_tc151_viewProductDoesNotAddItToCart" description="EP3_TC151 Verify Clicking &#039;View Product&#039; Does Not Add the Product to Cart" finished-at="2026-12-08T12:56:30 UTC" duration-ms="6635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc151_viewProductDoesNotAddItToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:30 UTC" name="tearDown" finished-at="2026-12-08T12:56:30 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:30 UTC" name="setUp" finished-at="2026-12-08T12:56:31 UTC" duration-ms="654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:31 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:56:31 UTC" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct()[pri:6, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:56:31 UTC" name="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct" description="EP3_TC158, EP3_TC163" finished-at="2026-12-08T12:57:01 UTC" duration-ms="30184" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@319dead1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4730, ms:edgeOptions: {debuggerAddress: localhost:34309}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:34309/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c2aed8dabdb0d86e8cce650ecb8f740d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@319dead1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4730, ms:edgeOptions: {debuggerAddress: localhost:34309}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:34309/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c2aed8dabdb0d86e8cce650ecb8f740d
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:107)
+at com.automationexercise.pages.ProductsPage.clickAndEnsureUrlContains(ProductsPage.java:146)
+at com.automationexercise.pages.ProductsPage.openProductsPage(ProductsPage.java:195)
+at com.automationexercise.tests.ViewCartPageTest.ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct(ViewCartPageTest.java:72)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:01 UTC" name="tearDown" finished-at="2026-12-08T12:57:01 UTC" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:01 UTC" name="setUp" finished-at="2026-12-08T12:57:05 UTC" duration-ms="3962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:05 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:57:08 UTC" duration-ms="3084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc159_viewCartOpensCartWithAddedProduct()[pri:7, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:08 UTC" name="ep3_tc159_viewCartOpensCartWithAddedProduct" description="EP3_TC159 View Cart Opens Cart Page Listing the Added Product" finished-at="2026-12-08T12:57:16 UTC" duration-ms="7026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc159_viewCartOpensCartWithAddedProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:16 UTC" name="tearDown" finished-at="2026-12-08T12:57:16 UTC" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:16 UTC" name="setUp" finished-at="2026-12-08T12:57:19 UTC" duration-ms="3185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:19 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:57:22 UTC" duration-ms="3423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc168_productDetailsQuantityDefaultsToOne()[pri:8, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:22 UTC" name="ep3_tc168_productDetailsQuantityDefaultsToOne" description="EP3_TC168 Verify Default Quantity on Product Detail Page Is 1" finished-at="2026-12-08T12:57:27 UTC" duration-ms="4970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc168_productDetailsQuantityDefaultsToOne -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:27 UTC" name="tearDown" finished-at="2026-12-08T12:57:27 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:27 UTC" name="setUp" finished-at="2026-12-08T12:57:33 UTC" duration-ms="5748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:33 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:57:36 UTC" duration-ms="2736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc169_tc170_addFourUnitsFromProductDetails()[pri:9, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:36 UTC" name="ep3_tc169_tc170_addFourUnitsFromProductDetails" description="EP3_TC169, EP3_TC170" finished-at="2026-12-08T12:57:44 UTC" duration-ms="7776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc169_tc170_addFourUnitsFromProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:44 UTC" name="tearDown" finished-at="2026-12-08T12:57:44 UTC" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:44 UTC" name="setUp" finished-at="2026-12-08T12:57:47 UTC" duration-ms="3035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:47 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:57:50 UTC" duration-ms="3211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton()[pri:10, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:50 UTC" name="ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton" description="EP3_TC187, EP3_TC189" finished-at="2026-12-08T12:57:56 UTC" duration-ms="6162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc187_tc189_cartShowsColumnsAndCheckoutButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:56 UTC" name="tearDown" finished-at="2026-12-08T12:57:56 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:56 UTC" name="setUp" finished-at="2026-12-08T12:57:59 UTC" duration-ms="3046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:57:59 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:58:03 UTC" duration-ms="3376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity()[pri:11, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:03 UTC" name="ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity" description="EP3_TC198 Verify Line Total for Blue Top with Quantity 3" finished-at="2026-12-08T12:58:11 UTC" duration-ms="8781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc198_lineTotalEqualsUnitPriceTimesQuantity -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:11 UTC" name="tearDown" finished-at="2026-12-08T12:58:11 UTC" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:11 UTC" name="setUp" finished-at="2026-12-08T12:58:14 UTC" duration-ms="2053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:14 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:58:16 UTC" duration-ms="2274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc207_tc208_removeProductUsingXButton()[pri:12, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:16 UTC" name="ep3_tc207_tc208_removeProductUsingXButton" description="EP3_TC207, EP3_TC208" finished-at="2026-12-08T12:58:22 UTC" duration-ms="5841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc207_tc208_removeProductUsingXButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:22 UTC" name="tearDown" finished-at="2026-12-08T12:58:22 UTC" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:22 UTC" name="setUp" finished-at="2026-12-08T12:58:24 UTC" duration-ms="2396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:24 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:58:27 UTC" duration-ms="2980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink()[pri:13, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:27 UTC" name="ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink" description="EP3_TC216, EP3_TC217, EP3_TC218" finished-at="2026-12-08T12:58:30 UTC" duration-ms="3027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc216_tc217_tc218_emptyCartMessageAndBuyProductsLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:30 UTC" name="tearDown" finished-at="2026-12-08T12:58:30 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:30 UTC" name="setUp" finished-at="2026-12-08T12:58:34 UTC" duration-ms="4014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:34 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:58:38 UTC" duration-ms="3881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc209_reAddProductAfterRemovingIt()[pri:14, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:58:38 UTC" name="ep3_tc209_reAddProductAfterRemovingIt" description="EP3_TC209 Re-add a Product After Removing It" finished-at="2026-12-08T12:59:14 UTC" duration-ms="35519" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7437, ms:edgeOptions: {debuggerAddress: localhost:46403}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46403/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d03855f169459ef4926160684ab132c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7437, ms:edgeOptions: {debuggerAddress: localhost:46403}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46403/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d03855f169459ef4926160684ab132c8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:122)
+at com.automationexercise.pages.ProductsPage.addProductFromCard(ProductsPage.java:400)
+at com.automationexercise.tests.ViewCartPageTest.ep3_tc209_reAddProductAfterRemovingIt(ViewCartPageTest.java:156)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc209_reAddProductAfterRemovingIt -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:14 UTC" name="tearDown" finished-at="2026-12-08T12:59:14 UTC" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:14 UTC" name="setUp" finished-at="2026-12-08T12:59:18 UTC" duration-ms="3850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:18 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:59:21 UTC" duration-ms="3075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc160_addSecondProductAfterContinueShopping()[pri:15, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:21 UTC" name="ep3_tc160_addSecondProductAfterContinueShopping" description="EP3_TC160 Add a Second Product After Continue Shopping" finished-at="2026-12-08T12:59:28 UTC" duration-ms="7301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc160_addSecondProductAfterContinueShopping -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:28 UTC" name="tearDown" finished-at="2026-12-08T12:59:28 UTC" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:28 UTC" name="setUp" finished-at="2026-12-08T12:59:32 UTC" duration-ms="3930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:32 UTC" name="prepareCartScenario" finished-at="2026-12-08T12:59:36 UTC" duration-ms="3667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll()[pri:16, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T12:59:36 UTC" name="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll" description="EP3_TC161 View Cart After Adding Multiple Products Lists All of Them" finished-at="2026-12-08T13:00:06 UTC" duration-ms="30407" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@5fa47fea
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8161, ms:edgeOptions: {debuggerAddress: localhost:35581}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35581/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a3f6ddce4cc6c6cc6d3bd8fd42dc25d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@5fa47fea
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8161, ms:edgeOptions: {debuggerAddress: localhost:35581}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35581/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a3f6ddce4cc6c6cc6d3bd8fd42dc25d
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:107)
+at com.automationexercise.pages.ProductsPage.openProductsPage(ProductsPage.java:202)
+at com.automationexercise.tests.ViewCartPageTest.ep3_tc161_viewCartAfterAddingMultipleProductsListsAll(ViewCartPageTest.java:182)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc161_viewCartAfterAddingMultipleProductsListsAll -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:06 UTC" name="tearDown" finished-at="2026-12-08T13:00:07 UTC" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:07 UTC" name="setUp" finished-at="2026-12-08T13:00:10 UTC" duration-ms="3158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:10 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:00:12 UTC" duration-ms="2431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails()[pri:17, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:12 UTC" name="ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails" description="EP3_TC172 Verify Quantities Accumulate When Same Product Is Added Twice from Detail Page" finished-at="2026-12-08T13:00:23 UTC" duration-ms="10625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc172_quantitiesAccumulateWhenAddedTwiceFromDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:23 UTC" name="tearDown" finished-at="2026-12-08T13:00:23 UTC" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:23 UTC" name="setUp" finished-at="2026-12-08T13:00:26 UTC" duration-ms="3345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:26 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:00:28 UTC" duration-ms="2184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc199_lineTotalsForTwoDifferentProducts()[pri:18, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:28 UTC" name="ep3_tc199_lineTotalsForTwoDifferentProducts" description="EP3_TC199 Verify Line Totals for Two Different Products" finished-at="2026-12-08T13:00:36 UTC" duration-ms="7946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc199_lineTotalsForTwoDifferentProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:36 UTC" name="tearDown" finished-at="2026-12-08T13:00:36 UTC" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:36 UTC" name="setUp" finished-at="2026-12-08T13:00:39 UTC" duration-ms="2611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:39 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:00:41 UTC" duration-ms="2183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne()[pri:19, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:41 UTC" name="ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne" description="EP3_TC200 Verify Line Total Equals Unit Price for Quantity 1" finished-at="2026-12-08T13:00:47 UTC" duration-ms="5775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc200_lineTotalEqualsUnitPriceForQuantityOne -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:47 UTC" name="tearDown" finished-at="2026-12-08T13:00:47 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:47 UTC" name="setUp" finished-at="2026-12-08T13:00:50 UTC" duration-ms="3347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:50 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:00:53 UTC" duration-ms="2525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding()[pri:20, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:00:53 UTC" name="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding" description="EP3_TC201 Verify Line Total Updates After Quantity Increases by Re-adding" finished-at="2026-12-08T13:01:29 UTC" duration-ms="36251" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9561, ms:edgeOptions: {debuggerAddress: localhost:38397}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38397/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: de8c8d32f533bb04cbebfd9a8fab0ded]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9561, ms:edgeOptions: {debuggerAddress: localhost:38397}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38397/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: de8c8d32f533bb04cbebfd9a8fab0ded
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:122)
+at com.automationexercise.pages.ProductsPage.addProductFromCard(ProductsPage.java:400)
+at com.automationexercise.tests.ViewCartPageTest.ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding(ViewCartPageTest.java:235)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:29 UTC" name="tearDown" finished-at="2026-12-08T13:01:29 UTC" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:29 UTC" name="setUp" finished-at="2026-12-08T13:01:34 UTC" duration-ms="4800" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:34 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:01:38 UTC" duration-ms="3758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="ep3_tc210_removedProductDoesNotReappearAfterRefresh()[pri:21, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:38 UTC" name="ep3_tc210_removedProductDoesNotReappearAfterRefresh" description="EP3_TC210 Removed Product Does Not Reappear After Page Refresh" finished-at="2026-12-08T13:01:50 UTC" duration-ms="12040" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP3_TC210] Remaining product Blue Top should still be present. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP3_TC210] Remaining product Blue Top should still be present. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ViewCartPageTest.ep3_tc210_removedProductDoesNotReappearAfterRefresh(ViewCartPageTest.java:255)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep3_tc210_removedProductDoesNotReappearAfterRefresh -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:50 UTC" name="tearDown" finished-at="2026-12-08T13:01:50 UTC" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:50 UTC" name="setUp" finished-at="2026-12-08T13:01:53 UTC" duration-ms="2916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:53 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:01:56 UTC" duration-ms="2327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug021_escKeyClosesConfirmationModal()[pri:22, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:01:56 UTC" name="bug021_escKeyClosesConfirmationModal" description="BUG-021 (TC-154) Pressing Esc Should Close Confirmation Modal" finished-at="2026-12-08T13:02:00 UTC" duration-ms="4118" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-021] Confirmation modal should close after pressing Esc. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-021] Confirmation modal should close after pressing Esc. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug021_escKeyClosesConfirmationModal(ViewCartPageTest.java:267)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug021_escKeyClosesConfirmationModal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:00 UTC" name="tearDown" finished-at="2026-12-08T13:02:00 UTC" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:00 UTC" name="setUp" finished-at="2026-12-08T13:02:07 UTC" duration-ms="6603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:07 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:02:09 UTC" duration-ms="1901" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug022_modalDoesNotReappearOnBrowserBackFromCart()[pri:23, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:09 UTC" name="bug022_modalDoesNotReappearOnBrowserBackFromCart" description="BUG-022 (TC-162) Confirmation Modal Should Not Re-appear on Browser Back from Cart" finished-at="2026-12-08T13:02:12 UTC" duration-ms="3695" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-022] Added modal should not re-appear when navigating back from Cart. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-022] Added modal should not re-appear when navigating back from Cart. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug022_modalDoesNotReappearOnBrowserBackFromCart(ViewCartPageTest.java:276)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug022_modalDoesNotReappearOnBrowserBackFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:12 UTC" name="tearDown" finished-at="2026-12-08T13:02:13 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:13 UTC" name="setUp" finished-at="2026-12-08T13:02:16 UTC" duration-ms="3052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:16 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:02:19 UTC" duration-ms="3583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug023_modalButtonsKeyboardAccessible()[pri:24, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:19 UTC" name="bug023_modalButtonsKeyboardAccessible" description="BUG-023 (TC-164) Modal Actions Should Be Keyboard Accessible via Tab and Enter" finished-at="2026-12-08T13:02:22 UTC" duration-ms="3177" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-023] Pressing Tab should move keyboard focus to View Cart or Continue Shopping inside the modal. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-023] Pressing Tab should move keyboard focus to View Cart or Continue Shopping inside the modal. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ViewCartPageTest.bug023_modalButtonsKeyboardAccessible(ViewCartPageTest.java:292)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug023_modalButtonsKeyboardAccessible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:23 UTC" name="tearDown" finished-at="2026-12-08T13:02:23 UTC" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:23 UTC" name="setUp" finished-at="2026-12-08T13:02:26 UTC" duration-ms="3175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:26 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:02:28 UTC" duration-ms="2297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug024_rejectZeroQuantityFromProductDetails()[pri:25, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:28 UTC" name="bug024_rejectZeroQuantityFromProductDetails" description="BUG-024 (TC-173) Product Detail Page Should Not Add Quantity 0 to Cart" finished-at="2026-12-08T13:02:50 UTC" duration-ms="21552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug024_rejectZeroQuantityFromProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:50 UTC" name="tearDown" finished-at="2026-12-08T13:02:50 UTC" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:50 UTC" name="setUp" finished-at="2026-12-08T13:02:54 UTC" duration-ms="3731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:54 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:02:56 UTC" duration-ms="2773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug025_rejectNegativeQuantityFromProductDetails()[pri:26, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:02:56 UTC" name="bug025_rejectNegativeQuantityFromProductDetails" description="BUG-025 (TC-174) Product Detail Page Should Not Add Negative Quantity to Cart" finished-at="2026-12-08T13:03:04 UTC" duration-ms="7561" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-025] Product with negative quantity should not be added to the cart. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-025] Product with negative quantity should not be added to the cart. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug025_rejectNegativeQuantityFromProductDetails(ViewCartPageTest.java:314)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug025_rejectNegativeQuantityFromProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:04 UTC" name="tearDown" finished-at="2026-12-08T13:03:04 UTC" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:04 UTC" name="setUp" finished-at="2026-12-08T13:03:07 UTC" duration-ms="3201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:07 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:03:09 UTC" duration-ms="2060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug026_extremeQuantityHandledGracefully()[pri:27, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:09 UTC" name="bug026_extremeQuantityHandledGracefully" description="BUG-026 (TC-177) Out of Limit Quantity &#039;99999999999&#039; Handled Gracefully" finished-at="2026-12-08T13:03:14 UTC" duration-ms="4815" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-026] Extreme out-of-limit quantity should not be added to cart. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-026] Extreme out-of-limit quantity should not be added to cart. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug026_extremeQuantityHandledGracefully(ViewCartPageTest.java:325)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug026_extremeQuantityHandledGracefully -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:14 UTC" name="tearDown" finished-at="2026-12-08T13:03:14 UTC" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:14 UTC" name="setUp" finished-at="2026-12-08T13:03:17 UTC" duration-ms="2150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:17 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:03:19 UTC" duration-ms="2918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug027_decreaseQuantityByOneInCart()[pri:28, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:20 UTC" name="bug027_decreaseQuantityByOneInCart" description="BUG-027 (TC-203) Cart Page Should Support Decreasing Quantity by One" finished-at="2026-12-08T13:03:27 UTC" duration-ms="7352" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-027] A decrease quantity control should be available on the cart row. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-027] A decrease quantity control should be available on the cart row. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug027_decreaseQuantityByOneInCart(ViewCartPageTest.java:336)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug027_decreaseQuantityByOneInCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:27 UTC" name="tearDown" finished-at="2026-12-08T13:03:27 UTC" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:27 UTC" name="setUp" finished-at="2026-12-08T13:03:29 UTC" duration-ms="2023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:29 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:03:31 UTC" duration-ms="1616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug028_wrongCartUrlShouldNotRedirectToHome()[pri:29, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:31 UTC" name="bug028_wrongCartUrlShouldNotRedirectToHome" description="BUG-028 (TC-242) Wrong Cart URL &#039;/view_ar&#039; Should Not Redirect to Home" finished-at="2026-12-08T13:03:34 UTC" duration-ms="3635" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[BUG-028] Invalid cart URL /view_ar should not redirect silently to Home page. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [BUG-028] Invalid cart URL /view_ar should not redirect silently to Home page. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ViewCartPageTest.bug028_wrongCartUrlShouldNotRedirectToHome(ViewCartPageTest.java:346)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug028_wrongCartUrlShouldNotRedirectToHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:35 UTC" name="tearDown" finished-at="2026-12-08T13:03:35 UTC" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:35 UTC" name="setUp" finished-at="2026-12-08T13:03:37 UTC" duration-ms="2526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCartScenario()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:37 UTC" name="prepareCartScenario" finished-at="2026-12-08T13:03:43 UTC" duration-ms="5318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCartScenario -->
+        <test-method signature="bug029_nonExistentProductIdShouldNotRenderIncompletePage()[pri:30, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:03:43 UTC" name="bug029_nonExistentProductIdShouldNotRenderIncompletePage" description="BUG-029 (TC-215) Non-Existent Product ID Request Should Not Render Incomplete Product Page" finished-at="2026-12-08T13:04:21 UTC" duration-ms="38012" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@ccd1bc3
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12894, ms:edgeOptions: {debuggerAddress: localhost:36037}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36037/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cfa54e801f99bc77ab1a030e38a8d6df]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000001d26cd58@ccd1bc3
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12894, ms:edgeOptions: {debuggerAddress: localhost:36037}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36037/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cfa54e801f99bc77ab1a030e38a8d6df
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:107)
+at com.automationexercise.pages.ProductsPage.isProductDetailsVisible(ProductsPage.java:331)
+at com.automationexercise.tests.ViewCartPageTest.bug029_nonExistentProductIdShouldNotRenderIncompletePage(ViewCartPageTest.java:354)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bug029_nonExistentProductIdShouldNotRenderIncompletePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ViewCartPageTest@40e6dfe1]" started-at="2026-12-08T13:04:21 UTC" name="tearDown" finished-at="2026-12-08T13:04:21 UTC" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.tests.ViewCartPageTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

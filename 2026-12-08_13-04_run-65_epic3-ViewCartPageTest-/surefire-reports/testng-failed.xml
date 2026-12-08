@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.ViewCartPageTest">
+        <methods>
+          <include name="ep3_tc209_reAddProductAfterRemovingIt"/>
+          <include name="setUp"/>
+          <include name="ep3_tc158_tc163_continueShoppingClosesModalAndKeepsProduct"/>
+          <include name="bug029_nonExistentProductIdShouldNotRenderIncompletePage"/>
+          <include name="bug023_modalButtonsKeyboardAccessible"/>
+          <include name="bug025_rejectNegativeQuantityFromProductDetails"/>
+          <include name="tearDown"/>
+          <include name="bug027_decreaseQuantityByOneInCart"/>
+          <include name="bug022_modalDoesNotReappearOnBrowserBackFromCart"/>
+          <include name="bug028_wrongCartUrlShouldNotRedirectToHome"/>
+          <include name="ep3_tc201_lineTotalUpdatesAfterIncreasingQuantityByReAdding"/>
+          <include name="bug021_escKeyClosesConfirmationModal"/>
+          <include name="ep3_tc210_removedProductDoesNotReappearAfterRefresh"/>
+          <include name="prepareCartScenario"/>
+          <include name="bug026_extremeQuantityHandledGracefully"/>
+          <include name="ep3_tc161_viewCartAfterAddingMultipleProductsListsAll"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ViewCartPageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
