@@ -1,0 +1,1279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="38" passed="26" failed="12" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T12:55:37 UTC" name="Surefire suite" finished-at="2026-12-08T12:59:10 UTC" duration-ms="213221">
+    <groups>
+      <group name="contactus">
+        <method signature="ContactUsPageTest.ep5_tc318_headerLinkOpensContactUs()[pri:1, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc318_headerLinkOpensContactUs" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc319_formShowsAllFields()[pri:2, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc319_formShowsAllFields" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc321_submitShowsConfirmDialog()[pri:3, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc321_submitShowsConfirmDialog" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc322_submitShowsSuccessMessage()[pri:4, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc322_submitShowsSuccessMessage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc323_cancelDialogKeepsForm()[pri:5, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc323_cancelDialogKeepsForm" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc324_specialCharactersInMessageRefused()[pri:6, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc324_specialCharactersInMessageRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc330_submitWithoutAttachment()[pri:7, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc330_submitWithoutAttachment" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc332_blankEmailBlocksSubmit()[pri:8, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc332_blankEmailBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc333_blankNameBlocksSubmit()[pri:9, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc333_blankNameBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc334_blankSubjectBlocksSubmit()[pri:10, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc334_blankSubjectBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc335_blankMessageBlocksSubmit()[pri:11, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc335_blankMessageBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc336_malformedEmailBlocksSubmit()[pri:12, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc336_malformedEmailBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc337_allBlankBlocksSubmit()[pri:13, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc337_allBlankBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc352_homeLinkLeavesContactPage()[pri:14, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc352_homeLinkLeavesContactPage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc353_homeButtonAfterSubmit()[pri:15, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc353_homeButtonAfterSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc354_subscriptionBoxOnHome()[pri:16, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc354_subscriptionBoxOnHome" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc355_subscribeFromHome()[pri:17, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc355_subscribeFromHome" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc356_duplicateSubscriptionRefused()[pri:18, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc356_duplicateSubscriptionRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc361_malformedSubscriptionEmailRefused()[pri:19, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc361_malformedSubscriptionEmailRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc357_subscribeFromContactPage()[pri:20, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc357_subscribeFromContactPage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc338_emailWithoutAtRefused()[pri:21, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc338_emailWithoutAtRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc339_emailWithoutDomainRefused()[pri:22, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc339_emailWithoutDomainRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc340_doubleAtRefused()[pri:23, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc340_doubleAtRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc341_digitsAndSymbolsInNameRefused()[pri:24, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc341_digitsAndSymbolsInNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc343_longNameAccepted()[pri:25, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc343_longNameAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc344_tooLongNameRefused()[pri:26, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc344_tooLongNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc350_whitespaceOnlyNameRefused()[pri:27, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc350_whitespaceOnlyNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc325_arabicTextAccepted()[pri:28, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc325_arabicTextAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc429_plusTagSubdomainEmailAccepted()[pri:29, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc429_plusTagSubdomainEmailAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc431_multiLineMessageAccepted()[pri:30, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc431_multiLineMessageAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc432_keyboardOnlySubmit()[pri:31, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc432_keyboardOnlySubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc433_spaceInsideEmailRefused()[pri:32, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc433_spaceInsideEmailRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc434_emailWithoutTldRefused()[pri:33, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc434_emailWithoutTldRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc435_domainStartingWithDotRefused()[pri:34, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc435_domainStartingWithDotRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc440_paddedValuesAccepted()[pri:35, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc440_paddedValuesAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc441_htmlTagsTreatedAsText()[pri:36, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc441_htmlTagsTreatedAsText" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc442_sqlTextTreatedAsText()[pri:37, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc442_sqlTextTreatedAsText" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc451_directUrlShowsForm()[pri:38, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc451_directUrlShowsForm" class="com.automationexercise.tests.ContactUsPageTest"/>
+      </group> <!-- contactus -->
+      <group name="epic5">
+        <method signature="ContactUsPageTest.ep5_tc318_headerLinkOpensContactUs()[pri:1, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc318_headerLinkOpensContactUs" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc319_formShowsAllFields()[pri:2, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc319_formShowsAllFields" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc321_submitShowsConfirmDialog()[pri:3, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc321_submitShowsConfirmDialog" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc322_submitShowsSuccessMessage()[pri:4, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc322_submitShowsSuccessMessage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc323_cancelDialogKeepsForm()[pri:5, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc323_cancelDialogKeepsForm" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc324_specialCharactersInMessageRefused()[pri:6, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc324_specialCharactersInMessageRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc330_submitWithoutAttachment()[pri:7, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc330_submitWithoutAttachment" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc332_blankEmailBlocksSubmit()[pri:8, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc332_blankEmailBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc333_blankNameBlocksSubmit()[pri:9, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc333_blankNameBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc334_blankSubjectBlocksSubmit()[pri:10, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc334_blankSubjectBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc335_blankMessageBlocksSubmit()[pri:11, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc335_blankMessageBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc336_malformedEmailBlocksSubmit()[pri:12, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc336_malformedEmailBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc337_allBlankBlocksSubmit()[pri:13, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc337_allBlankBlocksSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc352_homeLinkLeavesContactPage()[pri:14, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc352_homeLinkLeavesContactPage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc353_homeButtonAfterSubmit()[pri:15, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc353_homeButtonAfterSubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc354_subscriptionBoxOnHome()[pri:16, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc354_subscriptionBoxOnHome" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc355_subscribeFromHome()[pri:17, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc355_subscribeFromHome" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc356_duplicateSubscriptionRefused()[pri:18, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc356_duplicateSubscriptionRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc361_malformedSubscriptionEmailRefused()[pri:19, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc361_malformedSubscriptionEmailRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc357_subscribeFromContactPage()[pri:20, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc357_subscribeFromContactPage" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc338_emailWithoutAtRefused()[pri:21, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc338_emailWithoutAtRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc339_emailWithoutDomainRefused()[pri:22, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc339_emailWithoutDomainRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc340_doubleAtRefused()[pri:23, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc340_doubleAtRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc341_digitsAndSymbolsInNameRefused()[pri:24, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc341_digitsAndSymbolsInNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc343_longNameAccepted()[pri:25, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc343_longNameAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc344_tooLongNameRefused()[pri:26, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc344_tooLongNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc350_whitespaceOnlyNameRefused()[pri:27, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc350_whitespaceOnlyNameRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc325_arabicTextAccepted()[pri:28, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc325_arabicTextAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc429_plusTagSubdomainEmailAccepted()[pri:29, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc429_plusTagSubdomainEmailAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc431_multiLineMessageAccepted()[pri:30, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc431_multiLineMessageAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc432_keyboardOnlySubmit()[pri:31, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc432_keyboardOnlySubmit" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc433_spaceInsideEmailRefused()[pri:32, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc433_spaceInsideEmailRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc434_emailWithoutTldRefused()[pri:33, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc434_emailWithoutTldRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc435_domainStartingWithDotRefused()[pri:34, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc435_domainStartingWithDotRefused" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc440_paddedValuesAccepted()[pri:35, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc440_paddedValuesAccepted" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc441_htmlTagsTreatedAsText()[pri:36, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc441_htmlTagsTreatedAsText" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc442_sqlTextTreatedAsText()[pri:37, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc442_sqlTextTreatedAsText" class="com.automationexercise.tests.ContactUsPageTest"/>
+        <method signature="ContactUsPageTest.ep5_tc451_directUrlShowsForm()[pri:38, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" name="ep5_tc451_directUrlShowsForm" class="com.automationexercise.tests.ContactUsPageTest"/>
+      </group> <!-- epic5 -->
+    </groups>
+    <test started-at="2026-12-08T12:55:37 UTC" name="Surefire test" finished-at="2026-12-08T12:59:10 UTC" duration-ms="213221">
+      <class name="com.automationexercise.tests.ContactUsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:37 UTC" name="setUp" finished-at="2026-12-08T12:55:42 UTC" duration-ms="5063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:42 UTC" name="openContactUsPage" finished-at="2026-12-08T12:55:42 UTC" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc318_headerLinkOpensContactUs()[pri:1, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:42 UTC" name="ep5_tc318_headerLinkOpensContactUs" description="EP5_TC318 Access Contact Us Page from Header" finished-at="2026-12-08T12:55:46 UTC" duration-ms="4214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc318_headerLinkOpensContactUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:46 UTC" name="tearDown" finished-at="2026-12-08T12:55:46 UTC" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:47 UTC" name="setUp" finished-at="2026-12-08T12:55:50 UTC" duration-ms="3828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:50 UTC" name="openContactUsPage" finished-at="2026-12-08T12:55:50 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc319_formShowsAllFields()[pri:2, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:50 UTC" name="ep5_tc319_formShowsAllFields" description="EP5_TC319 Verify Contact Form Elements Are Available" finished-at="2026-12-08T12:55:52 UTC" duration-ms="1222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc319_formShowsAllFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:52 UTC" name="tearDown" finished-at="2026-12-08T12:55:52 UTC" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:52 UTC" name="setUp" finished-at="2026-12-08T12:55:56 UTC" duration-ms="4560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:56 UTC" name="openContactUsPage" finished-at="2026-12-08T12:55:56 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc321_submitShowsConfirmDialog()[pri:3, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:56 UTC" name="ep5_tc321_submitShowsConfirmDialog" description="EP5_TC321 Submit Support Inquiry with Valid Data &amp; Confirm Alert Message (OK)" finished-at="2026-12-08T12:55:58 UTC" duration-ms="1929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc321_submitShowsConfirmDialog -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:58 UTC" name="tearDown" finished-at="2026-12-08T12:55:58 UTC" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:55:58 UTC" name="setUp" finished-at="2026-12-08T12:56:01 UTC" duration-ms="2476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc322_submitShowsSuccessMessage()[pri:4, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:01 UTC" name="ep5_tc322_submitShowsSuccessMessage" description="EP5_TC322 Verify Success Message After Submitting Support Inquiry" finished-at="2026-12-08T12:56:02 UTC" duration-ms="1735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc322_submitShowsSuccessMessage -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:01 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:01 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:02 UTC" name="tearDown" finished-at="2026-12-08T12:56:03 UTC" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:03 UTC" name="setUp" finished-at="2026-12-08T12:56:05 UTC" duration-ms="2978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:05 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:05 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc323_cancelDialogKeepsForm()[pri:5, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:05 UTC" name="ep5_tc323_cancelDialogKeepsForm" description="EP5_TC323 Cancel Support Inquiry Submission via Alert" finished-at="2026-12-08T12:56:07 UTC" duration-ms="1186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc323_cancelDialogKeepsForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:07 UTC" name="tearDown" finished-at="2026-12-08T12:56:07 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:07 UTC" name="setUp" finished-at="2026-12-08T12:56:09 UTC" duration-ms="2727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:09 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:09 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc324_specialCharactersInMessageRefused()[pri:6, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:09 UTC" name="ep5_tc324_specialCharactersInMessageRefused" description="EP5_TC324 Submit Inquiry with Long Text and Special Characters in Message" finished-at="2026-12-08T12:56:11 UTC" duration-ms="1769" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC324] message with special characters is refused expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC324] message with special characters is refused expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc324_specialCharactersInMessageRefused(ContactUsPageTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc324_specialCharactersInMessageRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:11 UTC" name="tearDown" finished-at="2026-12-08T12:56:12 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:12 UTC" name="setUp" finished-at="2026-12-08T12:56:15 UTC" duration-ms="3048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:15 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:15 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc330_submitWithoutAttachment()[pri:7, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:15 UTC" name="ep5_tc330_submitWithoutAttachment" description="EP5_TC330 Submit Contact Form Without Attachment" finished-at="2026-12-08T12:56:16 UTC" duration-ms="1552" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC330] no success without attachment expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC330] no success without attachment expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc330_submitWithoutAttachment(ContactUsPageTest.java:91)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc330_submitWithoutAttachment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:16 UTC" name="tearDown" finished-at="2026-12-08T12:56:16 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:16 UTC" name="setUp" finished-at="2026-12-08T12:56:18 UTC" duration-ms="1908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc332_blankEmailBlocksSubmit()[pri:8, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:18 UTC" name="ep5_tc332_blankEmailBlocksSubmit" description="EP5_TC332 Submit Contact Form with Blank Email Field" finished-at="2026-12-08T12:56:19 UTC" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc332_blankEmailBlocksSubmit -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:18 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:18 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:19 UTC" name="tearDown" finished-at="2026-12-08T12:56:19 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:19 UTC" name="setUp" finished-at="2026-12-08T12:56:23 UTC" duration-ms="3909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:23 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:23 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc333_blankNameBlocksSubmit()[pri:9, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:23 UTC" name="ep5_tc333_blankNameBlocksSubmit" description="EP5_TC333 Submit Contact Form with Blank Name Field" finished-at="2026-12-08T12:56:25 UTC" duration-ms="1615" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC333] blank name blocks submit expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC333] blank name blocks submit expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc333_blankNameBlocksSubmit(ContactUsPageTest.java:109)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc333_blankNameBlocksSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:25 UTC" name="tearDown" finished-at="2026-12-08T12:56:25 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:25 UTC" name="setUp" finished-at="2026-12-08T12:56:26 UTC" duration-ms="957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc334_blankSubjectBlocksSubmit()[pri:10, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:26 UTC" name="ep5_tc334_blankSubjectBlocksSubmit" description="EP5_TC334 Submit Contact Form with Blank Subject Field" finished-at="2026-12-08T12:56:26 UTC" duration-ms="190" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"input[data-qa='name']"}
+  (Session info: MicrosoftEdge=158.0.4370.61)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [d2d1148820cbc40488b9dd5ed7bfdae9, findElement {value=input[data-qa='name'], using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5892, ms:edgeOptions: {debuggerAddress: localhost:40703}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40703/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d2d1148820cbc40488b9dd5ed7bfdae9]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input[data-qa='name']"}
+  (Session info: MicrosoftEdge=158.0.4370.61)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [d2d1148820cbc40488b9dd5ed7bfdae9, findElement {value=input[data-qa='name'], using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5892, ms:edgeOptions: {debuggerAddress: localhost:40703}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40703/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d2d1148820cbc40488b9dd5ed7bfdae9
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.automationexercise.pages.ContactUsPage.fillName(ContactUsPage.java:43)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc334_blankSubjectBlocksSubmit(ContactUsPageTest.java:115)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc334_blankSubjectBlocksSubmit -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:26 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:26 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:26 UTC" name="tearDown" finished-at="2026-12-08T12:56:26 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:26 UTC" name="setUp" finished-at="2026-12-08T12:56:30 UTC" duration-ms="3503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:30 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:30 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc335_blankMessageBlocksSubmit()[pri:11, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:30 UTC" name="ep5_tc335_blankMessageBlocksSubmit" description="EP5_TC335 Submit Contact Form with Blank Message Field" finished-at="2026-12-08T12:56:31 UTC" duration-ms="1419" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC335] blank message blocks submit expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC335] blank message blocks submit expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc335_blankMessageBlocksSubmit(ContactUsPageTest.java:127)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc335_blankMessageBlocksSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:31 UTC" name="tearDown" finished-at="2026-12-08T12:56:32 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:32 UTC" name="setUp" finished-at="2026-12-08T12:56:34 UTC" duration-ms="2351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:34 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:34 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc336_malformedEmailBlocksSubmit()[pri:12, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:34 UTC" name="ep5_tc336_malformedEmailBlocksSubmit" description="EP5_TC336 Submit Contact Form with Invalid Email Format" finished-at="2026-12-08T12:56:35 UTC" duration-ms="1373" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC336] email field is flagged expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC336] email field is flagged expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc336_malformedEmailBlocksSubmit(ContactUsPageTest.java:137)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc336_malformedEmailBlocksSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:35 UTC" name="tearDown" finished-at="2026-12-08T12:56:36 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:36 UTC" name="setUp" finished-at="2026-12-08T12:56:39 UTC" duration-ms="3350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:39 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:39 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc337_allBlankBlocksSubmit()[pri:13, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:39 UTC" name="ep5_tc337_allBlankBlocksSubmit" description="EP5_TC337 Submit Contact Form with All Fields Blank" finished-at="2026-12-08T12:56:39 UTC" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc337_allBlankBlocksSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:39 UTC" name="tearDown" finished-at="2026-12-08T12:56:40 UTC" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:40 UTC" name="setUp" finished-at="2026-12-08T12:56:43 UTC" duration-ms="3591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc352_homeLinkLeavesContactPage()[pri:14, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:43 UTC" name="ep5_tc352_homeLinkLeavesContactPage" description="EP5_TC352 Return Home After Contacting Support" finished-at="2026-12-08T12:56:47 UTC" duration-ms="3365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc352_homeLinkLeavesContactPage -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:43 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:43 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:47 UTC" name="tearDown" finished-at="2026-12-08T12:56:47 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:47 UTC" name="setUp" finished-at="2026-12-08T12:56:51 UTC" duration-ms="4284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc353_homeButtonAfterSubmit()[pri:15, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:51 UTC" name="ep5_tc353_homeButtonAfterSubmit" description="EP5_TC353 Return Home After Successful Submission" finished-at="2026-12-08T12:56:56 UTC" duration-ms="5316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc353_homeButtonAfterSubmit -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:51 UTC" name="openContactUsPage" finished-at="2026-12-08T12:56:51 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:56 UTC" name="tearDown" finished-at="2026-12-08T12:56:56 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:56:56 UTC" name="setUp" finished-at="2026-12-08T12:57:01 UTC" duration-ms="4617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:01 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:01 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc354_subscriptionBoxOnHome()[pri:16, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:01 UTC" name="ep5_tc354_subscriptionBoxOnHome" description="EP5_TC354 Verify Subscription Section in Home Footer" finished-at="2026-12-08T12:57:04 UTC" duration-ms="3032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc354_subscriptionBoxOnHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:04 UTC" name="tearDown" finished-at="2026-12-08T12:57:04 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:04 UTC" name="setUp" finished-at="2026-12-08T12:57:08 UTC" duration-ms="4191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:08 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:08 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc355_subscribeFromHome()[pri:17, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:08 UTC" name="ep5_tc355_subscribeFromHome" description="EP5_TC355 Subscribe to Newsletter from Home Footer" finished-at="2026-12-08T12:57:12 UTC" duration-ms="4257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc355_subscribeFromHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:12 UTC" name="tearDown" finished-at="2026-12-08T12:57:13 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:13 UTC" name="setUp" finished-at="2026-12-08T12:57:17 UTC" duration-ms="4240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:17 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:17 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc356_duplicateSubscriptionRefused()[pri:18, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:17 UTC" name="ep5_tc356_duplicateSubscriptionRefused" description="EP5_TC356 Subscribe Twice with the Same Registered Email" finished-at="2026-12-08T12:57:24 UTC" duration-ms="7237" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC356] duplicate email refused expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC356] duplicate email refused expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc356_duplicateSubscriptionRefused(ContactUsPageTest.java:186)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc356_duplicateSubscriptionRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:24 UTC" name="tearDown" finished-at="2026-12-08T12:57:24 UTC" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:24 UTC" name="setUp" finished-at="2026-12-08T12:57:28 UTC" duration-ms="3377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:28 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:28 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc361_malformedSubscriptionEmailRefused()[pri:19, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:28 UTC" name="ep5_tc361_malformedSubscriptionEmailRefused" description="EP5_TC361 Submit Subscription Box with Invalid Email Format" finished-at="2026-12-08T12:57:28 UTC" duration-ms="699" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#susbscribe_email"}
+  (Session info: MicrosoftEdge=158.0.4370.61)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [6131148bac5f02b0bfbfcfbedd09d559, findElement {value=susbscribe_email, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8613, ms:edgeOptions: {debuggerAddress: localhost:46291}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46291/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6131148bac5f02b0bfbfcfbedd09d559]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#susbscribe_email"}
+  (Session info: MicrosoftEdge=158.0.4370.61)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [6131148bac5f02b0bfbfcfbedd09d559, findElement {value=susbscribe_email, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8613, ms:edgeOptions: {debuggerAddress: localhost:46291}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46291/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6131148bac5f02b0bfbfcfbedd09d559
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+at com.automationexercise.pages.ContactUsPage.subscribe(ContactUsPage.java:73)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc361_malformedSubscriptionEmailRefused(ContactUsPageTest.java:192)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc361_malformedSubscriptionEmailRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:29 UTC" name="tearDown" finished-at="2026-12-08T12:57:29 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:29 UTC" name="setUp" finished-at="2026-12-08T12:57:33 UTC" duration-ms="4377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:33 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:33 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc357_subscribeFromContactPage()[pri:20, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:33 UTC" name="ep5_tc357_subscribeFromContactPage" description="EP5_TC357 Subscribe to Newsletter from Contact Us Page Footer" finished-at="2026-12-08T12:57:34 UTC" duration-ms="1224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc357_subscribeFromContactPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:34 UTC" name="tearDown" finished-at="2026-12-08T12:57:34 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:34 UTC" name="setUp" finished-at="2026-12-08T12:57:38 UTC" duration-ms="4178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc338_emailWithoutAtRefused()[pri:21, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:38 UTC" name="ep5_tc338_emailWithoutAtRefused" description="EP5_TC338 Submit Contact Form with Email Missing the &#039;@&#039; Symbol" finished-at="2026-12-08T12:57:40 UTC" duration-ms="1450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc338_emailWithoutAtRefused -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:38 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:38 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:40 UTC" name="tearDown" finished-at="2026-12-08T12:57:40 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:40 UTC" name="setUp" finished-at="2026-12-08T12:57:43 UTC" duration-ms="3285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:43 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:43 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc339_emailWithoutDomainRefused()[pri:22, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:43 UTC" name="ep5_tc339_emailWithoutDomainRefused" description="EP5_TC339 Submit Contact Form with Email Missing the Domain" finished-at="2026-12-08T12:57:46 UTC" duration-ms="2266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc339_emailWithoutDomainRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:46 UTC" name="tearDown" finished-at="2026-12-08T12:57:46 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:46 UTC" name="setUp" finished-at="2026-12-08T12:57:50 UTC" duration-ms="3903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc340_doubleAtRefused()[pri:23, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:50 UTC" name="ep5_tc340_doubleAtRefused" description="EP5_TC340 Submit Contact Form with Two &#039;@&#039; Symbols in Email" finished-at="2026-12-08T12:57:51 UTC" duration-ms="1419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc340_doubleAtRefused -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:50 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:50 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:51 UTC" name="tearDown" finished-at="2026-12-08T12:57:51 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:51 UTC" name="setUp" finished-at="2026-12-08T12:57:55 UTC" duration-ms="4011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:55 UTC" name="openContactUsPage" finished-at="2026-12-08T12:57:55 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc341_digitsAndSymbolsInNameRefused()[pri:24, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:55 UTC" name="ep5_tc341_digitsAndSymbolsInNameRefused" description="EP5_TC341 Submit Contact Form with Digits and Symbols in Name" finished-at="2026-12-08T12:57:56 UTC" duration-ms="1278" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC341] digits and symbols in name refused expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC341] digits and symbols in name refused expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc341_digitsAndSymbolsInNameRefused(ContactUsPageTest.java:242)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc341_digitsAndSymbolsInNameRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:57 UTC" name="tearDown" finished-at="2026-12-08T12:57:57 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:57:57 UTC" name="setUp" finished-at="2026-12-08T12:58:00 UTC" duration-ms="3234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:00 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:00 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc343_longNameAccepted()[pri:25, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:00 UTC" name="ep5_tc343_longNameAccepted" description="EP5_TC343 Submit Contact Form with Name at Maximum Length (255 Characters)" finished-at="2026-12-08T12:58:02 UTC" duration-ms="2052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc343_longNameAccepted -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:02 UTC" name="tearDown" finished-at="2026-12-08T12:58:02 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:02 UTC" name="setUp" finished-at="2026-12-08T12:58:06 UTC" duration-ms="4139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:06 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:06 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc344_tooLongNameRefused()[pri:26, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:06 UTC" name="ep5_tc344_tooLongNameRefused" description="EP5_TC344 Submit Contact Form with Name Beyond Maximum Length (1000 Characters)" finished-at="2026-12-08T12:58:09 UTC" duration-ms="2905" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC344] 1000-character name refused or flagged expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC344] 1000-character name refused or flagged expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc344_tooLongNameRefused(ContactUsPageTest.java:271)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc344_tooLongNameRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:09 UTC" name="tearDown" finished-at="2026-12-08T12:58:09 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:09 UTC" name="setUp" finished-at="2026-12-08T12:58:12 UTC" duration-ms="2985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:12 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:12 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc350_whitespaceOnlyNameRefused()[pri:27, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:12 UTC" name="ep5_tc350_whitespaceOnlyNameRefused" description="EP5_TC350 Submit Contact Form with a Whitespace-Only Name" finished-at="2026-12-08T12:58:13 UTC" duration-ms="1088" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC350] whitespace-only name treated as empty expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC350] whitespace-only name treated as empty expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc350_whitespaceOnlyNameRefused(ContactUsPageTest.java:285)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc350_whitespaceOnlyNameRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:14 UTC" name="tearDown" finished-at="2026-12-08T12:58:14 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:14 UTC" name="setUp" finished-at="2026-12-08T12:58:17 UTC" duration-ms="3553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc325_arabicTextAccepted()[pri:28, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:17 UTC" name="ep5_tc325_arabicTextAccepted" description="EP5_TC325 Submit Contact Form with Arabic and Unicode Text" finished-at="2026-12-08T12:58:19 UTC" duration-ms="1565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc325_arabicTextAccepted -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:17 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:17 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:19 UTC" name="tearDown" finished-at="2026-12-08T12:58:19 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:19 UTC" name="setUp" finished-at="2026-12-08T12:58:23 UTC" duration-ms="3696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:23 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:23 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc429_plusTagSubdomainEmailAccepted()[pri:29, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:23 UTC" name="ep5_tc429_plusTagSubdomainEmailAccepted" description="EP5_TC429 Submit Contact Form with Plus-Tag Email on a Subdomain" finished-at="2026-12-08T12:58:24 UTC" duration-ms="1456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc429_plusTagSubdomainEmailAccepted -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:24 UTC" name="tearDown" finished-at="2026-12-08T12:58:24 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:24 UTC" name="setUp" finished-at="2026-12-08T12:58:28 UTC" duration-ms="3919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc431_multiLineMessageAccepted()[pri:30, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:28 UTC" name="ep5_tc431_multiLineMessageAccepted" description="EP5_TC431 Submit Contact Form with a Multi-Line Message" finished-at="2026-12-08T12:58:29 UTC" duration-ms="1103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc431_multiLineMessageAccepted -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:28 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:28 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:29 UTC" name="tearDown" finished-at="2026-12-08T12:58:29 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:29 UTC" name="setUp" finished-at="2026-12-08T12:58:33 UTC" duration-ms="3447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:33 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:33 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc432_keyboardOnlySubmit()[pri:31, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:33 UTC" name="ep5_tc432_keyboardOnlySubmit" description="EP5_TC432 Submit Contact Form Using Keyboard Only" finished-at="2026-12-08T12:58:34 UTC" duration-ms="1251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc432_keyboardOnlySubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:34 UTC" name="tearDown" finished-at="2026-12-08T12:58:34 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:34 UTC" name="setUp" finished-at="2026-12-08T12:58:39 UTC" duration-ms="5134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:39 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:39 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc433_spaceInsideEmailRefused()[pri:32, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:39 UTC" name="ep5_tc433_spaceInsideEmailRefused" description="EP5_TC433 Submit Contact Form with a Space Inside the Email" finished-at="2026-12-08T12:58:41 UTC" duration-ms="1695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc433_spaceInsideEmailRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:41 UTC" name="tearDown" finished-at="2026-12-08T12:58:41 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:41 UTC" name="setUp" finished-at="2026-12-08T12:58:45 UTC" duration-ms="3666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:45 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:45 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc434_emailWithoutTldRefused()[pri:33, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:45 UTC" name="ep5_tc434_emailWithoutTldRefused" description="EP5_TC434 Submit Contact Form with Email Missing the Top-Level Domain" finished-at="2026-12-08T12:58:46 UTC" duration-ms="1548" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP5_TC434] email field is flagged expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP5_TC434] email field is flagged expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ContactUsPageTest.ep5_tc434_emailWithoutTldRefused(ContactUsPageTest.java:360)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc434_emailWithoutTldRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:46 UTC" name="tearDown" finished-at="2026-12-08T12:58:46 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:46 UTC" name="setUp" finished-at="2026-12-08T12:58:50 UTC" duration-ms="3122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:50 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:50 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc435_domainStartingWithDotRefused()[pri:34, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:50 UTC" name="ep5_tc435_domainStartingWithDotRefused" description="EP5_TC435 Submit Contact Form with Email Starting the Domain with a Dot" finished-at="2026-12-08T12:58:51 UTC" duration-ms="1782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc435_domainStartingWithDotRefused -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:51 UTC" name="tearDown" finished-at="2026-12-08T12:58:51 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:51 UTC" name="setUp" finished-at="2026-12-08T12:58:54 UTC" duration-ms="3033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc440_paddedValuesAccepted()[pri:35, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:54 UTC" name="ep5_tc440_paddedValuesAccepted" description="EP5_TC440 Submit Contact Form with Leading and Trailing Spaces in Fields" finished-at="2026-12-08T12:58:56 UTC" duration-ms="1313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc440_paddedValuesAccepted -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:54 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:54 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:56 UTC" name="tearDown" finished-at="2026-12-08T12:58:56 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:56 UTC" name="setUp" finished-at="2026-12-08T12:58:59 UTC" duration-ms="3487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc441_htmlTagsTreatedAsText()[pri:36, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:59 UTC" name="ep5_tc441_htmlTagsTreatedAsText" description="EP5_TC441 Submit Contact Form with HTML/Script Tags in Message" finished-at="2026-12-08T12:59:00 UTC" duration-ms="1091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc441_htmlTagsTreatedAsText -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:58:59 UTC" name="openContactUsPage" finished-at="2026-12-08T12:58:59 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:00 UTC" name="tearDown" finished-at="2026-12-08T12:59:00 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:00 UTC" name="setUp" finished-at="2026-12-08T12:59:04 UTC" duration-ms="3634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep5_tc442_sqlTextTreatedAsText()[pri:37, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:04 UTC" name="ep5_tc442_sqlTextTreatedAsText" description="EP5_TC442 Submit Contact Form with SQL Injection Text" finished-at="2026-12-08T12:59:05 UTC" duration-ms="1110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc442_sqlTextTreatedAsText -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:04 UTC" name="openContactUsPage" finished-at="2026-12-08T12:59:04 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:05 UTC" name="tearDown" finished-at="2026-12-08T12:59:05 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:05 UTC" name="setUp" finished-at="2026-12-08T12:59:09 UTC" duration-ms="3736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openContactUsPage()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:09 UTC" name="openContactUsPage" finished-at="2026-12-08T12:59:09 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openContactUsPage -->
+        <test-method signature="ep5_tc451_directUrlShowsForm()[pri:38, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:09 UTC" name="ep5_tc451_directUrlShowsForm" description="EP5_TC451 Open Contact Us Page Directly by URL" finished-at="2026-12-08T12:59:10 UTC" duration-ms="1219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep5_tc451_directUrlShowsForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ContactUsPageTest@75c072cb]" started-at="2026-12-08T12:59:10 UTC" name="tearDown" finished-at="2026-12-08T12:59:10 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.tests.ContactUsPageTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
