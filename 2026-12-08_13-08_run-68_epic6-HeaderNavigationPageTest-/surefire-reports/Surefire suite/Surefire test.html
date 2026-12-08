@@ -1,0 +1,1338 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>28/20/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 08 12:55:41 UTC 2026</td>
+</tr>
+<tr><td>Total time:</td><td>769 seconds (769871 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent()'><b>ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC021 Verify opening another test case does not hide the page content</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.TestCasesPage$$Lambda/0x000000002d283800@3c87e6b7
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 16338, ms:edgeOptions: {debuggerAddress: localhost:42563}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:42563/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2cd6c85d93760a3e10439112e135a82
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.TestCasesPage.openScenario(TestCasesPage.java:237)
+	at com.automationexercise.tests.TestCasesPageTest.ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent(TestCasesPageTest.java:131)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1302779492", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1302779492'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.TestCasesPage$$Lambda/0x000000002d283800@3c87e6b7
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 16338, ms:edgeOptions: {debuggerAddress: localhost:42563}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:42563/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2cd6c85d93760a3e10439112e135a82
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.TestCasesPage.openScenario(TestCasesPage.java:237)
+	at com.automationexercise.tests.TestCasesPageTest.ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent(TestCasesPageTest.java:131)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>32</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks()'><b>ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC031 Verify tapping the hamburger again collapses the navigation links</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4170, ms:edgeOptions: {debuggerAddress: localhost:33085}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:33085/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 43549a4888e13451a77a45c09ca1bcac
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks(ResponsiveLayoutPageTest.java:72)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace796553753", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace796553753'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4170, ms:edgeOptions: {debuggerAddress: localhost:33085}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:33085/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 43549a4888e13451a77a45c09ca1bcac
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks(ResponsiveLayoutPageTest.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>32</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc016_verifyBannerTestCasesButtonOpensSamePage()'><b>ep6_tc016_verifyBannerTestCasesButtonOpensSamePage</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC016 Verify the banner 'Test Cases' button opens the same page</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC016 | epic6 | testcases] Test Cases page should open at /test_cases but URL was https://www.automationexercise.com/test_cases expected [true] but found [false]
+	at com.automationexercise.tests.TestCasesPageTest.ep6_tc016_verifyBannerTestCasesButtonOpensSamePage(TestCasesPageTest.java:53)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1529010337", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1529010337'><pre>java.lang.AssertionError: [EP6_TC016 | epic6 | testcases] Test Cases page should open at /test_cases but URL was https://www.automationexercise.com/test_cases expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.TestCasesPageTest.ep6_tc016_verifyBannerTestCasesButtonOpensSamePage(TestCasesPageTest.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>17</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px()'><b>ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC028 Verify a hamburger toggle replaces the navigation menu below 768 px</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC028 | epic6 | responsive] Hamburger toggle should be displayed. expected [true] but found [false]
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px(ResponsiveLayoutPageTest.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1155757579", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1155757579'><pre>java.lang.AssertionError: [EP6_TC028 | epic6 | responsive] Hamburger toggle should be displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px(ResponsiveLayoutPageTest.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>3</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation()'><b>ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC049 Verify navigation toggle in mobile landscape orientation</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC049 | epic6 | responsive] All navigation links should be reachable.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation(ResponsiveLayoutPageTest.java:113)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace791408866", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace791408866'><pre>java.lang.AssertionError: [EP6_TC049 | epic6 | responsive] All navigation links should be reachable.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation(ResponsiveLayoutPageTest.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>3</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage()'><b>ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC030 Verify tapping the hamburger shows links and Products opens the products page</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 3772, ms:edgeOptions: {debuggerAddress: localhost:35201}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35201/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 242bf12c945fbb27ecb139b0d181135d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage(ResponsiveLayoutPageTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1788380050", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1788380050'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 3772, ms:edgeOptions: {debuggerAddress: localhost:35201}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35201/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 242bf12c945fbb27ecb139b0d181135d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage(ResponsiveLayoutPageTest.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>33</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser()'><b>ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC006 Verify all standard header links are present for a logged-out user</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC006 | epic6 | header] Header should show the 8 standard links in order.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser(HeaderNavigationPageTest.java:98)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1541942595", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1541942595'><pre>java.lang.AssertionError: [EP6_TC006 | epic6 | header] Header should show the 8 standard links in order.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser(HeaderNavigationPageTest.java:98)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>37</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation()'><b>ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC013 Verify browser Back and Forward buttons work after header navigation</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8722, ms:edgeOptions: {debuggerAddress: localhost:35203}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35203/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5db1959116d78c6170c2d593d7a99f17
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation(HeaderNavigationPageTest.java:190)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1112940474", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1112940474'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8722, ms:edgeOptions: {debuggerAddress: localhost:35203}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35203/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5db1959116d78c6170c2d593d7a99f17
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation(HeaderNavigationPageTest.java:190)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>32</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc040_verifyCartPageOpensFromHeaderForGuest()'><b>ep6_tc040_verifyCartPageOpensFromHeaderForGuest</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC040 Verify the Cart page opens from the header for a guest</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC040 | epic6 | header] Header should be displayed on the cart page.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc040_verifyCartPageOpensFromHeaderForGuest(HeaderNavigationPageTest.java:269)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1511004956", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1511004956'><pre>java.lang.AssertionError: [EP6_TC040 | epic6 | header] Header should be displayed on the cart page.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc040_verifyCartPageOpensFromHeaderForGuest(HeaderNavigationPageTest.java:269)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>2</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc012_verifyHomeLinkReturnsToHomePageFromAnyOtherPage()'><b>ep6_tc012_verifyHomeLinkReturnsToHomePageFromAnyOtherPage</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC012 Verify the Home link returns to the home page from any other page</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .shop-menu ul.navbar-nav
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8133, ms:edgeOptions: {debuggerAddress: localhost:46031}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46031/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 11a3329d22922118e28e1d3df1128d57
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.openPage(HeaderNavigationPage.java:135)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc012_verifyHomeLinkReturnsToHomePageFromAnyOtherPage(HeaderNavigationPageTest.java:180)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1097069005", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1097069005'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: .shop-menu ul.navbar-nav
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8133, ms:edgeOptions: {debuggerAddress: localhost:46031}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46031/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 11a3329d22922118e28e1d3df1128d57
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.openPage(HeaderNavigationPage.java:135)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc012_verifyHomeLinkReturnsToHomePageFromAnyOtherPage(HeaderNavigationPageTest.java:180)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>61</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn()'><b>ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC011 Verify navigating from Home to Products, Cart and Contact us in turn</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7765, ms:edgeOptions: {debuggerAddress: localhost:36861}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36861/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: af3ba453b3244aa02a7cee94f42baff9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn(HeaderNavigationPageTest.java:161)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace46259342", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace46259342'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7765, ms:edgeOptions: {debuggerAddress: localhost:36861}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36861/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: af3ba453b3244aa02a7cee94f42baff9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn(HeaderNavigationPageTest.java:161)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>33</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport()'><b>ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC050 Verify Cart and Contact us pages are usable on a mobile viewport</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5143, ms:edgeOptions: {debuggerAddress: localhost:36977}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36977/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ff4e1dade7a75b6a09ade2244e8336ad
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport(ResponsiveLayoutPageTest.java:125)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1324262781", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1324262781'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5143, ms:edgeOptions: {debuggerAddress: localhost:36977}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36977/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ff4e1dade7a75b6a09ade2244e8336ad
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport(ResponsiveLayoutPageTest.java:125)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>33</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint()'><b>ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC029 Verify the layout switch at the 768 px breakpoint</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC029 | epic6 | responsive] At 767 px the hamburger toggle should be displayed. expected [true] but found [false]
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint(ResponsiveLayoutPageTest.java:40)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace50720817", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace50720817'><pre>java.lang.AssertionError: [EP6_TC029 | epic6 | responsive] At 767 px the hamburger toggle should be displayed. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint(ResponsiveLayoutPageTest.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>2</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage()'><b>ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC008 Verify header is displayed with the same links on every main page</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC008 | epic6 | header] Header links on /products should match the standard 8 links.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage(HeaderNavigationPageTest.java:121)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1970779713", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1970779713'><pre>java.lang.AssertionError: [EP6_TC008 | epic6 | header] Header links on /products should match the standard 8 links.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage(HeaderNavigationPageTest.java:121)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>2</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly()'><b>ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC041 Verify main pages open when their URLs are typed directly</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC041 | epic6 | header] /products should show the header.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly(HeaderNavigationPageTest.java:278)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1366212088", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1366212088'><pre>java.lang.AssertionError: [EP6_TC041 | epic6 | header] /products should show the header.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly(HeaderNavigationPageTest.java:278)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>1</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc042_verifyNonExistentUrlDoesNotExposeServerError()'><b>ep6_tc042_verifyNonExistentUrlDoesNotExposeServerError</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC042 Verify a non-existent URL does not expose a server error</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: #slider h1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 10950, ms:edgeOptions: {debuggerAddress: localhost:43361}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43361/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e56897228d1fc0938710f015490af848
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HomePage.waitForVisible(HomePage.java:81)
+	at com.automationexercise.pages.HomePage.getBannerHeadingText(HomePage.java:227)
+	at com.automationexercise.tests.HeaderNavigationPageTest.assertHomeContentDisplayed(HeaderNavigationPageTest.java:86)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc042_verifyNonExistentUrlDoesNotExposeServerError(HeaderNavigationPageTest.java:303)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1028259121", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1028259121'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: #slider h1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 10950, ms:edgeOptions: {debuggerAddress: localhost:43361}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43361/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e56897228d1fc0938710f015490af848
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HomePage.waitForVisible(HomePage.java:81)
+	at com.automationexercise.pages.HomePage.getBannerHeadingText(HomePage.java:227)
+	at com.automationexercise.tests.HeaderNavigationPageTest.assertHomeContentDisplayed(HeaderNavigationPageTest.java:86)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc042_verifyNonExistentUrlDoesNotExposeServerError(HeaderNavigationPageTest.java:303)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>33</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu()'><b>ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC060 Verify Signup / Login opens from the mobile hamburger menu</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5508, ms:edgeOptions: {debuggerAddress: localhost:40797}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40797/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 18cb796ec2ec4b048eef2e85b9b83b3b
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu(ResponsiveLayoutPageTest.java:146)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2114629072", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2114629072'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: button.navbar-toggle
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5508, ms:edgeOptions: {debuggerAddress: localhost:40797}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40797/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 18cb796ec2ec4b048eef2e85b9b83b3b
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ResponsiveLayoutPage.waitForVisible(ResponsiveLayoutPage.java:43)
+	at com.automationexercise.pages.ResponsiveLayoutPage.safeClick(ResponsiveLayoutPage.java:71)
+	at com.automationexercise.pages.ResponsiveLayoutPage.clickHamburgerToggle(ResponsiveLayoutPage.java:154)
+	at com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu(ResponsiveLayoutPageTest.java:146)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>33</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey()'><b>ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC037 Verify header links are reachable by keyboard Tab key</td>
+<td><div><pre>java.lang.AssertionError: [EP6_TC037 | epic6 | header] Tab should move focus through the header links in order.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey(HeaderNavigationPageTest.java:230)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1273879638", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1273879638'><pre>java.lang.AssertionError: [EP6_TC037 | epic6 | header] Tab should move focus through the header links in order.: Lists differ at element [1]: Products !=  Products expected [Products] but found [ Products]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:1656)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey(HeaderNavigationPageTest.java:230)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>2</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages()'><b>ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC056 Verify the logged-in session is kept while navigating between pages</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 11914, ms:edgeOptions: {debuggerAddress: localhost:37869}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37869/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d3282514050ec9420ae7491ba12ac6ae
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages(HeaderNavigationPageTest.java:333)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2016146960", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2016146960'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 11914, ms:edgeOptions: {debuggerAddress: localhost:37869}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37869/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d3282514050ec9420ae7491ba12ac6ae
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages(HeaderNavigationPageTest.java:333)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>35</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage()'><b>ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC014 Verify clicking the link of the page already open does not break the page</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9086, ms:edgeOptions: {debuggerAddress: localhost:40417}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40417/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 076e188d58684deb3f99207df96d550e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage(HeaderNavigationPageTest.java:214)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace13918250", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace13918250'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //div[contains(@class,&apos;shop-menu&apos;)]//ul/li/a[normalize-space(.)=&apos;Products&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9086, ms:edgeOptions: {debuggerAddress: localhost:40417}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40417/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 076e188d58684deb3f99207df96d550e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.HeaderNavigationPage.waitForVisible(HeaderNavigationPage.java:56)
+	at com.automationexercise.pages.HeaderNavigationPage.clickLinkAndWaitForNavigation(HeaderNavigationPage.java:119)
+	at com.automationexercise.pages.HeaderNavigationPage.clickHeaderLink(HeaderNavigationPage.java:147)
+	at com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage(HeaderNavigationPageTest.java:214)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>32</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc017_verifyTestCasesPageListsAllScenariosInOrder()'><b>ep6_tc017_verifyTestCasesPageListsAllScenariosInOrder</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC017 Verify the Test Cases page lists all scenarios in order</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc038_verifyLoggedInHeaderPersistsAfterPageRefresh()'><b>ep6_tc038_verifyLoggedInHeaderPersistsAfterPageRefresh</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC038 Verify logged-in header persists after page refresh</td>
+<td></td>
+<td>13</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc047_verifyScrollUpArrowWorksOnLongPageOtherThanHome()'><b>ep6_tc047_verifyScrollUpArrowWorksOnLongPageOtherThanHome</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC047 Verify the scroll-up arrow works on a long page other than home</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ResponsiveLayoutPageTest.ep6_tc032_verifyHomePageContentFitsMobileViewportWithoutHorizontalScroll()'><b>ep6_tc032_verifyHomePageContentFitsMobileViewportWithoutHorizontalScroll</b><br>Test class: com.automationexercise.tests.ResponsiveLayoutPageTest<br>Test method: EP6_TC032 Verify the home page content fits a mobile viewport without horizontal scroll</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ResponsiveLayoutPageTest@14a2f921</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc020_verifyFirstAndLastTestCasesOpenTheirSteps()'><b>ep6_tc020_verifyFirstAndLastTestCasesOpenTheirSteps</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC020 Verify first and last test cases open their steps</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.VideoTutorialsPageTest.ep6_tc046_verifyVideoTutorialsLinkPointsToOfficialHttpsYouTubeChannel()'><b>ep6_tc046_verifyVideoTutorialsLinkPointsToOfficialHttpsYouTubeChannel</b><br>Test class: com.automationexercise.tests.VideoTutorialsPageTest<br>Test method: EP6_TC046 Verify the Video Tutorials link points to the official HTTPS YouTube channel</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.VideoTutorialsPageTest@2b6856dd</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc019_verifyEachDisplayedStepDescribesActionOrExpectedResult()'><b>ep6_tc019_verifyEachDisplayedStepDescribesActionOrExpectedResult</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC019 Verify each displayed step describes an action or an expected result</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.VideoTutorialsPageTest.ep6_tc023_verifyVideoTutorialsLinkWorksFromNonHomePage()'><b>ep6_tc023_verifyVideoTutorialsLinkWorksFromNonHomePage</b><br>Test class: com.automationexercise.tests.VideoTutorialsPageTest<br>Test method: EP6_TC023 Verify the Video Tutorials link works from a non-home page</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.VideoTutorialsPageTest@2b6856dd</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc009_verifyHeaderRevertsToGuestLinksAfterLogout()'><b>ep6_tc009_verifyHeaderRevertsToGuestLinksAfterLogout</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC009 Verify header reverts to guest links after Logout</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc025_verifyScrollUpArrowAppearsAfterScrollingDown()'><b>ep6_tc025_verifyScrollUpArrowAppearsAfterScrollingDown</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC025 Verify the scroll-up arrow appears after scrolling down</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc026_verifyClickingArrowScrollsSmoothlyBackToTop()'><b>ep6_tc026_verifyClickingArrowScrollsSmoothlyBackToTop</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC026 Verify clicking the arrow scrolls smoothly back to the top</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc059_verifyScrollUpArrowDoesNotCoverFooterOrSubscriptionControls()'><b>ep6_tc059_verifyScrollUpArrowDoesNotCoverFooterOrSubscriptionControls</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC059 Verify the scroll-up arrow does not cover footer or subscription controls</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc043_verifyIntroTextAndFeedbackSectionOnTestCasesPage()'><b>ep6_tc043_verifyIntroTextAndFeedbackSectionOnTestCasesPage</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC043 Verify intro text and Feedback section on the Test Cases page</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.VideoTutorialsPageTest.ep6_tc022_verifyVideoTutorialsLinkRedirectsToYouTubeChannel()'><b>ep6_tc022_verifyVideoTutorialsLinkRedirectsToYouTubeChannel</b><br>Test class: com.automationexercise.tests.VideoTutorialsPageTest<br>Test method: EP6_TC022 Verify the Video Tutorials link redirects to the YouTube channel</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.VideoTutorialsPageTest@2b6856dd</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc027_verifyArrowHidesAgainWhenUserManuallyReturnsToTop()'><b>ep6_tc027_verifyArrowHidesAgainWhenUserManuallyReturnsToTop</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC027 Verify the arrow hides again when the user manually returns to the top</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc045_verifyTestCasesPageLayoutOnMobileViewport()'><b>ep6_tc045_verifyTestCasesPageLayoutOnMobileViewport</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC045 Verify the Test Cases page layout on a mobile viewport</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc018_verifySelectingTestCaseDisplaysItsDetailedSteps()'><b>ep6_tc018_verifySelectingTestCaseDisplaysItsDetailedSteps</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC018 Verify selecting a test case displays its detailed steps</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc007_verifyHeaderShowsLogoutDeleteAccountAndUsernameWhenLoggedIn()'><b>ep6_tc007_verifyHeaderShowsLogoutDeleteAccountAndUsernameWhenLoggedIn</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC007 Verify header shows Logout, Delete Account and username when logged in</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc039_verifyContactUsPageOpensFromHeader()'><b>ep6_tc039_verifyContactUsPageOpensFromHeader</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC039 Verify the Contact us page opens from the header</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc015_verifyTestCasesHeaderLinkOpensTestCasesPage()'><b>ep6_tc015_verifyTestCasesHeaderLinkOpensTestCasesPage</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC015 Verify the Test Cases header link opens the Test Cases page</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc058_verifyEveryScenarioTitleFollowsTestCaseNPattern()'><b>ep6_tc058_verifyEveryScenarioTitleFollowsTestCaseNPattern</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC058 Verify every scenario title follows the 'Test Case N: ...' pattern</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc054_verifySiteLogoReturnsToHomePageFromAnotherPage()'><b>ep6_tc054_verifySiteLogoReturnsToHomePageFromAnotherPage</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC054 Verify the site logo returns to the home page from another page</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc024_verifyScrollUpArrowIsNotVisibleAtTopOfHomePage()'><b>ep6_tc024_verifyScrollUpArrowIsNotVisibleAtTopOfHomePage</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC024 Verify the scroll-up arrow is not visible at the top of the home page</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc057_verifyTestCasesLinkWorksFromNonHomePage()'><b>ep6_tc057_verifyTestCasesLinkWorksFromNonHomePage</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC057 Verify the Test Cases link works from a non-home page</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc010_verifyLoggedInHeaderDoesNotDisplaySignupLoginLink()'><b>ep6_tc010_verifyLoggedInHeaderDoesNotDisplaySignupLoginLink</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC010 Verify logged-in header does not display the 'Signup / Login' link</td>
+<td></td>
+<td>11</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.ScrollToTopPageTest.ep6_tc048_verifyScrollUpArrowKeepsWorkingAcrossRepeatedScrollCycles()'><b>ep6_tc048_verifyScrollUpArrowKeepsWorkingAcrossRepeatedScrollCycles</b><br>Test class: com.automationexercise.tests.ScrollToTopPageTest<br>Test method: EP6_TC048 Verify the scroll-up arrow keeps working across repeated scroll cycles</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.ScrollToTopPageTest@3e3047e6</td></tr>
+<tr>
+<td title='com.automationexercise.tests.HeaderNavigationPageTest.ep6_tc055_verifySignupLoginLinkOpensLoginAndSignupPage()'><b>ep6_tc055_verifySignupLoginLinkOpensLoginAndSignupPage</b><br>Test class: com.automationexercise.tests.HeaderNavigationPageTest<br>Test method: EP6_TC055 Verify Signup / Login link opens the login and signup page</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.HeaderNavigationPageTest@13acb0d1</td></tr>
+<tr>
+<td title='com.automationexercise.tests.TestCasesPageTest.ep6_tc044_verifyTestCase26StepsCoverScrollUpWithoutArrowButton()'><b>ep6_tc044_verifyTestCase26StepsCoverScrollUpWithoutArrowButton</b><br>Test class: com.automationexercise.tests.TestCasesPageTest<br>Test method: EP6_TC044 Verify Test Case 26 steps cover scroll-up without the arrow button</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.TestCasesPageTest@37e547da</td></tr>
+</table><p>
+</body>
+</html>

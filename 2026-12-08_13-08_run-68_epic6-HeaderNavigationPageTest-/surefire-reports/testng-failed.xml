@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.ResponsiveLayoutPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px"/>
+          <include name="ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage"/>
+          <include name="ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation"/>
+          <include name="ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks"/>
+          <include name="ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint"/>
+          <include name="setUp"/>
+          <include name="ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport"/>
+          <include name="ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ResponsiveLayoutPageTest -->
+      <class name="com.automationexercise.tests.TestCasesPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent"/>
+          <include name="ep6_tc016_verifyBannerTestCasesButtonOpensSamePage"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.TestCasesPageTest -->
+      <class name="com.automationexercise.tests.HeaderNavigationPageTest">
+        <methods>
+          <include name="ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages"/>
+          <include name="setUp"/>
+          <include name="ep6_tc040_verifyCartPageOpensFromHeaderForGuest"/>
+          <include name="ep6_tc042_verifyNonExistentUrlDoesNotExposeServerError"/>
+          <include name="ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey"/>
+          <include name="ep6_tc012_verifyHomeLinkReturnsToHomePageFromAnyOtherPage"/>
+          <include name="ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser"/>
+          <include name="tearDown"/>
+          <include name="ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage"/>
+          <include name="ensureTestAccountExists"/>
+          <include name="ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly"/>
+          <include name="ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn"/>
+          <include name="ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage"/>
+          <include name="ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.HeaderNavigationPageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
