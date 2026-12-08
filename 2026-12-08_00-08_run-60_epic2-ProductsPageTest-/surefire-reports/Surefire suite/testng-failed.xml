@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.ProductsPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ep2_tc130_addProductWithEmptyQuantity"/>
+          <include name="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords"/>
+          <include name="ep2_tc080_filterProductsByKidsDress"/>
+          <include name="ep2_tc061_searchWithSpacesOnly"/>
+          <include name="ep2_tc058_verifyResultsMatchKeywordDress"/>
+          <include name="ep2_tc129_addProductWithNegativeQuantity"/>
+          <include name="ep2_tc145_submitReviewWithScriptTagsInNameField"/>
+          <include name="ep2_tc056_searchProductUsingEnterKey"/>
+          <include name="setUp"/>
+          <include name="ep2_tc055_searchWithLeadingAndTrailingSpaces"/>
+          <include name="ep2_tc128_addProductWithQuantityZero"/>
+          <include name="ep2_tc060_searchWithEmptySearchBox"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ProductsPageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

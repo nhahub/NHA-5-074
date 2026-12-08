@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 11 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-failed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">36 methods, 11 failed,   25 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords">ep2_tc053_performConsecutiveSearchesWithDifferentKeywords</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc055_searchWithLeadingAndTrailingSpaces">ep2_tc055_searchWithLeadingAndTrailingSpaces</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc056_searchProductUsingEnterKey">ep2_tc056_searchProductUsingEnterKey</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc058_verifyResultsMatchKeywordDress">ep2_tc058_verifyResultsMatchKeywordDress</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc060_searchWithEmptySearchBox">ep2_tc060_searchWithEmptySearchBox</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc061_searchWithSpacesOnly">ep2_tc061_searchWithSpacesOnly</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc080_filterProductsByKidsDress">ep2_tc080_filterProductsByKidsDress</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc128_addProductWithQuantityZero">ep2_tc128_addProductWithQuantityZero</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc129_addProductWithNegativeQuantity">ep2_tc129_addProductWithNegativeQuantity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc130_addProductWithEmptyQuantity">ep2_tc130_addProductWithEmptyQuantity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc145_submitReviewWithScriptTagsInNameField">ep2_tc145_submitReviewWithScriptTagsInNameField</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc039_accessAllProductsPageFromHeader">ep2_tc039_accessAllProductsPageFromHeader</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc040_verifyProductCardElementsOnAllProductsPage">ep2_tc040_verifyProductCardElementsOnAllProductsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc045_openProductDetailsPageFromAllProductsPage">ep2_tc045_openProductDetailsPageFromAllProductsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc046_verifyProductInformationOnDetailsPage">ep2_tc046_verifyProductInformationOnDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc047_verifyProductImageOnDetailsPage">ep2_tc047_verifyProductImageOnDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc050_searchProductByFullName">ep2_tc050_searchProductByFullName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc051_searchProductByPartialKeyword">ep2_tc051_searchProductByPartialKeyword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc052_openProductDetailsFromSearchResults">ep2_tc052_openProductDetailsFromSearchResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc057_verifyResultsMatchKeywordTshirt">ep2_tc057_verifyResultsMatchKeywordTshirt</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids">ep2_tc067_verifyCategorySidebarListsWomenMenAndKids</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc068_expandWomenCategory">ep2_tc068_expandWomenCategory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc071_expandCategoriesFromAllProductsPage">ep2_tc071_expandCategoriesFromAllProductsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc075_filterProductsByWomenTops">ep2_tc075_filterProductsByWomenTops</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc076_filterProductsByMenJeans">ep2_tc076_filterProductsByMenJeans</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc082_verifyBreadcrumbOnSubCategoryPage">ep2_tc082_verifyBreadcrumbOnSubCategoryPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc086_verifyBrandNamesInBrandsSidebar">ep2_tc086_verifyBrandNamesInBrandsSidebar</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc090_filterProductsByBrandPolo">ep2_tc090_filterProductsByBrandPolo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc091_switchFromPoloToHmBrand">ep2_tc091_switchFromPoloToHmBrand</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand">ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc108_addProductToCartFromAllProductsPage">ep2_tc108_addProductToCartFromAllProductsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc110_continueShoppingAfterAddingProductFromList">ep2_tc110_continueShoppingAfterAddingProductFromList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc123_addProductToCartFromProductDetailsPage">ep2_tc123_addProductToCartFromProductDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc125_continueShoppingAfterAddingFromDetailsPage">ep2_tc125_continueShoppingAfterAddingFromDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc127_verifyDefaultQuantityOnDetailsPage">ep2_tc127_verifyDefaultQuantityOnDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.ProductsPageTest" class="method navigator-link" hash-for-method="ep2_tc137_submitProductReviewWithValidData">ep2_tc137_submitProductReviewWithValidData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automationexercise.tests.ProductsPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords">
+                  </a> <!-- ep2_tc053_performConsecutiveSearchesWithDifferentKeywords -->
+                  <span class="method-name">ep2_tc053_performConsecutiveSearchesWithDifferentKeywords</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for com.automationexercise.pages.ProductsPage$$Lambda/0x000000007026a590@1ac85b0c
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1018-aws&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5522, ms:edgeOptions: {debuggerAddress: localhost:43921}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43921/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fb141d095eb2ca88de677231ef271a17
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.ProductsPage.waitForVisible(ProductsPage.java:107)
+	at com.automationexercise.pages.ProductsPage.clickAndEnsureUrlContains(ProductsPage.java:146)
+	at com.automationexercise.pages.ProductsPage.openProductsPage(ProductsPage.java:195)
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc053_performConsecutiveSearchesWithDifferentKeywords(ProductsPageTest.java:144)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC053 Perform Consecutive Searches with Different Keywords)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc055_searchWithLeadingAndTrailingSpaces">
+                  </a> <!-- ep2_tc055_searchWithLeadingAndTrailingSpaces -->
+                  <span class="method-name">ep2_tc055_searchWithLeadingAndTrailingSpaces</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC055 | epic2 | products] Expected &apos;Blue Top&apos; when searching with leading/trailing spaces at URL: https://www.automationexercise.com/products?search=%20%20Blue%20Top expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc055_searchWithLeadingAndTrailingSpaces(ProductsPageTest.java:437)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC055 Search with Leading and Trailing Spaces)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc056_searchProductUsingEnterKey">
+                  </a> <!-- ep2_tc056_searchProductUsingEnterKey -->
+                  <span class="method-name">ep2_tc056_searchProductUsingEnterKey</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC056 | epic2 | products] Pressing Enter did not display SEARCHED PRODUCTS at URL: https://www.automationexercise.com/products expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc056_searchProductUsingEnterKey(ProductsPageTest.java:515)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC056 Search product using Enter Key)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc058_verifyResultsMatchKeywordDress">
+                  </a> <!-- ep2_tc058_verifyResultsMatchKeywordDress -->
+                  <span class="method-name">ep2_tc058_verifyResultsMatchKeywordDress</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC058 | epic2 | products] Found product not matching &apos;Dress&apos; ([Sleeveless Dress, Stylish Dress, Sleeves Top and Short - Blue &amp; Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit &amp; Flare Net Dress - Multi, Rose Pink Embroidered Maxi Dress]) at URL: https://www.automationexercise.com/products?search=Dress expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc058_verifyResultsMatchKeywordDress(ProductsPageTest.java:459)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC058 Verify Results Match Keyword 'Dress')                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc060_searchWithEmptySearchBox">
+                  </a> <!-- ep2_tc060_searchWithEmptySearchBox -->
+                  <span class="method-name">ep2_tc060_searchWithEmptySearchBox</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC060 | epic2 | products] Expected prompt message asking user to enter a product name for empty search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc060_searchWithEmptySearchBox(ProductsPageTest.java:472)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC060 Search with an Empty Search Box)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc061_searchWithSpacesOnly">
+                  </a> <!-- ep2_tc061_searchWithSpacesOnly -->
+                  <span class="method-name">ep2_tc061_searchWithSpacesOnly</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC061 | epic2 | products] Expected &apos;Enter a valid input&apos; prompt message for spaces-only search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc061_searchWithSpacesOnly(ProductsPageTest.java:485)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC061 Search with Spaces Only)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc080_filterProductsByKidsDress">
+                  </a> <!-- ep2_tc080_filterProductsByKidsDress -->
+                  <span class="method-name">ep2_tc080_filterProductsByKidsDress</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC080 | epic2 | products] Found non-dress product under KIDS - DRESS PRODUCTS ([Sleeves Top and Short - Blue &amp; Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit &amp; Flare Net Dress - Multi]) at URL: https://www.automationexercise.com/category_products/4 expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc080_filterProductsByKidsDress(ProductsPageTest.java:503)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC080 Filter Products by Kids > Dress)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc128_addProductWithQuantityZero">
+                  </a> <!-- ep2_tc128_addProductWithQuantityZero -->
+                  <span class="method-name">ep2_tc128_addProductWithQuantityZero</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC128 | epic2 | products] Product should not be added to cart with quantity 0 at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc128_addProductWithQuantityZero(ProductsPageTest.java:532)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC128 Add a Product with Quantity Zero)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc129_addProductWithNegativeQuantity">
+                  </a> <!-- ep2_tc129_addProductWithNegativeQuantity -->
+                  <span class="method-name">ep2_tc129_addProductWithNegativeQuantity</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC129 | epic2 | products] Product should not be added to cart with negative quantity at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc129_addProductWithNegativeQuantity(ProductsPageTest.java:545)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC129 Add a Product with a Negative Quantity)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc130_addProductWithEmptyQuantity">
+                  </a> <!-- ep2_tc130_addProductWithEmptyQuantity -->
+                  <span class="method-name">ep2_tc130_addProductWithEmptyQuantity</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC130 | epic2 | products] Expected prompt message asking user to enter a valid quantity (at least 1) at URL: https://www.automationexercise.com/product_details/1 expected [true] but found [false]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc130_addProductWithEmptyQuantity(ProductsPageTest.java:558)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC130 Add a Product with an Empty Quantity)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc145_submitReviewWithScriptTagsInNameField">
+                  </a> <!-- ep2_tc145_submitReviewWithScriptTagsInNameField -->
+                  <span class="method-name">ep2_tc145_submitReviewWithScriptTagsInNameField</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP2_TC145 | epic2 | products] Review with script tag in name should not show success confirmation at URL: https://www.automationexercise.com/product_details/1 did not expect [Thank you for your review.] but found [Thank you for your review.]
+	at com.automationexercise.tests.ProductsPageTest.ep2_tc145_submitReviewWithScriptTagsInNameField(ProductsPageTest.java:570)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 34 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP2_TC145 Submit Review with Script Tags in the Name Field)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.tests.ProductsPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc039_accessAllProductsPageFromHeader">
+                  </a> <!-- ep2_tc039_accessAllProductsPageFromHeader -->
+                  <span class="method-name">ep2_tc039_accessAllProductsPageFromHeader</span>
+                  <em>
+(EP2_TC039 Access All Products Page from Header)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc040_verifyProductCardElementsOnAllProductsPage">
+                  </a> <!-- ep2_tc040_verifyProductCardElementsOnAllProductsPage -->
+                  <span class="method-name">ep2_tc040_verifyProductCardElementsOnAllProductsPage</span>
+                  <em>
+(EP2_TC040 Verify Product Card Elements on All Products Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc045_openProductDetailsPageFromAllProductsPage">
+                  </a> <!-- ep2_tc045_openProductDetailsPageFromAllProductsPage -->
+                  <span class="method-name">ep2_tc045_openProductDetailsPageFromAllProductsPage</span>
+                  <em>
+(EP2_TC045 Open Product Details Page from All Products Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc046_verifyProductInformationOnDetailsPage">
+                  </a> <!-- ep2_tc046_verifyProductInformationOnDetailsPage -->
+                  <span class="method-name">ep2_tc046_verifyProductInformationOnDetailsPage</span>
+                  <em>
+(EP2_TC046 Verify Product Information)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc047_verifyProductImageOnDetailsPage">
+                  </a> <!-- ep2_tc047_verifyProductImageOnDetailsPage -->
+                  <span class="method-name">ep2_tc047_verifyProductImageOnDetailsPage</span>
+                  <em>
+(EP2_TC047 Verify Product Image on Details Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc050_searchProductByFullName">
+                  </a> <!-- ep2_tc050_searchProductByFullName -->
+                  <span class="method-name">ep2_tc050_searchProductByFullName</span>
+                  <em>
+(EP2_TC050 Search Product by Full Name)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc051_searchProductByPartialKeyword">
+                  </a> <!-- ep2_tc051_searchProductByPartialKeyword -->
+                  <span class="method-name">ep2_tc051_searchProductByPartialKeyword</span>
+                  <em>
+(EP2_TC051 Search Product by Partial Keyword)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc052_openProductDetailsFromSearchResults">
+                  </a> <!-- ep2_tc052_openProductDetailsFromSearchResults -->
+                  <span class="method-name">ep2_tc052_openProductDetailsFromSearchResults</span>
+                  <em>
+(EP2_TC052 Open Product Details from Search Results)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc057_verifyResultsMatchKeywordTshirt">
+                  </a> <!-- ep2_tc057_verifyResultsMatchKeywordTshirt -->
+                  <span class="method-name">ep2_tc057_verifyResultsMatchKeywordTshirt</span>
+                  <em>
+(EP2_TC057 Verify Results Match Keyword 'Tshirt')                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids">
+                  </a> <!-- ep2_tc067_verifyCategorySidebarListsWomenMenAndKids -->
+                  <span class="method-name">ep2_tc067_verifyCategorySidebarListsWomenMenAndKids</span>
+                  <em>
+(EP2_TC067 Verify Category Sidebar Lists Women, Men and Kids)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc068_expandWomenCategory">
+                  </a> <!-- ep2_tc068_expandWomenCategory -->
+                  <span class="method-name">ep2_tc068_expandWomenCategory</span>
+                  <em>
+(EP2_TC068 Expand Women Category)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc071_expandCategoriesFromAllProductsPage">
+                  </a> <!-- ep2_tc071_expandCategoriesFromAllProductsPage -->
+                  <span class="method-name">ep2_tc071_expandCategoriesFromAllProductsPage</span>
+                  <em>
+(EP2_TC071 Expand Categories from the All Products Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc075_filterProductsByWomenTops">
+                  </a> <!-- ep2_tc075_filterProductsByWomenTops -->
+                  <span class="method-name">ep2_tc075_filterProductsByWomenTops</span>
+                  <em>
+(EP2_TC075 Filter Products by Women > Tops)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc076_filterProductsByMenJeans">
+                  </a> <!-- ep2_tc076_filterProductsByMenJeans -->
+                  <span class="method-name">ep2_tc076_filterProductsByMenJeans</span>
+                  <em>
+(EP2_TC076 Filter Products by Men > Jeans)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc082_verifyBreadcrumbOnSubCategoryPage">
+                  </a> <!-- ep2_tc082_verifyBreadcrumbOnSubCategoryPage -->
+                  <span class="method-name">ep2_tc082_verifyBreadcrumbOnSubCategoryPage</span>
+                  <em>
+(EP2_TC082 Verify Breadcrumb on Sub-Category Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc086_verifyBrandNamesInBrandsSidebar">
+                  </a> <!-- ep2_tc086_verifyBrandNamesInBrandsSidebar -->
+                  <span class="method-name">ep2_tc086_verifyBrandNamesInBrandsSidebar</span>
+                  <em>
+(EP2_TC086 Verify Brand Names in Brands Sidebar)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc090_filterProductsByBrandPolo">
+                  </a> <!-- ep2_tc090_filterProductsByBrandPolo -->
+                  <span class="method-name">ep2_tc090_filterProductsByBrandPolo</span>
+                  <em>
+(EP2_TC090 Filter Products by Brand Polo)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc091_switchFromPoloToHmBrand">
+                  </a> <!-- ep2_tc091_switchFromPoloToHmBrand -->
+                  <span class="method-name">ep2_tc091_switchFromPoloToHmBrand</span>
+                  <em>
+(EP2_TC091 Switch from Polo to H&M Brand)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand">
+                  </a> <!-- ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand -->
+                  <span class="method-name">ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand</span>
+                  <em>
+(EP2_TC096 Verify Brand on Product Details Matches Selected Brand)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc108_addProductToCartFromAllProductsPage">
+                  </a> <!-- ep2_tc108_addProductToCartFromAllProductsPage -->
+                  <span class="method-name">ep2_tc108_addProductToCartFromAllProductsPage</span>
+                  <em>
+(EP2_TC108 Add a Product to Cart from All Products Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc110_continueShoppingAfterAddingProductFromList">
+                  </a> <!-- ep2_tc110_continueShoppingAfterAddingProductFromList -->
+                  <span class="method-name">ep2_tc110_continueShoppingAfterAddingProductFromList</span>
+                  <em>
+(EP2_TC110 Continue Shopping After Adding a Product)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc123_addProductToCartFromProductDetailsPage">
+                  </a> <!-- ep2_tc123_addProductToCartFromProductDetailsPage -->
+                  <span class="method-name">ep2_tc123_addProductToCartFromProductDetailsPage</span>
+                  <em>
+(EP2_TC123 Add a Product to Cart from Product Details Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc125_continueShoppingAfterAddingFromDetailsPage">
+                  </a> <!-- ep2_tc125_continueShoppingAfterAddingFromDetailsPage -->
+                  <span class="method-name">ep2_tc125_continueShoppingAfterAddingFromDetailsPage</span>
+                  <em>
+(EP2_TC125 Continue Shopping After Adding from Details Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc127_verifyDefaultQuantityOnDetailsPage">
+                  </a> <!-- ep2_tc127_verifyDefaultQuantityOnDetailsPage -->
+                  <span class="method-name">ep2_tc127_verifyDefaultQuantityOnDetailsPage</span>
+                  <em>
+(EP2_TC127 Verify Default Quantity on Details Page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep2_tc137_submitProductReviewWithValidData">
+                  </a> <!-- ep2_tc137_submitProductReviewWithValidData -->
+                  <span class="method-name">ep2_tc137_submitProductReviewWithValidData</span>
+                  <em>
+(EP2_TC137 Submit a Review with Valid Data)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automationexercise.tests.ProductsPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">epic2</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc039_accessAllProductsPageFromHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc040_verifyProductCardElementsOnAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc045_openProductDetailsPageFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc046_verifyProductInformationOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc047_verifyProductImageOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc050_searchProductByFullName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc051_searchProductByPartialKeyword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc052_openProductDetailsFromSearchResults</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc053_performConsecutiveSearchesWithDifferentKeywords</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc055_searchWithLeadingAndTrailingSpaces</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc056_searchProductUsingEnterKey</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc057_verifyResultsMatchKeywordTshirt</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc058_verifyResultsMatchKeywordDress</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc060_searchWithEmptySearchBox</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc061_searchWithSpacesOnly</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc067_verifyCategorySidebarListsWomenMenAndKids</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc068_expandWomenCategory</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc071_expandCategoriesFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc075_filterProductsByWomenTops</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc076_filterProductsByMenJeans</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc080_filterProductsByKidsDress</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc082_verifyBreadcrumbOnSubCategoryPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc086_verifyBrandNamesInBrandsSidebar</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc090_filterProductsByBrandPolo</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc091_switchFromPoloToHmBrand</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc108_addProductToCartFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc110_continueShoppingAfterAddingProductFromList</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc123_addProductToCartFromProductDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc125_continueShoppingAfterAddingFromDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc127_verifyDefaultQuantityOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc128_addProductWithQuantityZero</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc129_addProductWithNegativeQuantity</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc130_addProductWithEmptyQuantity</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc137_submitProductReviewWithValidData</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc145_submitReviewWithScriptTagsInNameField</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">products</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc039_accessAllProductsPageFromHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc040_verifyProductCardElementsOnAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc045_openProductDetailsPageFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc046_verifyProductInformationOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc047_verifyProductImageOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc050_searchProductByFullName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc051_searchProductByPartialKeyword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc052_openProductDetailsFromSearchResults</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc053_performConsecutiveSearchesWithDifferentKeywords</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc055_searchWithLeadingAndTrailingSpaces</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc056_searchProductUsingEnterKey</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc057_verifyResultsMatchKeywordTshirt</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc058_verifyResultsMatchKeywordDress</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc060_searchWithEmptySearchBox</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc061_searchWithSpacesOnly</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc067_verifyCategorySidebarListsWomenMenAndKids</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc068_expandWomenCategory</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc071_expandCategoriesFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc075_filterProductsByWomenTops</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc076_filterProductsByMenJeans</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc080_filterProductsByKidsDress</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc082_verifyBreadcrumbOnSubCategoryPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc086_verifyBrandNamesInBrandsSidebar</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc090_filterProductsByBrandPolo</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc091_switchFromPoloToHmBrand</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc108_addProductToCartFromAllProductsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc110_continueShoppingAfterAddingProductFromList</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc123_addProductToCartFromProductDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc125_continueShoppingAfterAddingFromDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc127_verifyDefaultQuantityOnDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc128_addProductWithQuantityZero</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc129_addProductWithNegativeQuantity</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc130_addProductWithEmptyQuantity</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc137_submitProductReviewWithValidData</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep2_tc145_submitReviewWithScriptTagsInNameField</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(36);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'ep2_tc053_performConsecutiveSearchesWithDifferentKeywords')
+data.setCell(0, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(0, 3, 30489);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'ep2_tc091_switchFromPoloToHmBrand')
+data.setCell(1, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(1, 3, 3735);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'ep2_tc052_openProductDetailsFromSearchResults')
+data.setCell(2, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(2, 3, 3532);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'ep2_tc058_verifyResultsMatchKeywordDress')
+data.setCell(3, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(3, 3, 2871);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'ep2_tc082_verifyBreadcrumbOnSubCategoryPage')
+data.setCell(4, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(4, 3, 2750);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand')
+data.setCell(5, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(5, 3, 2646);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'ep2_tc039_accessAllProductsPageFromHeader')
+data.setCell(6, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(6, 3, 2549);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'ep2_tc047_verifyProductImageOnDetailsPage')
+data.setCell(7, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(7, 3, 2461);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'ep2_tc110_continueShoppingAfterAddingProductFromList')
+data.setCell(8, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(8, 3, 2139);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'ep2_tc108_addProductToCartFromAllProductsPage')
+data.setCell(9, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(9, 3, 2070);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'ep2_tc051_searchProductByPartialKeyword')
+data.setCell(10, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(10, 3, 2046);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'ep2_tc050_searchProductByFullName')
+data.setCell(11, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(11, 3, 1916);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'ep2_tc090_filterProductsByBrandPolo')
+data.setCell(12, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(12, 3, 1900);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'ep2_tc123_addProductToCartFromProductDetailsPage')
+data.setCell(13, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(13, 3, 1832);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'ep2_tc040_verifyProductCardElementsOnAllProductsPage')
+data.setCell(14, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(14, 3, 1825);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'ep2_tc045_openProductDetailsPageFromAllProductsPage')
+data.setCell(15, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(15, 3, 1563);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'ep2_tc080_filterProductsByKidsDress')
+data.setCell(16, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(16, 3, 1438);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'ep2_tc061_searchWithSpacesOnly')
+data.setCell(17, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(17, 3, 1429);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'ep2_tc075_filterProductsByWomenTops')
+data.setCell(18, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(18, 3, 1419);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'ep2_tc046_verifyProductInformationOnDetailsPage')
+data.setCell(19, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(19, 3, 1283);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'ep2_tc076_filterProductsByMenJeans')
+data.setCell(20, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(20, 3, 1250);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'ep2_tc071_expandCategoriesFromAllProductsPage')
+data.setCell(21, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(21, 3, 1245);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'ep2_tc057_verifyResultsMatchKeywordTshirt')
+data.setCell(22, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(22, 3, 1208);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'ep2_tc060_searchWithEmptySearchBox')
+data.setCell(23, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(23, 3, 1148);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'ep2_tc055_searchWithLeadingAndTrailingSpaces')
+data.setCell(24, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(24, 3, 1100);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'ep2_tc125_continueShoppingAfterAddingFromDetailsPage')
+data.setCell(25, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(25, 3, 1084);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'ep2_tc127_verifyDefaultQuantityOnDetailsPage')
+data.setCell(26, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(26, 3, 1069);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'ep2_tc086_verifyBrandNamesInBrandsSidebar')
+data.setCell(27, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(27, 3, 1054);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'ep2_tc128_addProductWithQuantityZero')
+data.setCell(28, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(28, 3, 1054);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'ep2_tc129_addProductWithNegativeQuantity')
+data.setCell(29, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(29, 3, 961);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'ep2_tc056_searchProductUsingEnterKey')
+data.setCell(30, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(30, 3, 950);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'ep2_tc068_expandWomenCategory')
+data.setCell(31, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(31, 3, 798);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'ep2_tc137_submitProductReviewWithValidData')
+data.setCell(32, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(32, 3, 605);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'ep2_tc067_verifyCategorySidebarListsWomenMenAndKids')
+data.setCell(33, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(33, 3, 600);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'ep2_tc145_submitReviewWithScriptTagsInNameField')
+data.setCell(34, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(34, 3, 510);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'ep2_tc130_addProductWithEmptyQuantity')
+data.setCell(35, 2, 'com.automationexercise.tests.ProductsPageTest')
+data.setCell(35, 3, 316);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.tests.ProductsPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc039_accessAllProductsPageFromHeader</span>
+                <span class="method-start">6038 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">8589 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">8663 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc040_verifyProductCardElementsOnAllProductsPage</span>
+                <span class="method-start">9724 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11550 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">11622 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc045_openProductDetailsPageFromAllProductsPage</span>
+                <span class="method-start">12507 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14071 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">14139 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc046_verifyProductInformationOnDetailsPage</span>
+                <span class="method-start">15032 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">16316 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">16384 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc047_verifyProductImageOnDetailsPage</span>
+                <span class="method-start">18026 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">20488 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">20555 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc050_searchProductByFullName</span>
+                <span class="method-start">21827 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">23744 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">23811 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc051_searchProductByPartialKeyword</span>
+                <span class="method-start">24961 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">27008 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">27075 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc052_openProductDetailsFromSearchResults</span>
+                <span class="method-start">28446 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">31979 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">32047 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc053_performConsecutiveSearchesWithDifferentKeywords</span>
+                <span class="method-start">32520 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">63105 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">63180 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc057_verifyResultsMatchKeywordTshirt</span>
+                <span class="method-start">64455 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">65664 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">65731 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc067_verifyCategorySidebarListsWomenMenAndKids</span>
+                <span class="method-start">66453 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">67054 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">67121 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc068_expandWomenCategory</span>
+                <span class="method-start">68242 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">69040 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">69108 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc071_expandCategoriesFromAllProductsPage</span>
+                <span class="method-start">69744 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70989 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">71057 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc075_filterProductsByWomenTops</span>
+                <span class="method-start">71919 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">73339 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">73406 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc076_filterProductsByMenJeans</span>
+                <span class="method-start">74127 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">75378 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">75445 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc082_verifyBreadcrumbOnSubCategoryPage</span>
+                <span class="method-start">76337 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">79088 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">79154 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc086_verifyBrandNamesInBrandsSidebar</span>
+                <span class="method-start">80128 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">81183 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">81250 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc090_filterProductsByBrandPolo</span>
+                <span class="method-start">81941 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">83842 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">83909 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc091_switchFromPoloToHmBrand</span>
+                <span class="method-start">84827 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">88563 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">88630 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand</span>
+                <span class="method-start">89737 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">92384 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">92450 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc108_addProductToCartFromAllProductsPage</span>
+                <span class="method-start">93353 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">95424 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">95491 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc110_continueShoppingAfterAddingProductFromList</span>
+                <span class="method-start">97367 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">99506 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">99574 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc123_addProductToCartFromProductDetailsPage</span>
+                <span class="method-start">101253 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">103086 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">103154 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc125_continueShoppingAfterAddingFromDetailsPage</span>
+                <span class="method-start">104888 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">105972 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">106039 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc127_verifyDefaultQuantityOnDetailsPage</span>
+                <span class="method-start">107220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">108290 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">108356 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep2_tc137_submitProductReviewWithValidData</span>
+                <span class="method-start">109337 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">109942 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">110009 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc055_searchWithLeadingAndTrailingSpaces</span>
+                <span class="method-start">111228 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">112464 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">112532 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc058_verifyResultsMatchKeywordDress</span>
+                <span class="method-start">113779 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">116826 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">116892 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc060_searchWithEmptySearchBox</span>
+                <span class="method-start">117835 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">119133 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">119200 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc061_searchWithSpacesOnly</span>
+                <span class="method-start">120022 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">121599 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">121666 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc080_filterProductsByKidsDress</span>
+                <span class="method-start">122263 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">123865 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">123933 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc056_searchProductUsingEnterKey</span>
+                <span class="method-start">125188 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">126299 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">126366 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc128_addProductWithQuantityZero</span>
+                <span class="method-start">127177 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">128331 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">128398 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc129_addProductWithNegativeQuantity</span>
+                <span class="method-start">129353 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">130414 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">130482 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc130_addProductWithEmptyQuantity</span>
+                <span class="method-start">131318 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">131735 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">131802 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep2_tc145_submitReviewWithScriptTagsInNameField</span>
+                <span class="method-start">132516 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">133192 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
