@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="36" passed="26" failed="10" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T23:59:39 UTC" name="Surefire suite" finished-at="2026-12-08T00:01:22 UTC" duration-ms="103185">
+    <groups>
+      <group name="epic2">
+        <method signature="ProductsPageTest.ep2_tc039_accessAllProductsPageFromHeader()[pri:1, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc039_accessAllProductsPageFromHeader" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc040_verifyProductCardElementsOnAllProductsPage()[pri:2, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc040_verifyProductCardElementsOnAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc045_openProductDetailsPageFromAllProductsPage()[pri:3, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc045_openProductDetailsPageFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc046_verifyProductInformationOnDetailsPage()[pri:4, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc046_verifyProductInformationOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc047_verifyProductImageOnDetailsPage()[pri:5, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc047_verifyProductImageOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc050_searchProductByFullName()[pri:6, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc050_searchProductByFullName" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc051_searchProductByPartialKeyword()[pri:7, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc051_searchProductByPartialKeyword" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc052_openProductDetailsFromSearchResults()[pri:8, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc052_openProductDetailsFromSearchResults" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc053_performConsecutiveSearchesWithDifferentKeywords()[pri:9, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc057_verifyResultsMatchKeywordTshirt()[pri:10, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc057_verifyResultsMatchKeywordTshirt" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc067_verifyCategorySidebarListsWomenMenAndKids()[pri:11, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc068_expandWomenCategory()[pri:12, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc068_expandWomenCategory" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc071_expandCategoriesFromAllProductsPage()[pri:13, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc071_expandCategoriesFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc075_filterProductsByWomenTops()[pri:14, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc075_filterProductsByWomenTops" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc076_filterProductsByMenJeans()[pri:15, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc076_filterProductsByMenJeans" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc082_verifyBreadcrumbOnSubCategoryPage()[pri:16, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc082_verifyBreadcrumbOnSubCategoryPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc086_verifyBrandNamesInBrandsSidebar()[pri:17, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc086_verifyBrandNamesInBrandsSidebar" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc090_filterProductsByBrandPolo()[pri:18, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc090_filterProductsByBrandPolo" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc091_switchFromPoloToHmBrand()[pri:19, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc091_switchFromPoloToHmBrand" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand()[pri:20, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc108_addProductToCartFromAllProductsPage()[pri:22, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc108_addProductToCartFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc110_continueShoppingAfterAddingProductFromList()[pri:23, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc110_continueShoppingAfterAddingProductFromList" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc123_addProductToCartFromProductDetailsPage()[pri:24, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc123_addProductToCartFromProductDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc125_continueShoppingAfterAddingFromDetailsPage()[pri:25, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc125_continueShoppingAfterAddingFromDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc127_verifyDefaultQuantityOnDetailsPage()[pri:26, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc127_verifyDefaultQuantityOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc137_submitProductReviewWithValidData()[pri:27, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc137_submitProductReviewWithValidData" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc055_searchWithLeadingAndTrailingSpaces()[pri:28, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc055_searchWithLeadingAndTrailingSpaces" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc058_verifyResultsMatchKeywordDress()[pri:29, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc058_verifyResultsMatchKeywordDress" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc060_searchWithEmptySearchBox()[pri:30, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc060_searchWithEmptySearchBox" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc061_searchWithSpacesOnly()[pri:31, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc061_searchWithSpacesOnly" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc080_filterProductsByKidsDress()[pri:32, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc080_filterProductsByKidsDress" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc056_searchProductUsingEnterKey()[pri:33, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc056_searchProductUsingEnterKey" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc128_addProductWithQuantityZero()[pri:34, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc128_addProductWithQuantityZero" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc129_addProductWithNegativeQuantity()[pri:35, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc129_addProductWithNegativeQuantity" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc130_addProductWithEmptyQuantity()[pri:36, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc130_addProductWithEmptyQuantity" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc145_submitReviewWithScriptTagsInNameField()[pri:37, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc145_submitReviewWithScriptTagsInNameField" class="com.automationexercise.tests.ProductsPageTest"/>
+      </group> <!-- epic2 -->
+      <group name="products">
+        <method signature="ProductsPageTest.ep2_tc039_accessAllProductsPageFromHeader()[pri:1, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc039_accessAllProductsPageFromHeader" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc040_verifyProductCardElementsOnAllProductsPage()[pri:2, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc040_verifyProductCardElementsOnAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc045_openProductDetailsPageFromAllProductsPage()[pri:3, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc045_openProductDetailsPageFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc046_verifyProductInformationOnDetailsPage()[pri:4, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc046_verifyProductInformationOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc047_verifyProductImageOnDetailsPage()[pri:5, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc047_verifyProductImageOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc050_searchProductByFullName()[pri:6, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc050_searchProductByFullName" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc051_searchProductByPartialKeyword()[pri:7, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc051_searchProductByPartialKeyword" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc052_openProductDetailsFromSearchResults()[pri:8, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc052_openProductDetailsFromSearchResults" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc053_performConsecutiveSearchesWithDifferentKeywords()[pri:9, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc057_verifyResultsMatchKeywordTshirt()[pri:10, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc057_verifyResultsMatchKeywordTshirt" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc067_verifyCategorySidebarListsWomenMenAndKids()[pri:11, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc068_expandWomenCategory()[pri:12, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc068_expandWomenCategory" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc071_expandCategoriesFromAllProductsPage()[pri:13, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc071_expandCategoriesFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc075_filterProductsByWomenTops()[pri:14, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc075_filterProductsByWomenTops" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc076_filterProductsByMenJeans()[pri:15, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc076_filterProductsByMenJeans" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc082_verifyBreadcrumbOnSubCategoryPage()[pri:16, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc082_verifyBreadcrumbOnSubCategoryPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc086_verifyBrandNamesInBrandsSidebar()[pri:17, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc086_verifyBrandNamesInBrandsSidebar" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc090_filterProductsByBrandPolo()[pri:18, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc090_filterProductsByBrandPolo" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc091_switchFromPoloToHmBrand()[pri:19, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc091_switchFromPoloToHmBrand" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand()[pri:20, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc108_addProductToCartFromAllProductsPage()[pri:22, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc108_addProductToCartFromAllProductsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc110_continueShoppingAfterAddingProductFromList()[pri:23, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc110_continueShoppingAfterAddingProductFromList" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc123_addProductToCartFromProductDetailsPage()[pri:24, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc123_addProductToCartFromProductDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc125_continueShoppingAfterAddingFromDetailsPage()[pri:25, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc125_continueShoppingAfterAddingFromDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc127_verifyDefaultQuantityOnDetailsPage()[pri:26, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc127_verifyDefaultQuantityOnDetailsPage" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc137_submitProductReviewWithValidData()[pri:27, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc137_submitProductReviewWithValidData" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc055_searchWithLeadingAndTrailingSpaces()[pri:28, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc055_searchWithLeadingAndTrailingSpaces" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc058_verifyResultsMatchKeywordDress()[pri:29, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc058_verifyResultsMatchKeywordDress" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc060_searchWithEmptySearchBox()[pri:30, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc060_searchWithEmptySearchBox" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc061_searchWithSpacesOnly()[pri:31, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc061_searchWithSpacesOnly" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc080_filterProductsByKidsDress()[pri:32, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc080_filterProductsByKidsDress" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc056_searchProductUsingEnterKey()[pri:33, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc056_searchProductUsingEnterKey" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc128_addProductWithQuantityZero()[pri:34, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc128_addProductWithQuantityZero" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc129_addProductWithNegativeQuantity()[pri:35, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc129_addProductWithNegativeQuantity" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc130_addProductWithEmptyQuantity()[pri:36, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc130_addProductWithEmptyQuantity" class="com.automationexercise.tests.ProductsPageTest"/>
+        <method signature="ProductsPageTest.ep2_tc145_submitReviewWithScriptTagsInNameField()[pri:37, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" name="ep2_tc145_submitReviewWithScriptTagsInNameField" class="com.automationexercise.tests.ProductsPageTest"/>
+      </group> <!-- products -->
+    </groups>
+    <test started-at="2026-12-07T23:59:39 UTC" name="Surefire test" finished-at="2026-12-08T00:01:22 UTC" duration-ms="103185">
+      <class name="com.automationexercise.tests.ProductsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:39 UTC" name="setUp" finished-at="2026-12-07T23:59:42 UTC" duration-ms="3013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc039_accessAllProductsPageFromHeader()[pri:1, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:42 UTC" name="ep2_tc039_accessAllProductsPageFromHeader" description="EP2_TC039 Access All Products Page from Header" finished-at="2026-12-07T23:59:43 UTC" duration-ms="1016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc039_accessAllProductsPageFromHeader -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:43 UTC" name="tearDown" finished-at="2026-12-07T23:59:43 UTC" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:43 UTC" name="setUp" finished-at="2026-12-07T23:59:44 UTC" duration-ms="1030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc040_verifyProductCardElementsOnAllProductsPage()[pri:2, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:44 UTC" name="ep2_tc040_verifyProductCardElementsOnAllProductsPage" description="EP2_TC040 Verify Product Card Elements on All Products Page" finished-at="2026-12-07T23:59:46 UTC" duration-ms="1511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc040_verifyProductCardElementsOnAllProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:46 UTC" name="tearDown" finished-at="2026-12-07T23:59:46 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:46 UTC" name="setUp" finished-at="2026-12-07T23:59:47 UTC" duration-ms="1403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc045_openProductDetailsPageFromAllProductsPage()[pri:3, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:47 UTC" name="ep2_tc045_openProductDetailsPageFromAllProductsPage" description="EP2_TC045 Open Product Details Page from All Products Page" finished-at="2026-12-07T23:59:49 UTC" duration-ms="2096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc045_openProductDetailsPageFromAllProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:49 UTC" name="tearDown" finished-at="2026-12-07T23:59:49 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:49 UTC" name="setUp" finished-at="2026-12-07T23:59:51 UTC" duration-ms="1177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc046_verifyProductInformationOnDetailsPage()[pri:4, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:51 UTC" name="ep2_tc046_verifyProductInformationOnDetailsPage" description="EP2_TC046 Verify Product Information" finished-at="2026-12-07T23:59:52 UTC" duration-ms="1402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc046_verifyProductInformationOnDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:52 UTC" name="tearDown" finished-at="2026-12-07T23:59:52 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:52 UTC" name="setUp" finished-at="2026-12-07T23:59:53 UTC" duration-ms="1368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc047_verifyProductImageOnDetailsPage()[pri:5, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:53 UTC" name="ep2_tc047_verifyProductImageOnDetailsPage" description="EP2_TC047 Verify Product Image on Details Page" finished-at="2026-12-07T23:59:55 UTC" duration-ms="1191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc047_verifyProductImageOnDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:55 UTC" name="tearDown" finished-at="2026-12-07T23:59:55 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:55 UTC" name="setUp" finished-at="2026-12-07T23:59:56 UTC" duration-ms="1317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc050_searchProductByFullName()[pri:6, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:56 UTC" name="ep2_tc050_searchProductByFullName" description="EP2_TC050 Search Product by Full Name" finished-at="2026-12-07T23:59:57 UTC" duration-ms="1187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc050_searchProductByFullName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:57 UTC" name="tearDown" finished-at="2026-12-07T23:59:57 UTC" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:57 UTC" name="setUp" finished-at="2026-12-07T23:59:59 UTC" duration-ms="1339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc051_searchProductByPartialKeyword()[pri:7, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-07T23:59:59 UTC" name="ep2_tc051_searchProductByPartialKeyword" description="EP2_TC051 Search Product by Partial Keyword" finished-at="2026-12-08T00:00:00 UTC" duration-ms="1510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc051_searchProductByPartialKeyword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:00 UTC" name="tearDown" finished-at="2026-12-08T00:00:00 UTC" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:00 UTC" name="setUp" finished-at="2026-12-08T00:00:02 UTC" duration-ms="1305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc052_openProductDetailsFromSearchResults()[pri:8, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:02 UTC" name="ep2_tc052_openProductDetailsFromSearchResults" description="EP2_TC052 Open Product Details from Search Results" finished-at="2026-12-08T00:00:04 UTC" duration-ms="2447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc052_openProductDetailsFromSearchResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:04 UTC" name="tearDown" finished-at="2026-12-08T00:00:04 UTC" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:04 UTC" name="setUp" finished-at="2026-12-08T00:00:05 UTC" duration-ms="1176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords()[pri:9, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:05 UTC" name="ep2_tc053_performConsecutiveSearchesWithDifferentKeywords" description="EP2_TC053 Perform Consecutive Searches with Different Keywords" finished-at="2026-12-08T00:00:07 UTC" duration-ms="1754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc053_performConsecutiveSearchesWithDifferentKeywords -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:07 UTC" name="tearDown" finished-at="2026-12-08T00:00:07 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:07 UTC" name="setUp" finished-at="2026-12-08T00:00:08 UTC" duration-ms="1292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc057_verifyResultsMatchKeywordTshirt()[pri:10, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:08 UTC" name="ep2_tc057_verifyResultsMatchKeywordTshirt" description="EP2_TC057 Verify Results Match Keyword &#039;Tshirt&#039;" finished-at="2026-12-08T00:00:10 UTC" duration-ms="1700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc057_verifyResultsMatchKeywordTshirt -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:10 UTC" name="tearDown" finished-at="2026-12-08T00:00:10 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:10 UTC" name="setUp" finished-at="2026-12-08T00:00:11 UTC" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids()[pri:11, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:11 UTC" name="ep2_tc067_verifyCategorySidebarListsWomenMenAndKids" description="EP2_TC067 Verify Category Sidebar Lists Women, Men and Kids" finished-at="2026-12-08T00:00:12 UTC" duration-ms="763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc067_verifyCategorySidebarListsWomenMenAndKids -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:12 UTC" name="tearDown" finished-at="2026-12-08T00:00:12 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:12 UTC" name="setUp" finished-at="2026-12-08T00:00:14 UTC" duration-ms="1483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc068_expandWomenCategory()[pri:12, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:14 UTC" name="ep2_tc068_expandWomenCategory" description="EP2_TC068 Expand Women Category" finished-at="2026-12-08T00:00:15 UTC" duration-ms="1401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc068_expandWomenCategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:15 UTC" name="tearDown" finished-at="2026-12-08T00:00:15 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:15 UTC" name="setUp" finished-at="2026-12-08T00:00:16 UTC" duration-ms="959" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc071_expandCategoriesFromAllProductsPage()[pri:13, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:16 UTC" name="ep2_tc071_expandCategoriesFromAllProductsPage" description="EP2_TC071 Expand Categories from the All Products Page" finished-at="2026-12-08T00:00:18 UTC" duration-ms="2288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc071_expandCategoriesFromAllProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:18 UTC" name="tearDown" finished-at="2026-12-08T00:00:18 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:18 UTC" name="setUp" finished-at="2026-12-08T00:00:20 UTC" duration-ms="1253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc075_filterProductsByWomenTops()[pri:14, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:20 UTC" name="ep2_tc075_filterProductsByWomenTops" description="EP2_TC075 Filter Products by Women &gt; Tops" finished-at="2026-12-08T00:00:23 UTC" duration-ms="3419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc075_filterProductsByWomenTops -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:23 UTC" name="tearDown" finished-at="2026-12-08T00:00:23 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:23 UTC" name="setUp" finished-at="2026-12-08T00:00:25 UTC" duration-ms="1767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc076_filterProductsByMenJeans()[pri:15, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:25 UTC" name="ep2_tc076_filterProductsByMenJeans" description="EP2_TC076 Filter Products by Men &gt; Jeans" finished-at="2026-12-08T00:00:28 UTC" duration-ms="3252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc076_filterProductsByMenJeans -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:28 UTC" name="tearDown" finished-at="2026-12-08T00:00:28 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:28 UTC" name="setUp" finished-at="2026-12-08T00:00:30 UTC" duration-ms="1851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc082_verifyBreadcrumbOnSubCategoryPage()[pri:16, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:30 UTC" name="ep2_tc082_verifyBreadcrumbOnSubCategoryPage" description="EP2_TC082 Verify Breadcrumb on Sub-Category Page" finished-at="2026-12-08T00:00:32 UTC" duration-ms="2189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc082_verifyBreadcrumbOnSubCategoryPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:32 UTC" name="tearDown" finished-at="2026-12-08T00:00:32 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:32 UTC" name="setUp" finished-at="2026-12-08T00:00:34 UTC" duration-ms="1248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc086_verifyBrandNamesInBrandsSidebar()[pri:17, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:34 UTC" name="ep2_tc086_verifyBrandNamesInBrandsSidebar" description="EP2_TC086 Verify Brand Names in Brands Sidebar" finished-at="2026-12-08T00:00:35 UTC" duration-ms="935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc086_verifyBrandNamesInBrandsSidebar -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:35 UTC" name="tearDown" finished-at="2026-12-08T00:00:35 UTC" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:35 UTC" name="setUp" finished-at="2026-12-08T00:00:36 UTC" duration-ms="1495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc090_filterProductsByBrandPolo()[pri:18, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:36 UTC" name="ep2_tc090_filterProductsByBrandPolo" description="EP2_TC090 Filter Products by Brand Polo" finished-at="2026-12-08T00:00:38 UTC" duration-ms="1778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc090_filterProductsByBrandPolo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:38 UTC" name="tearDown" finished-at="2026-12-08T00:00:38 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:38 UTC" name="setUp" finished-at="2026-12-08T00:00:40 UTC" duration-ms="1513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc091_switchFromPoloToHmBrand()[pri:19, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:40 UTC" name="ep2_tc091_switchFromPoloToHmBrand" description="EP2_TC091 Switch from Polo to H&amp;M Brand" finished-at="2026-12-08T00:00:42 UTC" duration-ms="2452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc091_switchFromPoloToHmBrand -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:42 UTC" name="tearDown" finished-at="2026-12-08T00:00:42 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:42 UTC" name="setUp" finished-at="2026-12-08T00:00:43 UTC" duration-ms="1237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand()[pri:20, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:43 UTC" name="ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand" description="EP2_TC096 Verify Brand on Product Details Matches Selected Brand" finished-at="2026-12-08T00:00:45 UTC" duration-ms="1710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc096_verifyBrandOnProductDetailsMatchesSelectedBrand -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:45 UTC" name="tearDown" finished-at="2026-12-08T00:00:45 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:45 UTC" name="setUp" finished-at="2026-12-08T00:00:46 UTC" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc108_addProductToCartFromAllProductsPage()[pri:22, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:46 UTC" name="ep2_tc108_addProductToCartFromAllProductsPage" description="EP2_TC108 Add a Product to Cart from All Products Page" finished-at="2026-12-08T00:00:48 UTC" duration-ms="1677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc108_addProductToCartFromAllProductsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:48 UTC" name="tearDown" finished-at="2026-12-08T00:00:48 UTC" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:48 UTC" name="setUp" finished-at="2026-12-08T00:00:49 UTC" duration-ms="1491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc110_continueShoppingAfterAddingProductFromList()[pri:23, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:49 UTC" name="ep2_tc110_continueShoppingAfterAddingProductFromList" description="EP2_TC110 Continue Shopping After Adding a Product" finished-at="2026-12-08T00:00:51 UTC" duration-ms="1635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc110_continueShoppingAfterAddingProductFromList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:51 UTC" name="tearDown" finished-at="2026-12-08T00:00:51 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:51 UTC" name="setUp" finished-at="2026-12-08T00:00:52 UTC" duration-ms="1118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc123_addProductToCartFromProductDetailsPage()[pri:24, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:52 UTC" name="ep2_tc123_addProductToCartFromProductDetailsPage" description="EP2_TC123 Add a Product to Cart from Product Details Page" finished-at="2026-12-08T00:00:53 UTC" duration-ms="1118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc123_addProductToCartFromProductDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:53 UTC" name="tearDown" finished-at="2026-12-08T00:00:53 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:53 UTC" name="setUp" finished-at="2026-12-08T00:00:54 UTC" duration-ms="965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc125_continueShoppingAfterAddingFromDetailsPage()[pri:25, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:54 UTC" name="ep2_tc125_continueShoppingAfterAddingFromDetailsPage" description="EP2_TC125 Continue Shopping After Adding from Details Page" finished-at="2026-12-08T00:00:56 UTC" duration-ms="1080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc125_continueShoppingAfterAddingFromDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:56 UTC" name="tearDown" finished-at="2026-12-08T00:00:56 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:56 UTC" name="setUp" finished-at="2026-12-08T00:00:57 UTC" duration-ms="1112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc127_verifyDefaultQuantityOnDetailsPage()[pri:26, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:57 UTC" name="ep2_tc127_verifyDefaultQuantityOnDetailsPage" description="EP2_TC127 Verify Default Quantity on Details Page" finished-at="2026-12-08T00:00:57 UTC" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc127_verifyDefaultQuantityOnDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:57 UTC" name="tearDown" finished-at="2026-12-08T00:00:57 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:57 UTC" name="setUp" finished-at="2026-12-08T00:00:58 UTC" duration-ms="1007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc137_submitProductReviewWithValidData()[pri:27, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:58 UTC" name="ep2_tc137_submitProductReviewWithValidData" description="EP2_TC137 Submit a Review with Valid Data" finished-at="2026-12-08T00:00:59 UTC" duration-ms="676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc137_submitProductReviewWithValidData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:59 UTC" name="tearDown" finished-at="2026-12-08T00:00:59 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:00:59 UTC" name="setUp" finished-at="2026-12-08T00:01:00 UTC" duration-ms="920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc055_searchWithLeadingAndTrailingSpaces()[pri:28, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:00 UTC" name="ep2_tc055_searchWithLeadingAndTrailingSpaces" description="EP2_TC055 Search with Leading and Trailing Spaces" finished-at="2026-12-08T00:01:01 UTC" duration-ms="1057" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC055 | epic2 | products] Expected 'Blue Top' when searching with leading/trailing spaces at URL: https://www.automationexercise.com/products?search=%20%20Blue%20Top expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC055 | epic2 | products] Expected 'Blue Top' when searching with leading/trailing spaces at URL: https://www.automationexercise.com/products?search=%20%20Blue%20Top expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc055_searchWithLeadingAndTrailingSpaces(ProductsPageTest.java:437)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc055_searchWithLeadingAndTrailingSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:01 UTC" name="tearDown" finished-at="2026-12-08T00:01:01 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:01 UTC" name="setUp" finished-at="2026-12-08T00:01:02 UTC" duration-ms="1025" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc058_verifyResultsMatchKeywordDress()[pri:29, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:02 UTC" name="ep2_tc058_verifyResultsMatchKeywordDress" description="EP2_TC058 Verify Results Match Keyword &#039;Dress&#039;" finished-at="2026-12-08T00:01:03 UTC" duration-ms="1286" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC058 | epic2 | products] Found product not matching 'Dress' ([Sleeveless Dress, Stylish Dress, Sleeves Top and Short - Blue & Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit & Flare Net Dress - Multi, Rose Pink Embroidered Maxi Dress]) at URL: https://www.automationexercise.com/products?search=Dress expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC058 | epic2 | products] Found product not matching 'Dress' ([Sleeveless Dress, Stylish Dress, Sleeves Top and Short - Blue & Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit & Flare Net Dress - Multi, Rose Pink Embroidered Maxi Dress]) at URL: https://www.automationexercise.com/products?search=Dress expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc058_verifyResultsMatchKeywordDress(ProductsPageTest.java:459)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc058_verifyResultsMatchKeywordDress -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:04 UTC" name="tearDown" finished-at="2026-12-08T00:01:04 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:04 UTC" name="setUp" finished-at="2026-12-08T00:01:05 UTC" duration-ms="1173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc060_searchWithEmptySearchBox()[pri:30, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:05 UTC" name="ep2_tc060_searchWithEmptySearchBox" description="EP2_TC060 Search with an Empty Search Box" finished-at="2026-12-08T00:01:06 UTC" duration-ms="1238" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC060 | epic2 | products] Expected prompt message asking user to enter a product name for empty search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC060 | epic2 | products] Expected prompt message asking user to enter a product name for empty search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc060_searchWithEmptySearchBox(ProductsPageTest.java:472)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc060_searchWithEmptySearchBox -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:06 UTC" name="tearDown" finished-at="2026-12-08T00:01:06 UTC" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:06 UTC" name="setUp" finished-at="2026-12-08T00:01:08 UTC" duration-ms="1081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc061_searchWithSpacesOnly()[pri:31, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:08 UTC" name="ep2_tc061_searchWithSpacesOnly" description="EP2_TC061 Search with Spaces Only" finished-at="2026-12-08T00:01:09 UTC" duration-ms="1412" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC061 | epic2 | products] Expected 'Enter a valid input' prompt message for spaces-only search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC061 | epic2 | products] Expected 'Enter a valid input' prompt message for spaces-only search at URL: https://www.automationexercise.com/products?search= expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc061_searchWithSpacesOnly(ProductsPageTest.java:485)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc061_searchWithSpacesOnly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:09 UTC" name="tearDown" finished-at="2026-12-08T00:01:09 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:09 UTC" name="setUp" finished-at="2026-12-08T00:01:10 UTC" duration-ms="1027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc080_filterProductsByKidsDress()[pri:32, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:10 UTC" name="ep2_tc080_filterProductsByKidsDress" description="EP2_TC080 Filter Products by Kids &gt; Dress" finished-at="2026-12-08T00:01:12 UTC" duration-ms="1300" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC080 | epic2 | products] Found non-dress product under KIDS - DRESS PRODUCTS ([Sleeves Top and Short - Blue & Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit & Flare Net Dress - Multi]) at URL: https://www.automationexercise.com/category_products/4 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC080 | epic2 | products] Found non-dress product under KIDS - DRESS PRODUCTS ([Sleeves Top and Short - Blue & Pink, Sleeveless Unicorn Patch Gown - Pink, Cotton Mull Embroidered Dress, Blue Cotton Indie Mickey Dress, Long Maxi Tulle Fancy Dress Up Outfits -Pink, Sleeveless Unicorn Print Fit & Flare Net Dress - Multi]) at URL: https://www.automationexercise.com/category_products/4 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc080_filterProductsByKidsDress(ProductsPageTest.java:503)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc080_filterProductsByKidsDress -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:12 UTC" name="tearDown" finished-at="2026-12-08T00:01:12 UTC" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:12 UTC" name="setUp" finished-at="2026-12-08T00:01:13 UTC" duration-ms="913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc056_searchProductUsingEnterKey()[pri:33, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:13 UTC" name="ep2_tc056_searchProductUsingEnterKey" description="EP2_TC056 Search product using Enter Key" finished-at="2026-12-08T00:01:14 UTC" duration-ms="979" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC056 | epic2 | products] Pressing Enter did not display SEARCHED PRODUCTS at URL: https://www.automationexercise.com/products expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC056 | epic2 | products] Pressing Enter did not display SEARCHED PRODUCTS at URL: https://www.automationexercise.com/products expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc056_searchProductUsingEnterKey(ProductsPageTest.java:515)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc056_searchProductUsingEnterKey -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:14 UTC" name="tearDown" finished-at="2026-12-08T00:01:14 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:14 UTC" name="setUp" finished-at="2026-12-08T00:01:15 UTC" duration-ms="1335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc128_addProductWithQuantityZero()[pri:34, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:15 UTC" name="ep2_tc128_addProductWithQuantityZero" description="EP2_TC128 Add a Product with Quantity Zero" finished-at="2026-12-08T00:01:16 UTC" duration-ms="990" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC128 | epic2 | products] Product should not be added to cart with quantity 0 at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC128 | epic2 | products] Product should not be added to cart with quantity 0 at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc128_addProductWithQuantityZero(ProductsPageTest.java:532)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc128_addProductWithQuantityZero -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:16 UTC" name="tearDown" finished-at="2026-12-08T00:01:17 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:17 UTC" name="setUp" finished-at="2026-12-08T00:01:18 UTC" duration-ms="987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc129_addProductWithNegativeQuantity()[pri:35, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:18 UTC" name="ep2_tc129_addProductWithNegativeQuantity" description="EP2_TC129 Add a Product with a Negative Quantity" finished-at="2026-12-08T00:01:19 UTC" duration-ms="974" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC129 | epic2 | products] Product should not be added to cart with negative quantity at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC129 | epic2 | products] Product should not be added to cart with negative quantity at URL: https://www.automationexercise.com/product_details/1 expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc129_addProductWithNegativeQuantity(ProductsPageTest.java:545)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc129_addProductWithNegativeQuantity -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:19 UTC" name="tearDown" finished-at="2026-12-08T00:01:19 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:19 UTC" name="setUp" finished-at="2026-12-08T00:01:20 UTC" duration-ms="983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc130_addProductWithEmptyQuantity()[pri:36, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:20 UTC" name="ep2_tc130_addProductWithEmptyQuantity" description="EP2_TC130 Add a Product with an Empty Quantity" finished-at="2026-12-08T00:01:20 UTC" duration-ms="405" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC130 | epic2 | products] Expected prompt message asking user to enter a valid quantity (at least 1) at URL: https://www.automationexercise.com/product_details/1 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC130 | epic2 | products] Expected prompt message asking user to enter a valid quantity (at least 1) at URL: https://www.automationexercise.com/product_details/1 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc130_addProductWithEmptyQuantity(ProductsPageTest.java:558)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc130_addProductWithEmptyQuantity -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:20 UTC" name="tearDown" finished-at="2026-12-08T00:01:20 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:20 UTC" name="setUp" finished-at="2026-12-08T00:01:21 UTC" duration-ms="1003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep2_tc145_submitReviewWithScriptTagsInNameField()[pri:37, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:21 UTC" name="ep2_tc145_submitReviewWithScriptTagsInNameField" description="EP2_TC145 Submit Review with Script Tags in the Name Field" finished-at="2026-12-08T00:01:22 UTC" duration-ms="682" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP2_TC145 | epic2 | products] Review with script tag in name should not show success confirmation at URL: https://www.automationexercise.com/product_details/1 did not expect [Thank you for your review.] but found [Thank you for your review.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP2_TC145 | epic2 | products] Review with script tag in name should not show success confirmation at URL: https://www.automationexercise.com/product_details/1 did not expect [Thank you for your review.] but found [Thank you for your review.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failEquals(Assert.java:1594)
+at org.testng.Assert.assertNotEqualsImpl(Assert.java:157)
+at org.testng.Assert.assertNotEquals(Assert.java:2217)
+at com.automationexercise.tests.ProductsPageTest.ep2_tc145_submitReviewWithScriptTagsInNameField(ProductsPageTest.java:570)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeSingleClass(TestNGDirectoryTestSuite.java:102)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:91)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep2_tc145_submitReviewWithScriptTagsInNameField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.ProductsPageTest@123f1134]" started-at="2026-12-08T00:01:22 UTC" name="tearDown" finished-at="2026-12-08T00:01:22 UTC" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.tests.ProductsPageTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
