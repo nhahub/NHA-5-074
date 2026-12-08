@@ -1,0 +1,609 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>32/6/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 08 12:55:24 UTC 2026</td>
+</tr>
+<tr><td>Total time:</td><td>905 seconds (905075 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters()'><b>ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC015 Complete Account Info - Verify Mobile Number field accepts numbers only</td>
+<td><div><pre>java.lang.AssertionError: [EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile &apos;PhoneABC@#&apos;. expected [false] but found [true]
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters(SignUpPageTest.java:372)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1944138464", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1944138464'><pre>java.lang.AssertionError: [EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile &apos;PhoneABC@#&apos;. expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters(SignUpPageTest.java:372)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth()'><b>ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC012 Complete Account Info - Verify signup accepts a leap-year Date of Birth (29-Feb-2000)</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth(SignUpPageTest.java:302)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6784, ms:edgeOptions: {debuggerAddress: localhost:37235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4be5d7ce6ba15dbde72e183f35150157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1513029997", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1513029997'><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth(SignUpPageTest.java:302)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6784, ms:edgeOptions: {debuggerAddress: localhost:37235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4be5d7ce6ba15dbde72e183f35150157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+</pre></div></td>
+<td>36</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension()'><b>ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC005 Start Registration - Verify signup is blocked when email is missing '.com' extension</td>
+<td><div><pre>java.lang.AssertionError: [EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts &apos;Test@gmail&apos; and navigates to account information. URL: https://www.automationexercise.com/signup expected [false] but found [true]
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension(SignUpPageTest.java:213)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2032647583", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2032647583'><pre>java.lang.AssertionError: [EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts &apos;Test@gmail&apos; and navigates to account information. URL: https://www.automationexercise.com/signup expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension(SignUpPageTest.java:213)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>2</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes()'><b>ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC019 Newsletter & Partner Offers - Verify independent selection and rapid toggling of checkboxes</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes(SignUpPageTest.java:456)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9544, ms:edgeOptions: {debuggerAddress: localhost:36257}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36257/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7145b301a703b628d024f37154f83839
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace467146800", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace467146800'><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes(SignUpPageTest.java:456)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9544, ms:edgeOptions: {debuggerAddress: localhost:36257}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36257/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7145b301a703b628d024f37154f83839
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+</pre></div></td>
+<td>37</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank()'><b>ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC016 Complete Account Info - Verify account creation succeeds when optional Title (Mr./Mrs.) and Date of Birth are left blank</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: password (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.fillPasswordOnly(SignUpPage.java:242)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank(SignUpPageTest.java:384)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: password
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8274, ms:edgeOptions: {debuggerAddress: localhost:36419}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36419/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 17edcb42e859a41f7056f07532ac1466
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 33 more
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1844579038", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1844579038'><pre>org.openqa.selenium.TimeoutException: Timed out waiting for By.id: password (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.fillPasswordOnly(SignUpPage.java:242)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank(SignUpPageTest.java:384)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: password
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8274, ms:edgeOptions: {debuggerAddress: localhost:36419}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36419/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 17edcb42e859a41f7056f07532ac1466
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 33 more
+</pre></div></td>
+<td>36</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession()'><b>ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC035 Log Out Securely - Verify browser Back button and second tab cannot resume logged-out session</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //a[contains(., &apos;Logged in as&apos;)]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 15701, ms:edgeOptions: {debuggerAddress: localhost:36997}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36997/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4df494fd29a5df6bc569929cfa02f2b9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.LogInPage.waitForVisible(LogInPage.java:61)
+	at com.automationexercise.pages.LogInPage.logout(LogInPage.java:179)
+	at com.automationexercise.tests.LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession(LogInPageTest.java:363)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1133730108", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1133730108'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //a[contains(., &apos;Logged in as&apos;)]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 15701, ms:edgeOptions: {debuggerAddress: localhost:36997}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36997/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4df494fd29a5df6bc569929cfa02f2b9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.LogInPage.waitForVisible(LogInPage.java:61)
+	at com.automationexercise.pages.LogInPage.logout(LogInPage.java:179)
+	at com.automationexercise.tests.LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession(LogInPageTest.java:363)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>34</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain()'><b>ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC004 Start Registration - Verify signup is blocked when email is missing '@' or domain name</td>
+<td></td>
+<td>11</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty()'><b>ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC010 Complete Account Info - Verify submission is blocked when mandatory fields are left empty</td>
+<td></td>
+<td>33</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader()'><b>ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC034 Log Out Securely - Verify clicking 'Logout' redirects to Signup/Login and resets header</td>
+<td></td>
+<td>20</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc006_verifySignupSucceedsWithOneCharacterName()'><b>ep1_tc006_verifySignupSucceedsWithOneCharacterName</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC006 Start Registration - Verify signup succeeds with a 1-character minimum Name</td>
+<td></td>
+<td>1</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen()'><b>ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC007 Start Registration - Verify signup succeeds with a 100-character Name containing apostrophe and hyphen</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage()'><b>ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked()'><b>ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC017 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are ticked</td>
+<td></td>
+<td>43</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation()'><b>ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC031 Keep Session Active - Verify 'Logged in as [username]' persists across Products, Cart, and Contact us</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields()'><b>ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError()'><b>ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC021 Prevent Duplicate Registration - Verify user remains on Signup/Login page after duplicate error</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount()'><b>ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC038 Delete Account Permanently - Verify deleted email address can be re-used to register a new account</td>
+<td></td>
+<td>19</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate()'><b>ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC023 Log In with Valid Credentials - Verify registered user can log in and header updates</td>
+<td></td>
+<td>21</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming()'><b>ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC022 Prevent Duplicate Registration - Verify case-insensitive email match and whitespace trimming</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected()'><b>ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC030 Validate Empty Login Fields - Verify blank Email with filled Password and whitespace-only inputs</td>
+<td></td>
+<td>31</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc026_verifyIdenticalErrorForUnregisteredEmail()'><b>ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC026 Reject Invalid Login - Verify identical generic error message for unregistered email</td>
+<td></td>
+<td>17</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword()'><b>ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC025 Reject Invalid Login - Verify error message for registered email with wrong password</td>
+<td></td>
+<td>17</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn()'><b>ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC037 Delete Account Permanently - Verify deleted account credentials can no longer log in</td>
+<td></td>
+<td>32</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail()'><b>ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC020 Prevent Duplicate Registration - Verify error message when registering with an existing email</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin()'><b>ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC029 Validate Empty Login Fields - Verify valid Email with blank Password blocks submission</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc032_verifySessionRemainsIntactAfterPageReload()'><b>ep1_tc032_verifySessionRemainsIntactAfterPageReload</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC032 Keep Session Active - Verify login session remains intact after browser page reload</td>
+<td></td>
+<td>9</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword()'><b>ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC011 Complete Account Info - Verify signup accepts a 1-character minimum password</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked()'><b>ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC018 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are left unticked</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword()'><b>ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC024 Log In - Verify login is case-sensitive and rejects mismatched email or password casing</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader()'><b>ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC009 Complete Account Info - Verify 'Continue' button logs user in and displays username in header</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm()'><b>ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email</td>
+<td></td>
+<td>2</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin()'><b>ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC028 Validate Empty Login Fields - Verify blank Email and Password fields trigger required prompt</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc027_verifySqlInjectionStringsAreSafelyRejected()'><b>ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC027 Reject Invalid Login - Verify SQL injection strings are safely rejected</td>
+<td></td>
+<td>15</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData()'><b>ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC014 Complete Account Info - Verify Zipcode field accepts numbers only</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile()'><b>ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC013 Complete Account Info - Verify signup accepts a 200-character Address and 15-digit Mobile Number</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab()'><b>ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC033 Keep Session Active - Verify active session is shared across a newly opened browser tab</td>
+<td></td>
+<td>6</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.LogInPageTest.ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest()'><b>ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</b><br>Test class: com.automationexercise.tests.LogInPageTest<br>Test method: EP1_TC036 Delete Account Permanently - Verify 'Delete Account' displays 'ACCOUNT DELETED!' and returns to Home as guest</td>
+<td></td>
+<td>8</td>
+<td>com.automationexercise.tests.LogInPageTest@7a52f2a2</td></tr>
+<tr>
+<td title='com.automationexercise.tests.SignUpPageTest.ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty()'><b>ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</b><br>Test class: com.automationexercise.tests.SignUpPageTest<br>Test method: EP1_TC003 Start Registration - Verify submission is blocked when Name or Email is left empty</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.SignUpPageTest@214b199c</td></tr>
+</table><p>
+</body>
+</html>

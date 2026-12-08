@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.SignUpPageTest">
+        <methods>
+          <include name="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank"/>
+          <include name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters"/>
+          <include name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension"/>
+          <include name="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth"/>
+          <include name="deleteAccountCreatedByTest"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.SignUpPageTest -->
+      <class name="com.automationexercise.tests.LogInPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="deleteTestAccount"/>
+          <include name="setUp"/>
+          <include name="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession"/>
+          <include name="ensureTestAccountExists"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.LogInPageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

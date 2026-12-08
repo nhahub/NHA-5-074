@@ -1,0 +1,1899 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 6 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Surefire_suite" class="navigator-link">
+              <span class="suite-name border-failed">Surefire suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Surefire_suite" class="navigator-link ">
+                    <span>[unset file name]</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Surefire_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Surefire_suite" class="navigator-link ">
+                    <span>3 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Surefire_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Surefire_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Surefire_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Surefire_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">38 methods, 6 failed,   32 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods failed suite-Surefire_suite"> (hide)</a> <!-- hide-methods failed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods failed suite-Surefire_suite"> (show)</a> <!-- show-methods failed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Surefire_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension">ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth">ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters">ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank">ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes">ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession">ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Surefire_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Surefire_suite" class="hide-methods passed suite-Surefire_suite"> (hide)</a> <!-- hide-methods passed suite-Surefire_suite -->
+                      <a href="#" panel-name="suite-Surefire_suite" class="show-methods passed suite-Surefire_suite"> (show)</a> <!-- show-methods passed suite-Surefire_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Surefire_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm">ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage">ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty">ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain">ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc006_verifySignupSucceedsWithOneCharacterName">ep1_tc006_verifySignupSucceedsWithOneCharacterName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen">ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields">ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader">ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty">ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword">ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile">ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData">ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked">ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked">ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail">ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError">ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming">ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate">ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword">ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword">ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail">ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected">ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin">ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin">ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected">ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation">ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc032_verifySessionRemainsIntactAfterPageReload">ep1_tc032_verifySessionRemainsIntactAfterPageReload</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab">ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader">ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest">ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.LogInPageTest" class="method navigator-link" hash-for-method="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn">ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.automationexercise.tests.SignUpPageTest" class="method navigator-link" hash-for-method="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount">ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Surefire_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Surefire_suite" class="panel Surefire_suite">
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automationexercise.tests.SignUpPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension">
+                  </a> <!-- ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension -->
+                  <span class="method-name">ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts &apos;Test@gmail&apos; and navigates to account information. URL: https://www.automationexercise.com/signup expected [false] but found [true]
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension(SignUpPageTest.java:213)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC005 Start Registration - Verify signup is blocked when email is missing '.com' extension)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth">
+                  </a> <!-- ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth -->
+                  <span class="method-name">ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth(SignUpPageTest.java:302)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6784, ms:edgeOptions: {debuggerAddress: localhost:37235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4be5d7ce6ba15dbde72e183f35150157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC012 Complete Account Info - Verify signup accepts a leap-year Date of Birth (29-Feb-2000))                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters">
+                  </a> <!-- ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters -->
+                  <span class="method-name">ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</span>
+                  <div class="stack-trace">java.lang.AssertionError: [EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile &apos;PhoneABC@#&apos;. expected [false] but found [true]
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters(SignUpPageTest.java:372)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC015 Complete Account Info - Verify Mobile Number field accepts numbers only)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank">
+                  </a> <!-- ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank -->
+                  <span class="method-name">ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Timed out waiting for By.id: password (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.fillPasswordOnly(SignUpPage.java:242)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank(SignUpPageTest.java:384)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: password
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8274, ms:edgeOptions: {debuggerAddress: localhost:36419}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36419/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 17edcb42e859a41f7056f07532ac1466
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 33 more
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC016 Complete Account Info - Verify account creation succeeds when optional Title (Mr./Mrs.) and Date of Birth are left blank)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes">
+                  </a> <!-- ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes -->
+                  <span class="method-name">ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+	at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+	at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+	at com.automationexercise.tests.SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes(SignUpPageTest.java:456)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9544, ms:edgeOptions: {debuggerAddress: localhost:36257}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36257/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7145b301a703b628d024f37154f83839
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+	... 34 more
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC019 Newsletter & Partner Offers - Verify independent selection and rapid toggling of checkboxes)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automationexercise.tests.LogInPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession">
+                  </a> <!-- ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession -->
+                  <span class="method-name">ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //a[contains(., &apos;Logged in as&apos;)]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 15701, ms:edgeOptions: {debuggerAddress: localhost:36997}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36997/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4df494fd29a5df6bc569929cfa02f2b9
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.LogInPage.waitForVisible(LogInPage.java:61)
+	at com.automationexercise.pages.LogInPage.logout(LogInPage.java:179)
+	at com.automationexercise.tests.LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession(LogInPageTest.java:363)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(EP1_TC035 Log Out Securely - Verify browser Back button and second tab cannot resume logged-out session)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-failed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.tests.SignUpPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm">
+                  </a> <!-- ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm -->
+                  <span class="method-name">ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</span>
+                  <em>
+(EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage">
+                  </a> <!-- ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage -->
+                  <span class="method-name">ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</span>
+                  <em>
+(EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty">
+                  </a> <!-- ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty -->
+                  <span class="method-name">ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</span>
+                  <em>
+(EP1_TC003 Start Registration - Verify submission is blocked when Name or Email is left empty)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain">
+                  </a> <!-- ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain -->
+                  <span class="method-name">ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</span>
+                  <em>
+(EP1_TC004 Start Registration - Verify signup is blocked when email is missing '@' or domain name)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc006_verifySignupSucceedsWithOneCharacterName">
+                  </a> <!-- ep1_tc006_verifySignupSucceedsWithOneCharacterName -->
+                  <span class="method-name">ep1_tc006_verifySignupSucceedsWithOneCharacterName</span>
+                  <em>
+(EP1_TC006 Start Registration - Verify signup succeeds with a 1-character minimum Name)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen">
+                  </a> <!-- ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen -->
+                  <span class="method-name">ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</span>
+                  <em>
+(EP1_TC007 Start Registration - Verify signup succeeds with a 100-character Name containing apostrophe and hyphen)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields">
+                  </a> <!-- ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields -->
+                  <span class="method-name">ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</span>
+                  <em>
+(EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader">
+                  </a> <!-- ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader -->
+                  <span class="method-name">ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</span>
+                  <em>
+(EP1_TC009 Complete Account Info - Verify 'Continue' button logs user in and displays username in header)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty">
+                  </a> <!-- ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty -->
+                  <span class="method-name">ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</span>
+                  <em>
+(EP1_TC010 Complete Account Info - Verify submission is blocked when mandatory fields are left empty)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword">
+                  </a> <!-- ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword -->
+                  <span class="method-name">ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</span>
+                  <em>
+(EP1_TC011 Complete Account Info - Verify signup accepts a 1-character minimum password)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile">
+                  </a> <!-- ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile -->
+                  <span class="method-name">ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</span>
+                  <em>
+(EP1_TC013 Complete Account Info - Verify signup accepts a 200-character Address and 15-digit Mobile Number)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData">
+                  </a> <!-- ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData -->
+                  <span class="method-name">ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</span>
+                  <em>
+(EP1_TC014 Complete Account Info - Verify Zipcode field accepts numbers only)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked">
+                  </a> <!-- ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked -->
+                  <span class="method-name">ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</span>
+                  <em>
+(EP1_TC017 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are ticked)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked">
+                  </a> <!-- ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked -->
+                  <span class="method-name">ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</span>
+                  <em>
+(EP1_TC018 Newsletter & Partner Offers - Verify registration succeeds when both checkboxes are left unticked)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail">
+                  </a> <!-- ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail -->
+                  <span class="method-name">ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</span>
+                  <em>
+(EP1_TC020 Prevent Duplicate Registration - Verify error message when registering with an existing email)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError">
+                  </a> <!-- ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError -->
+                  <span class="method-name">ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</span>
+                  <em>
+(EP1_TC021 Prevent Duplicate Registration - Verify user remains on Signup/Login page after duplicate error)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming">
+                  </a> <!-- ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming -->
+                  <span class="method-name">ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</span>
+                  <em>
+(EP1_TC022 Prevent Duplicate Registration - Verify case-insensitive email match and whitespace trimming)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount">
+                  </a> <!-- ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount -->
+                  <span class="method-name">ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</span>
+                  <em>
+(EP1_TC038 Delete Account Permanently - Verify deleted email address can be re-used to register a new account)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+          <div class="suite-Surefire_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.tests.LogInPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate">
+                  </a> <!-- ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate -->
+                  <span class="method-name">ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</span>
+                  <em>
+(EP1_TC023 Log In with Valid Credentials - Verify registered user can log in and header updates)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword">
+                  </a> <!-- ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword -->
+                  <span class="method-name">ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</span>
+                  <em>
+(EP1_TC024 Log In - Verify login is case-sensitive and rejects mismatched email or password casing)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword">
+                  </a> <!-- ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword -->
+                  <span class="method-name">ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</span>
+                  <em>
+(EP1_TC025 Reject Invalid Login - Verify error message for registered email with wrong password)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail">
+                  </a> <!-- ep1_tc026_verifyIdenticalErrorForUnregisteredEmail -->
+                  <span class="method-name">ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</span>
+                  <em>
+(EP1_TC026 Reject Invalid Login - Verify identical generic error message for unregistered email)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected">
+                  </a> <!-- ep1_tc027_verifySqlInjectionStringsAreSafelyRejected -->
+                  <span class="method-name">ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</span>
+                  <em>
+(EP1_TC027 Reject Invalid Login - Verify SQL injection strings are safely rejected)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin">
+                  </a> <!-- ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin -->
+                  <span class="method-name">ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</span>
+                  <em>
+(EP1_TC028 Validate Empty Login Fields - Verify blank Email and Password fields trigger required prompt)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin">
+                  </a> <!-- ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin -->
+                  <span class="method-name">ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</span>
+                  <em>
+(EP1_TC029 Validate Empty Login Fields - Verify valid Email with blank Password blocks submission)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected">
+                  </a> <!-- ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected -->
+                  <span class="method-name">ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</span>
+                  <em>
+(EP1_TC030 Validate Empty Login Fields - Verify blank Email with filled Password and whitespace-only inputs)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation">
+                  </a> <!-- ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation -->
+                  <span class="method-name">ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</span>
+                  <em>
+(EP1_TC031 Keep Session Active - Verify 'Logged in as [username]' persists across Products, Cart, and Contact us)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc032_verifySessionRemainsIntactAfterPageReload">
+                  </a> <!-- ep1_tc032_verifySessionRemainsIntactAfterPageReload -->
+                  <span class="method-name">ep1_tc032_verifySessionRemainsIntactAfterPageReload</span>
+                  <em>
+(EP1_TC032 Keep Session Active - Verify login session remains intact after browser page reload)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab">
+                  </a> <!-- ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab -->
+                  <span class="method-name">ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</span>
+                  <em>
+(EP1_TC033 Keep Session Active - Verify active session is shared across a newly opened browser tab)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader">
+                  </a> <!-- ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader -->
+                  <span class="method-name">ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</span>
+                  <em>
+(EP1_TC034 Log Out Securely - Verify clicking 'Logout' redirects to Signup/Login and resets header)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest">
+                  </a> <!-- ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest -->
+                  <span class="method-name">ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</span>
+                  <em>
+(EP1_TC036 Delete Account Permanently - Verify 'Delete Account' displays 'ACCOUNT DELETED!' and returns to Home as guest)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn">
+                  </a> <!-- ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn -->
+                  <span class="method-name">ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</span>
+                  <em>
+(EP1_TC037 Delete Account Permanently - Verify deleted account credentials can no longer log in)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Surefire_suite-class-passed -->
+        </div> <!-- panel Surefire_suite -->
+        <div panel-name="test-xml-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automationexercise.tests.SignUpPageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.tests.LogInPageTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Surefire test --&gt;
+&lt;/suite&gt; &lt;!-- Surefire suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Surefire test (2 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">epic1</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc006_verifySignupSucceedsWithOneCharacterName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc032_verifySessionRemainsIntactAfterPageReload</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">login</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc032_verifySessionRemainsIntactAfterPageReload</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">signup</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc006_verifySignupSucceedsWithOneCharacterName</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Surefire_suite');
+function tableData_Surefire_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(38);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked')
+data.setCell(0, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(0, 3, 43814);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes')
+data.setCell(1, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(1, 3, 37044);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank')
+data.setCell(2, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(2, 3, 36959);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth')
+data.setCell(3, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(3, 3, 36600);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession')
+data.setCell(4, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(4, 3, 34620);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty')
+data.setCell(5, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(5, 3, 33535);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn')
+data.setCell(6, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(6, 3, 32461);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected')
+data.setCell(7, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(7, 3, 31111);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate')
+data.setCell(8, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(8, 3, 21788);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader')
+data.setCell(9, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(9, 3, 20923);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount')
+data.setCell(10, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(10, 3, 19033);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'ep1_tc026_verifyIdenticalErrorForUnregisteredEmail')
+data.setCell(11, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(11, 3, 17823);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword')
+data.setCell(12, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(12, 3, 17294);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin')
+data.setCell(13, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(13, 3, 16744);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin')
+data.setCell(14, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(14, 3, 16651);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty')
+data.setCell(15, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(15, 3, 16268);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'ep1_tc027_verifySqlInjectionStringsAreSafelyRejected')
+data.setCell(16, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(16, 3, 15961);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain')
+data.setCell(17, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(17, 3, 11189);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation')
+data.setCell(18, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(18, 3, 9642);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'ep1_tc032_verifySessionRemainsIntactAfterPageReload')
+data.setCell(19, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(19, 3, 9108);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming')
+data.setCell(20, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(20, 3, 8943);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest')
+data.setCell(21, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(21, 3, 8697);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError')
+data.setCell(22, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(22, 3, 8457);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData')
+data.setCell(23, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(23, 3, 8277);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile')
+data.setCell(24, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(24, 3, 7839);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields')
+data.setCell(25, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(25, 3, 7382);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword')
+data.setCell(26, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(26, 3, 7034);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader')
+data.setCell(27, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(27, 3, 6782);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab')
+data.setCell(28, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(28, 3, 6751);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters')
+data.setCell(29, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(29, 3, 6342);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked')
+data.setCell(30, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(30, 3, 5829);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword')
+data.setCell(31, 2, 'com.automationexercise.tests.LogInPageTest')
+data.setCell(31, 3, 4440);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage')
+data.setCell(32, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(32, 3, 3112);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm')
+data.setCell(33, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(33, 3, 2603);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen')
+data.setCell(34, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(34, 3, 2591);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail')
+data.setCell(35, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(35, 3, 2058);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension')
+data.setCell(36, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(36, 3, 2057);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'ep1_tc006_verifySignupSucceedsWithOneCharacterName')
+data.setCell(37, 2, 'com.automationexercise.tests.SignUpPageTest')
+data.setCell(37, 3, 1802);
+window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 9 minutes</span>
+              <div id="times-div-Surefire_suite">
+              </div> <!-- times-div-Surefire_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Surefire suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Surefire_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.tests.SignUpPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader</span>
+                <span class="method-start">5871 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">12656 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">15520 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">15620 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm</span>
+                <span class="method-start">19214 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">21818 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">21818 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">21898 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage</span>
+                <span class="method-start">25740 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">28852 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">28853 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">28933 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields</span>
+                <span class="method-start">33056 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">40439 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">40439 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">40542 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty</span>
+                <span class="method-start">43454 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">59723 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">59723 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">59826 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain</span>
+                <span class="method-start">63471 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">74660 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">74661 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">74763 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension</span>
+                <span class="method-start">77354 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">79551 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">79552 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">79629 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc006_verifySignupSucceedsWithOneCharacterName</span>
+                <span class="method-start">82646 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">84449 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">84449 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">84525 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen</span>
+                <span class="method-start">90351 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">92943 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">92943 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">93020 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty</span>
+                <span class="method-start">97984 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">131520 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">131520 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">131632 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword</span>
+                <span class="method-start">135366 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">142401 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">165266 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">165378 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth</span>
+                <span class="method-start">168536 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">205239 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">205239 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">205352 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile</span>
+                <span class="method-start">206360 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">214200 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">236770 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">236878 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData</span>
+                <span class="method-start">240220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">248497 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">270052 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">270157 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters</span>
+                <span class="method-start">273256 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">279725 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">302328 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">302432 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank</span>
+                <span class="method-start">305254 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">342317 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">342317 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">342454 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked</span>
+                <span class="method-start">347586 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">391400 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">410072 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">410215 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked</span>
+                <span class="method-start">413761 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">419591 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">443351 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">443462 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes</span>
+                <span class="method-start">447442 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">484596 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">484596 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">484736 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail</span>
+                <span class="method-start">487940 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">489999 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">489999 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">490075 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError</span>
+                <span class="method-start">493866 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">502324 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">502324 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">502426 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming</span>
+                <span class="method-start">505951 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">514895 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">514895 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">514999 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount</span>
+                <span class="method-start">517649 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">deleteAccountCreatedByTest</span>
+                <span class="method-start">536682 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">558241 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.tests.LogInPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">ensureTestAccountExists</span>
+                <span class="method-start">558351 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">566063 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate</span>
+                <span class="method-start">569544 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">591333 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">591437 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword</span>
+                <span class="method-start">594151 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">598592 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">598669 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword</span>
+                <span class="method-start">602365 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">619659 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">619767 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc026_verifyIdenticalErrorForUnregisteredEmail</span>
+                <span class="method-start">623448 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">641271 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">641374 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc027_verifySqlInjectionStringsAreSafelyRejected</span>
+                <span class="method-start">645259 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">661221 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">661324 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin</span>
+                <span class="method-start">665387 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">682038 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">682142 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin</span>
+                <span class="method-start">685648 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">702392 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">702495 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected</span>
+                <span class="method-start">704642 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">735753 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">735865 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation</span>
+                <span class="method-start">743220 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">752863 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">752941 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc032_verifySessionRemainsIntactAfterPageReload</span>
+                <span class="method-start">755066 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">764175 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">764252 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab</span>
+                <span class="method-start">768283 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">775034 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">775112 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader</span>
+                <span class="method-start">776541 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">797464 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">797566 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession</span>
+                <span class="method-start">803149 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">837880 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">837988 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest</span>
+                <span class="method-start">840132 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">848830 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">848909 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn</span>
+                <span class="method-start">852432 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">884894 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">deleteTestAccount</span>
+                <span class="method-start">885005 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

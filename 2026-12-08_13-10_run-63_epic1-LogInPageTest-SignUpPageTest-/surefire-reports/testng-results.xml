@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="38" passed="32" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-08T12:55:24 UTC" name="Surefire suite" finished-at="2026-12-08T13:10:29 UTC" duration-ms="905075">
+    <groups>
+      <group name="login">
+        <method signature="LogInPageTest.ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate()[pri:1, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword()[pri:2, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc026_verifyIdenticalErrorForUnregisteredEmail()[pri:4, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc027_verifySqlInjectionStringsAreSafelyRejected()[pri:5, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin()[pri:6, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected()[pri:8, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc032_verifySessionRemainsIntactAfterPageReload()[pri:10, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc032_verifySessionRemainsIntactAfterPageReload" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader()[pri:12, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest()[pri:14, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn()[pri:15, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword()[pri:3, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin()[pri:7, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation()[pri:9, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab()[pri:11, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession()[pri:13, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession" class="com.automationexercise.tests.LogInPageTest"/>
+      </group> <!-- login -->
+      <group name="signup">
+        <method signature="SignUpPageTest.ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader()[pri:1, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm()[pri:2, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage()[pri:3, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields()[pri:4, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty()[pri:5, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain()[pri:6, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension()[pri:7, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc006_verifySignupSucceedsWithOneCharacterName()[pri:8, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc006_verifySignupSucceedsWithOneCharacterName" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen()[pri:9, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty()[pri:10, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword()[pri:11, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth()[pri:12, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile()[pri:13, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData()[pri:14, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters()[pri:15, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank()[pri:16, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked()[pri:17, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked()[pri:18, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes()[pri:19, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail()[pri:20, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError()[pri:21, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming()[pri:22, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount()[pri:23, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount" class="com.automationexercise.tests.SignUpPageTest"/>
+      </group> <!-- signup -->
+      <group name="epic1">
+        <method signature="LogInPageTest.ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate()[pri:1, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword()[pri:2, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc026_verifyIdenticalErrorForUnregisteredEmail()[pri:4, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc027_verifySqlInjectionStringsAreSafelyRejected()[pri:5, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin()[pri:6, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected()[pri:8, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc032_verifySessionRemainsIntactAfterPageReload()[pri:10, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc032_verifySessionRemainsIntactAfterPageReload" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader()[pri:12, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest()[pri:14, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="LogInPageTest.ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn()[pri:15, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader()[pri:1, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm()[pri:2, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="LogInPageTest.ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword()[pri:3, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage()[pri:3, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields()[pri:4, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty()[pri:5, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain()[pri:6, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="LogInPageTest.ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin()[pri:7, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension()[pri:7, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc006_verifySignupSucceedsWithOneCharacterName()[pri:8, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc006_verifySignupSucceedsWithOneCharacterName" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="LogInPageTest.ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation()[pri:9, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen()[pri:9, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty()[pri:10, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="LogInPageTest.ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab()[pri:11, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword()[pri:11, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth()[pri:12, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession()[pri:13, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" name="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession" class="com.automationexercise.tests.LogInPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile()[pri:13, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData()[pri:14, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters()[pri:15, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank()[pri:16, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked()[pri:17, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked()[pri:18, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes()[pri:19, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail()[pri:20, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError()[pri:21, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming()[pri:22, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming" class="com.automationexercise.tests.SignUpPageTest"/>
+        <method signature="SignUpPageTest.ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount()[pri:23, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" name="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount" class="com.automationexercise.tests.SignUpPageTest"/>
+      </group> <!-- epic1 -->
+    </groups>
+    <test started-at="2026-12-08T12:55:24 UTC" name="Surefire test" finished-at="2026-12-08T13:10:29 UTC" duration-ms="905075">
+      <class name="com.automationexercise.tests.LogInPageTest">
+        <test-method is-config="true" signature="ensureTestAccountExists()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:04:42 UTC" name="ensureTestAccountExists" finished-at="2026-12-08T13:04:50 UTC" duration-ms="7711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ensureTestAccountExists -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:04:50 UTC" name="setUp" finished-at="2026-12-08T13:04:53 UTC" duration-ms="3481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate()[pri:1, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:04:53 UTC" name="ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate" description="EP1_TC023 Log In with Valid Credentials - Verify registered user can log in and header updates" finished-at="2026-12-08T13:05:15 UTC" duration-ms="21788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc023_verifyLoginWithValidCredentialsAndHeaderUpdate -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:15 UTC" name="tearDown" finished-at="2026-12-08T13:05:15 UTC" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:15 UTC" name="setUp" finished-at="2026-12-08T13:05:18 UTC" duration-ms="2714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword()[pri:2, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:18 UTC" name="ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword" description="EP1_TC024 Log In - Verify login is case-sensitive and rejects mismatched email or password casing" finished-at="2026-12-08T13:05:22 UTC" duration-ms="4440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc024_verifyLoginIsCaseSensitiveForEmailAndPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:22 UTC" name="tearDown" finished-at="2026-12-08T13:05:22 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:22 UTC" name="setUp" finished-at="2026-12-08T13:05:26 UTC" duration-ms="3696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword()[pri:3, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:26 UTC" name="ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword" description="EP1_TC025 Reject Invalid Login - Verify error message for registered email with wrong password" finished-at="2026-12-08T13:05:43 UTC" duration-ms="17294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc025_verifyErrorForRegisteredEmailWithWrongPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:43 UTC" name="tearDown" finished-at="2026-12-08T13:05:44 UTC" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:44 UTC" name="setUp" finished-at="2026-12-08T13:05:47 UTC" duration-ms="3681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail()[pri:4, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:05:47 UTC" name="ep1_tc026_verifyIdenticalErrorForUnregisteredEmail" description="EP1_TC026 Reject Invalid Login - Verify identical generic error message for unregistered email" finished-at="2026-12-08T13:06:05 UTC" duration-ms="17823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc026_verifyIdenticalErrorForUnregisteredEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:05 UTC" name="tearDown" finished-at="2026-12-08T13:06:05 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:05 UTC" name="setUp" finished-at="2026-12-08T13:06:09 UTC" duration-ms="3885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected()[pri:5, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:09 UTC" name="ep1_tc027_verifySqlInjectionStringsAreSafelyRejected" description="EP1_TC027 Reject Invalid Login - Verify SQL injection strings are safely rejected" finished-at="2026-12-08T13:06:25 UTC" duration-ms="15961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc027_verifySqlInjectionStringsAreSafelyRejected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:25 UTC" name="tearDown" finished-at="2026-12-08T13:06:25 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:25 UTC" name="setUp" finished-at="2026-12-08T13:06:29 UTC" duration-ms="4063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin()[pri:6, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:29 UTC" name="ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin" description="EP1_TC028 Validate Empty Login Fields - Verify blank Email and Password fields trigger required prompt" finished-at="2026-12-08T13:06:46 UTC" duration-ms="16651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc028_verifyBlankEmailAndPasswordBlocksLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:46 UTC" name="tearDown" finished-at="2026-12-08T13:06:46 UTC" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:46 UTC" name="setUp" finished-at="2026-12-08T13:06:49 UTC" duration-ms="3506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin()[pri:7, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:06:49 UTC" name="ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin" description="EP1_TC029 Validate Empty Login Fields - Verify valid Email with blank Password blocks submission" finished-at="2026-12-08T13:07:06 UTC" duration-ms="16744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc029_verifyValidEmailWithBlankPasswordBlocksLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:06 UTC" name="tearDown" finished-at="2026-12-08T13:07:06 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:06 UTC" name="setUp" finished-at="2026-12-08T13:07:08 UTC" duration-ms="2147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected()[pri:8, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:08 UTC" name="ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected" description="EP1_TC030 Validate Empty Login Fields - Verify blank Email with filled Password and whitespace-only inputs" finished-at="2026-12-08T13:07:40 UTC" duration-ms="31111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc030_verifyBlankEmailWithPasswordAndWhitespaceInputsAreRejected -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:40 UTC" name="tearDown" finished-at="2026-12-08T13:07:40 UTC" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:40 UTC" name="setUp" finished-at="2026-12-08T13:07:47 UTC" duration-ms="7354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation()[pri:9, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:47 UTC" name="ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation" description="EP1_TC031 Keep Session Active - Verify &#039;Logged in as [username]&#039; persists across Products, Cart, and Contact us" finished-at="2026-12-08T13:07:57 UTC" duration-ms="9642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc031_verifyLoggedInStatePersistsAcrossHeaderNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:57 UTC" name="tearDown" finished-at="2026-12-08T13:07:57 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:57 UTC" name="setUp" finished-at="2026-12-08T13:07:59 UTC" duration-ms="2125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc032_verifySessionRemainsIntactAfterPageReload()[pri:10, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:07:59 UTC" name="ep1_tc032_verifySessionRemainsIntactAfterPageReload" description="EP1_TC032 Keep Session Active - Verify login session remains intact after browser page reload" finished-at="2026-12-08T13:08:08 UTC" duration-ms="9108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc032_verifySessionRemainsIntactAfterPageReload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:08 UTC" name="tearDown" finished-at="2026-12-08T13:08:08 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:08 UTC" name="setUp" finished-at="2026-12-08T13:08:12 UTC" duration-ms="4030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab()[pri:11, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:12 UTC" name="ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab" description="EP1_TC033 Keep Session Active - Verify active session is shared across a newly opened browser tab" finished-at="2026-12-08T13:08:19 UTC" duration-ms="6751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc033_verifyActiveSessionIsSharedAcrossNewBrowserTab -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:19 UTC" name="tearDown" finished-at="2026-12-08T13:08:19 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:19 UTC" name="setUp" finished-at="2026-12-08T13:08:20 UTC" duration-ms="1429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader()[pri:12, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:20 UTC" name="ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader" description="EP1_TC034 Log Out Securely - Verify clicking &#039;Logout&#039; redirects to Signup/Login and resets header" finished-at="2026-12-08T13:08:41 UTC" duration-ms="20923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc034_verifyLogoutRedirectsToLoginAndResetsHeader -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:41 UTC" name="tearDown" finished-at="2026-12-08T13:08:41 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:41 UTC" name="setUp" finished-at="2026-12-08T13:08:47 UTC" duration-ms="5583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession()[pri:13, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:08:47 UTC" name="ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession" description="EP1_TC035 Log Out Securely - Verify browser Back button and second tab cannot resume logged-out session" finished-at="2026-12-08T13:09:22 UTC" duration-ms="34620" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for presence of element found by By.xpath: //a[contains(., 'Logged in as')]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 15701, ms:edgeOptions: {debuggerAddress: localhost:36997}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36997/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4df494fd29a5df6bc569929cfa02f2b9]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.xpath: //a[contains(., 'Logged in as')]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 15701, ms:edgeOptions: {debuggerAddress: localhost:36997}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36997/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4df494fd29a5df6bc569929cfa02f2b9
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.LogInPage.waitForVisible(LogInPage.java:61)
+at com.automationexercise.pages.LogInPage.logout(LogInPage.java:179)
+at com.automationexercise.tests.LogInPageTest.ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession(LogInPageTest.java:363)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc035_verifyBackButtonAndSecondTabCannotResumeLoggedOutSession -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:22 UTC" name="tearDown" finished-at="2026-12-08T13:09:22 UTC" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:22 UTC" name="setUp" finished-at="2026-12-08T13:09:24 UTC" duration-ms="2143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest()[pri:14, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:24 UTC" name="ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest" description="EP1_TC036 Delete Account Permanently - Verify &#039;Delete Account&#039; displays &#039;ACCOUNT DELETED!&#039; and returns to Home as guest" finished-at="2026-12-08T13:09:33 UTC" duration-ms="8697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:33 UTC" name="tearDown" finished-at="2026-12-08T13:09:33 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:33 UTC" name="setUp" finished-at="2026-12-08T13:09:36 UTC" duration-ms="3523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn()[pri:15, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:09:36 UTC" name="ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn" description="EP1_TC037 Delete Account Permanently - Verify deleted account credentials can no longer log in" finished-at="2026-12-08T13:10:09 UTC" depends-on-methods="com.automationexercise.tests.LogInPageTest.ep1_tc036_verifyDeleteAccountShowsConfirmationAndReturnsToHomeAsGuest" duration-ms="32461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc037_verifyDeletedAccountCredentialsCanNoLongerLogIn -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:10:09 UTC" name="tearDown" finished-at="2026-12-08T13:10:09 UTC" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteTestAccount()[pri:0, instance:com.automationexercise.tests.LogInPageTest@7a52f2a2]" started-at="2026-12-08T13:10:09 UTC" name="deleteTestAccount" finished-at="2026-12-08T13:10:29 UTC" duration-ms="20040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTestAccount -->
+      </class> <!-- com.automationexercise.tests.LogInPageTest -->
+      <class name="com.automationexercise.tests.SignUpPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:24 UTC" name="setUp" finished-at="2026-12-08T12:55:30 UTC" duration-ms="5870" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader()[pri:1, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:30 UTC" name="ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader" description="EP1_TC009 Complete Account Info - Verify &#039;Continue&#039; button logs user in and displays username in header" finished-at="2026-12-08T12:55:36 UTC" duration-ms="6782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc009_verifyContinueButtonLogsUserInAndShowsUsernameInHeader -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:36 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:55:39 UTC" duration-ms="2863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:39 UTC" name="tearDown" finished-at="2026-12-08T12:55:39 UTC" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:39 UTC" name="setUp" finished-at="2026-12-08T12:55:43 UTC" duration-ms="3594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm()[pri:2, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:43 UTC" name="ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm" description="EP1_TC001 Start Registration - Verify navigation to account info form with valid Name and unregistered Email" finished-at="2026-12-08T12:55:46 UTC" duration-ms="2603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc001_verifyStartRegistrationNavigatesToAccountInfoForm -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:46 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:55:46 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:46 UTC" name="tearDown" finished-at="2026-12-08T12:55:46 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:46 UTC" name="setUp" finished-at="2026-12-08T12:55:49 UTC" duration-ms="3842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage()[pri:3, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:49 UTC" name="ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage" description="EP1_TC002 Start Registration - Verify entered Name and Email are pre-filled on Account Information page" finished-at="2026-12-08T12:55:53 UTC" duration-ms="3112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc002_verifyEnteredNameAndEmailArePrefilledOnAccountInfoPage -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:53 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:55:53 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:53 UTC" name="tearDown" finished-at="2026-12-08T12:55:53 UTC" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:53 UTC" name="setUp" finished-at="2026-12-08T12:55:57 UTC" duration-ms="4123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields()[pri:4, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:55:57 UTC" name="ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields" description="EP1_TC008 Complete Account Info - Verify successful account creation with all valid mandatory fields" finished-at="2026-12-08T12:56:04 UTC" duration-ms="7382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc008_verifyAccountCreationWithAllValidMandatoryFields -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:04 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:04 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:04 UTC" name="tearDown" finished-at="2026-12-08T12:56:04 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:04 UTC" name="setUp" finished-at="2026-12-08T12:56:07 UTC" duration-ms="2912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty()[pri:5, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:07 UTC" name="ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty" description="EP1_TC003 Start Registration - Verify submission is blocked when Name or Email is left empty" finished-at="2026-12-08T12:56:23 UTC" duration-ms="16268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc003_verifySubmissionBlockedWhenNameOrEmailIsEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:23 UTC" name="tearDown" finished-at="2026-12-08T12:56:24 UTC" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:23 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:23 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:24 UTC" name="setUp" finished-at="2026-12-08T12:56:27 UTC" duration-ms="3644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain()[pri:6, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:27 UTC" name="ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain" description="EP1_TC004 Start Registration - Verify signup is blocked when email is missing &#039;@&#039; or domain name" finished-at="2026-12-08T12:56:38 UTC" duration-ms="11189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc004_verifySignupBlockedWhenEmailMissingAtOrDomain -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:38 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:38 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:38 UTC" name="tearDown" finished-at="2026-12-08T12:56:39 UTC" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:39 UTC" name="setUp" finished-at="2026-12-08T12:56:41 UTC" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension()[pri:7, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:41 UTC" name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension" description="EP1_TC005 Start Registration - Verify signup is blocked when email is missing &#039;.com&#039; extension" finished-at="2026-12-08T12:56:43 UTC" duration-ms="2057" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts 'Test@gmail' and navigates to account information. URL: https://www.automationexercise.com/signup expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP1_TC005 | epic1 | signup] [BUG-001] The live site accepts 'Test@gmail' and navigates to account information. URL: https://www.automationexercise.com/signup expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.SignUpPageTest.ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension(SignUpPageTest.java:213)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:43 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:43 UTC" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:43 UTC" name="tearDown" finished-at="2026-12-08T12:56:43 UTC" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:43 UTC" name="setUp" finished-at="2026-12-08T12:56:46 UTC" duration-ms="3017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc006_verifySignupSucceedsWithOneCharacterName()[pri:8, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:46 UTC" name="ep1_tc006_verifySignupSucceedsWithOneCharacterName" description="EP1_TC006 Start Registration - Verify signup succeeds with a 1-character minimum Name" finished-at="2026-12-08T12:56:48 UTC" duration-ms="1802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc006_verifySignupSucceedsWithOneCharacterName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:48 UTC" name="tearDown" finished-at="2026-12-08T12:56:48 UTC" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:48 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:48 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:48 UTC" name="setUp" finished-at="2026-12-08T12:56:54 UTC" duration-ms="5826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen()[pri:9, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:54 UTC" name="ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen" description="EP1_TC007 Start Registration - Verify signup succeeds with a 100-character Name containing apostrophe and hyphen" finished-at="2026-12-08T12:56:57 UTC" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc007_verifySignupSucceedsWithHundredCharacterNameWithApostropheAndHyphen -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:57 UTC" name="tearDown" finished-at="2026-12-08T12:56:57 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:57 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:56:57 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:56:57 UTC" name="setUp" finished-at="2026-12-08T12:57:02 UTC" duration-ms="4964" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty()[pri:10, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:02 UTC" name="ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty" description="EP1_TC010 Complete Account Info - Verify submission is blocked when mandatory fields are left empty" finished-at="2026-12-08T12:57:35 UTC" duration-ms="33535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc010_verifyAccountCreationBlockedWhenMandatoryFieldsAreEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:35 UTC" name="tearDown" finished-at="2026-12-08T12:57:35 UTC" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:35 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:57:35 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:35 UTC" name="setUp" finished-at="2026-12-08T12:57:39 UTC" duration-ms="3734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword()[pri:11, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:39 UTC" name="ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword" description="EP1_TC011 Complete Account Info - Verify signup accepts a 1-character minimum password" finished-at="2026-12-08T12:57:46 UTC" duration-ms="7034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc011_verifySignupAcceptsOneCharacterMinimumPassword -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:57:46 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:58:09 UTC" duration-ms="22865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:09 UTC" name="tearDown" finished-at="2026-12-08T12:58:09 UTC" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:09 UTC" name="setUp" finished-at="2026-12-08T12:58:12 UTC" duration-ms="3158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth()[pri:12, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:12 UTC" name="ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth" description="EP1_TC012 Complete Account Info - Verify signup accepts a leap-year Date of Birth (29-Feb-2000)" finished-at="2026-12-08T12:58:49 UTC" duration-ms="36600" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+at com.automationexercise.tests.SignUpPageTest.ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth(SignUpPageTest.java:302)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6784, ms:edgeOptions: {debuggerAddress: localhost:37235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4be5d7ce6ba15dbde72e183f35150157
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+... 34 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc012_verifySignupAcceptsLeapYearDateOfBirth -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:49 UTC" name="tearDown" finished-at="2026-12-08T12:58:49 UTC" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:49 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:58:49 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:49 UTC" name="setUp" finished-at="2026-12-08T12:58:50 UTC" duration-ms="1008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile()[pri:13, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:50 UTC" name="ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile" description="EP1_TC013 Complete Account Info - Verify signup accepts a 200-character Address and 15-digit Mobile Number" finished-at="2026-12-08T12:58:58 UTC" duration-ms="7839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc013_verifySignupAccepts200CharAddressAnd15DigitMobile -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:58:58 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:59:21 UTC" duration-ms="22570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:21 UTC" name="tearDown" finished-at="2026-12-08T12:59:21 UTC" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:21 UTC" name="setUp" finished-at="2026-12-08T12:59:24 UTC" duration-ms="3342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData()[pri:14, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:24 UTC" name="ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData" description="EP1_TC014 Complete Account Info - Verify Zipcode field accepts numbers only" finished-at="2026-12-08T12:59:32 UTC" duration-ms="8277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc014_verifyZipcodeFieldAcceptsValidPostalCodeData -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:32 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T12:59:54 UTC" duration-ms="21554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:54 UTC" name="tearDown" finished-at="2026-12-08T12:59:54 UTC" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:54 UTC" name="setUp" finished-at="2026-12-08T12:59:57 UTC" duration-ms="3099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters()[pri:15, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T12:59:57 UTC" name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters" description="EP1_TC015 Complete Account Info - Verify Mobile Number field accepts numbers only" finished-at="2026-12-08T13:00:03 UTC" duration-ms="6342" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[[EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile 'PhoneABC@#'. expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: [EP1_TC015 | epic1 | signup] The live site allows account creation with non-numeric Mobile 'PhoneABC@#'. expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at com.automationexercise.tests.SignUpPageTest.ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters(SignUpPageTest.java:372)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:00:03 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:00:26 UTC" duration-ms="22603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:00:26 UTC" name="tearDown" finished-at="2026-12-08T13:00:26 UTC" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:00:26 UTC" name="setUp" finished-at="2026-12-08T13:00:29 UTC" duration-ms="2822" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank()[pri:16, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:00:29 UTC" name="ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank" description="EP1_TC016 Complete Account Info - Verify account creation succeeds when optional Title (Mr./Mrs.) and Date of Birth are left blank" finished-at="2026-12-08T13:01:06 UTC" duration-ms="36959" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Timed out waiting for By.id: password (URL: https://www.automationexercise.com/signup)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Timed out waiting for By.id: password (URL: https://www.automationexercise.com/signup)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+at com.automationexercise.pages.SignUpPage.fillPasswordOnly(SignUpPage.java:242)
+at com.automationexercise.tests.SignUpPageTest.ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank(SignUpPageTest.java:384)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: password
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 8274, ms:edgeOptions: {debuggerAddress: localhost:36419}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36419/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 17edcb42e859a41f7056f07532ac1466
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc016_verifyAccountCreationSucceedsWithOptionalTitleAndDobBlank -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:01:06 UTC" name="tearDown" finished-at="2026-12-08T13:01:06 UTC" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:01:06 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:01:06 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:01:06 UTC" name="setUp" finished-at="2026-12-08T13:01:11 UTC" duration-ms="5132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked()[pri:17, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:01:11 UTC" name="ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked" description="EP1_TC017 Newsletter &amp; Partner Offers - Verify registration succeeds when both checkboxes are ticked" finished-at="2026-12-08T13:01:55 UTC" duration-ms="43814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc017_verifyRegistrationSucceedsWhenBothCheckboxesAreChecked -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:01:55 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:02:14 UTC" duration-ms="18672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:14 UTC" name="tearDown" finished-at="2026-12-08T13:02:14 UTC" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:14 UTC" name="setUp" finished-at="2026-12-08T13:02:18 UTC" duration-ms="3546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked()[pri:18, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:18 UTC" name="ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked" description="EP1_TC018 Newsletter &amp; Partner Offers - Verify registration succeeds when both checkboxes are left unticked" finished-at="2026-12-08T13:02:23 UTC" duration-ms="5829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc018_verifyRegistrationSucceedsWhenBothCheckboxesAreUnchecked -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:23 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:02:47 UTC" duration-ms="23760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:47 UTC" name="tearDown" finished-at="2026-12-08T13:02:47 UTC" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:47 UTC" name="setUp" finished-at="2026-12-08T13:02:51 UTC" duration-ms="3980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes()[pri:19, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:02:51 UTC" name="ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes" description="EP1_TC019 Newsletter &amp; Partner Offers - Verify independent selection and rapid toggling of checkboxes" finished-at="2026-12-08T13:03:28 UTC" duration-ms="37044" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Timed out waiting for By.id: id_gender1 (URL: https://www.automationexercise.com/signup)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:102)
+at com.automationexercise.pages.SignUpPage.safeClick(SignUpPage.java:115)
+at com.automationexercise.pages.SignUpPage.fillAccountInformation(SignUpPage.java:251)
+at com.automationexercise.tests.SignUpPageTest.ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes(SignUpPageTest.java:456)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.id: id_gender1
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '26.0.2.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 9544, ms:edgeOptions: {debuggerAddress: localhost:36257}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36257/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7145b301a703b628d024f37154f83839
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.automationexercise.pages.SignUpPage.waitForVisible(SignUpPage.java:82)
+... 34 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc019_verifyIndependentSelectionAndTogglingOfCheckboxes -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:28 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:03:28 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:28 UTC" name="tearDown" finished-at="2026-12-08T13:03:28 UTC" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:28 UTC" name="setUp" finished-at="2026-12-08T13:03:32 UTC" duration-ms="3204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail()[pri:20, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:32 UTC" name="ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail" description="EP1_TC020 Prevent Duplicate Registration - Verify error message when registering with an existing email" finished-at="2026-12-08T13:03:34 UTC" duration-ms="2058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc020_verifyErrorMessageWhenRegisteringWithExistingEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:34 UTC" name="tearDown" finished-at="2026-12-08T13:03:34 UTC" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:34 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:03:34 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:34 UTC" name="setUp" finished-at="2026-12-08T13:03:38 UTC" duration-ms="3791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError()[pri:21, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:38 UTC" name="ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError" description="EP1_TC021 Prevent Duplicate Registration - Verify user remains on Signup/Login page after duplicate error" finished-at="2026-12-08T13:03:46 UTC" duration-ms="8457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc021_verifyUserRemainsOnSignupLoginPageAfterDuplicateError -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:46 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:03:46 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:46 UTC" name="tearDown" finished-at="2026-12-08T13:03:46 UTC" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:46 UTC" name="setUp" finished-at="2026-12-08T13:03:50 UTC" duration-ms="3525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming()[pri:22, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:50 UTC" name="ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming" description="EP1_TC022 Prevent Duplicate Registration - Verify case-insensitive email match and whitespace trimming" finished-at="2026-12-08T13:03:59 UTC" duration-ms="8943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc022_verifyCaseInsensitiveDuplicateEmailAndWhitespaceTrimming -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:59 UTC" name="tearDown" finished-at="2026-12-08T13:03:59 UTC" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:59 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:03:59 UTC" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:03:59 UTC" name="setUp" finished-at="2026-12-08T13:04:01 UTC" duration-ms="2650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount()[pri:23, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:04:01 UTC" name="ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount" description="EP1_TC038 Delete Account Permanently - Verify deleted email address can be re-used to register a new account" finished-at="2026-12-08T13:04:20 UTC" duration-ms="19033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ep1_tc038_verifyDeletedEmailCanBeReusedToRegisterNewAccount -->
+        <test-method is-config="true" signature="deleteAccountCreatedByTest()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:04:20 UTC" name="deleteAccountCreatedByTest" finished-at="2026-12-08T13:04:42 UTC" duration-ms="21558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAccountCreatedByTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automationexercise.tests.SignUpPageTest@214b199c]" started-at="2026-12-08T13:04:42 UTC" name="tearDown" finished-at="2026-12-08T13:04:42 UTC" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automationexercise.tests.SignUpPageTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
