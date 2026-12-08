@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.PaymentPageTest">
+        <methods>
+          <include name="ep4_tc307_confirmationShowsMaskedCardAndAddress"/>
+          <include name="initPage"/>
+          <include name="setUp"/>
+          <include name="ep4_tc311_directPaymentDoneUrlTamperingIsBlocked"/>
+          <include name="ep4_tc301_cardNumberAutoFormatAndBrandIcon"/>
+          <include name="ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly"/>
+          <include name="ep4_tc298_successfulPaymentWithMastercardAndAmex" invocation-numbers="0 1"/>
+          <include name="ep4_tc297_expiredCardAndShortCvcAreRejected"/>
+          <include name="ep4_tc310_otherUserCannotViewConfirmationUrl"/>
+          <include name="ep4_tc309_refreshAndBackDoNotResubmitPayment"/>
+          <include name="tearDown"/>
+          <include name="deleteCreatedUser"/>
+          <include name="ep4_tc299_invalidLuhnCardIsRejected"/>
+          <include name="ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview"/>
+          <include name="ep4_tc294_backFromPaymentPreservesOrderDetails"/>
+          <include name="ep4_tc296_declinedCardIsRejected"/>
+          <include name="ep4_tc295_successfulPaymentWithValidCard"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.PaymentPageTest -->
+      <class name="com.automationexercise.tests.CheckoutPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ep4_tc289_placeOrderRedirectsToPaymentPage"/>
+          <include name="ep4_tc257_invalidLoginDuringCheckoutShowsError" invocation-numbers="0"/>
+          <include name="initPage"/>
+          <include name="ep4_tc285_placeOrderWithEmptyCommentSucceeds"/>
+          <include name="setUp"/>
+          <include name="deleteCreatedUser"/>
+          <include name="ep4_tc256_loginDuringCheckoutKeepsGuestCart"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.CheckoutPageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

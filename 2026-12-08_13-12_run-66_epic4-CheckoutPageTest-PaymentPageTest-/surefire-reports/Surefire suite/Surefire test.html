@@ -1,0 +1,1222 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>12/18/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 08 12:55:41 UTC 2026</td>
+</tr>
+<tr><td>Total time:</td><td>990 seconds (990564 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex()'><b>ep4_tc298_successfulPaymentWithMastercardAndAmex</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC298 Verify successful payment using Mastercard and American Express (4-digit CVC)<br>Parameters: Mastercard, 5555555555554444, 123</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7035, ms:edgeOptions: {debuggerAddress: localhost:39565}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:39565/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f9941f16cd2798e111d8b948d4740f6d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace52487168", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace52487168'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7035, ms:edgeOptions: {debuggerAddress: localhost:39565}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:39565/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f9941f16cd2798e111d8b948d4740f6d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>41</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc289_placeOrderRedirectsToPaymentPage()'><b>ep4_tc289_placeOrderRedirectsToPaymentPage</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC289 Verify clicking 'Place Order' redirects seamlessly to secure Payment Gateway page</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/payment&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 13143, ms:edgeOptions: {debuggerAddress: localhost:41935}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41935/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ab0eb3401bd0c165fbb113c021d45a6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickPlaceOrder(CheckoutPage.java:280)
+	at com.automationexercise.tests.CheckoutPageTest.openPaymentAsLoggedInUser(CheckoutPageTest.java:64)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc289_placeOrderRedirectsToPaymentPage(CheckoutPageTest.java:187)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1871580398", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1871580398'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/payment&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 13143, ms:edgeOptions: {debuggerAddress: localhost:41935}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41935/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ab0eb3401bd0c165fbb113c021d45a6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickPlaceOrder(CheckoutPage.java:280)
+	at com.automationexercise.tests.CheckoutPageTest.openPaymentAsLoggedInUser(CheckoutPageTest.java:64)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc289_placeOrderRedirectsToPaymentPage(CheckoutPageTest.java:187)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>44</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex()'><b>ep4_tc298_successfulPaymentWithMastercardAndAmex</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC298 Verify successful payment using Mastercard and American Express (4-digit CVC)<br>Parameters: American Express, 371449635398431, 1234</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7402, ms:edgeOptions: {debuggerAddress: localhost:43607}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43607/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09526eaca5cafe01e48d296d9eb7ba1f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:78)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1855734078", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1855734078'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7402, ms:edgeOptions: {debuggerAddress: localhost:43607}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43607/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09526eaca5cafe01e48d296d9eb7ba1f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:78)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>46</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc285_placeOrderWithEmptyCommentSucceeds()'><b>ep4_tc285_placeOrderWithEmptyCommentSucceeds</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC285 Verify placing an order with empty/blank Order Comment field succeeds as optional</td>
+<td><div><pre>java.lang.AssertionError: [EP4_TC285 | epic4 | checkout] Order should succeed when the comment is empty at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc285_placeOrderWithEmptyCommentSucceeds(CheckoutPageTest.java:207)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2025955363", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2025955363'><pre>java.lang.AssertionError: [EP4_TC285 | epic4 | checkout] Order should succeed when the comment is empty at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc285_placeOrderWithEmptyCommentSucceeds(CheckoutPageTest.java:207)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>14</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc295_successfulPaymentWithValidCard()'><b>ep4_tc295_successfulPaymentWithValidCard</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC295 Verify successful payment processing with valid Credit Card</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;signup-name&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 3138, ms:edgeOptions: {debuggerAddress: localhost:36661}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36661/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c0d7d29cf44574f05d3d8112acb0eb2d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.registerAccount(CheckoutPage.java:228)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:47)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:69)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc295_successfulPaymentWithValidCard(PaymentPageTest.java:104)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace696165690", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace696165690'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;signup-name&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 3138, ms:edgeOptions: {debuggerAddress: localhost:36661}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36661/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c0d7d29cf44574f05d3d8112acb0eb2d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.registerAccount(CheckoutPage.java:228)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:47)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:69)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc295_successfulPaymentWithValidCard(PaymentPageTest.java:104)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>30</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc294_backFromPaymentPreservesOrderDetails()'><b>ep4_tc294_backFromPaymentPreservesOrderDetails</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC294 Verify navigating Back from Payment Page preserves order details and releases temporary lock safely</td>
+<td><div><pre>java.lang.AssertionError: [EP4_PRE | epic4 | payment] Precondition failed: account was not created at URL: https://www.automationexercise.com/signup expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:48)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc294_backFromPaymentPreservesOrderDetails(PaymentPageTest.java:193)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1587872480", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1587872480'><pre>java.lang.AssertionError: [EP4_PRE | epic4 | payment] Precondition failed: account was not created at URL: https://www.automationexercise.com/signup expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:48)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc294_backFromPaymentPreservesOrderDetails(PaymentPageTest.java:193)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>8</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc257_invalidLoginDuringCheckoutShowsError()'><b>ep4_tc257_invalidLoginDuringCheckoutShowsError</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC257 Verify invalid login attempt during checkout shows error message<br>Parameters: tc_auth_missing_user_1@gmail.com, wrong-password</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;login-email&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12418, ms:edgeOptions: {debuggerAddress: localhost:44235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:44235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6214458ed5aeacbf8b786a8c493b0216
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.enterLoginEmail(CheckoutPage.java:206)
+	at com.automationexercise.pages.CheckoutPage.login(CheckoutPage.java:218)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc257_invalidLoginDuringCheckoutShowsError(CheckoutPageTest.java:179)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1407167674", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1407167674'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;login-email&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12418, ms:edgeOptions: {debuggerAddress: localhost:44235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:44235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6214458ed5aeacbf8b786a8c493b0216
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.enterLoginEmail(CheckoutPage.java:206)
+	at com.automationexercise.pages.CheckoutPage.login(CheckoutPage.java:218)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc257_invalidLoginDuringCheckoutShowsError(CheckoutPageTest.java:179)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>36</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly()'><b>ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC317 Verify Delete Account flow after completing Order Confirmation removes user session cleanly</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4422, ms:edgeOptions: {debuggerAddress: localhost:41143}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41143/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bfbc0e2d2a133c84bbe89509f1d885e2
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:72)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly(PaymentPageTest.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace732597634", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace732597634'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4422, ms:edgeOptions: {debuggerAddress: localhost:41143}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41143/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bfbc0e2d2a133c84bbe89509f1d885e2
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:72)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly(PaymentPageTest.java:135)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>46</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc296_declinedCardIsRejected()'><b>ep4_tc296_declinedCardIsRejected</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC296 Verify payment failure handling with declined credit card</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5100, ms:edgeOptions: {debuggerAddress: localhost:46359}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46359/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 42df890c78393b251333089b1edc7426
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc296_declinedCardIsRejected(PaymentPageTest.java:157)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace896852376", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace896852376'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5100, ms:edgeOptions: {debuggerAddress: localhost:46359}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46359/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 42df890c78393b251333089b1edc7426
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc296_declinedCardIsRejected(PaymentPageTest.java:157)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>44</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc311_directPaymentDoneUrlTamperingIsBlocked()'><b>ep4_tc311_directPaymentDoneUrlTamperingIsBlocked</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC311 Verify direct URL tampering on /payment_done/{amount} allows arbitrary order confirmation display</td>
+<td><div><pre>java.lang.AssertionError: [EP4_TC311 | epic4 | confirmation] Confirmation must not be shown for an order that was never placed at URL: https://www.automationexercise.com/payment_done/99999 expected [false] but found [true]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc311_directPaymentDoneUrlTamperingIsBlocked(PaymentPageTest.java:290)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace235162442", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace235162442'><pre>java.lang.AssertionError: [EP4_TC311 | epic4 | confirmation] Confirmation must not be shown for an order that was never placed at URL: https://www.automationexercise.com/payment_done/99999 expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc311_directPaymentDoneUrlTamperingIsBlocked(PaymentPageTest.java:290)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>6</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc307_confirmationShowsMaskedCardAndAddress()'><b>ep4_tc307_confirmationShowsMaskedCardAndAddress</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC307 Verify Order Confirmation page displays accurate shipping address, payment method (last 4 digits), and ETA</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	[EP4_TC307 | epic4 | confirmation] Masked card last 4 digits should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Shipping address should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Order ID should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc307_confirmationShowsMaskedCardAndAddress(PaymentPageTest.java:265)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1053744929", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1053744929'><pre>java.lang.AssertionError: The following asserts failed:
+	[EP4_TC307 | epic4 | confirmation] Masked card last 4 digits should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Shipping address should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Order ID should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc307_confirmationShowsMaskedCardAndAddress(PaymentPageTest.java:265)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>23</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview()'><b>ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC293 Verify Payment Page enforces HTTPS and displays exact Grand Total matching Order Review</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6089, ms:edgeOptions: {debuggerAddress: localhost:38129}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38129/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5fd3361792f37e771d95655971a46157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview(PaymentPageTest.java:173)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace913746983", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace913746983'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6089, ms:edgeOptions: {debuggerAddress: localhost:38129}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38129/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5fd3361792f37e771d95655971a46157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview(PaymentPageTest.java:173)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>30</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc301_cardNumberAutoFormatAndBrandIcon()'><b>ep4_tc301_cardNumberAutoFormatAndBrandIcon</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC301 Verify card number auto-formatting (spacing) and card brand icon auto-detection (Visa/MC/Amex)</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	[EP4_TC301 | epic4 | payment] Visa number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Visa brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc301_cardNumberAutoFormatAndBrandIcon(PaymentPageTest.java:244)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace953528583", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace953528583'><pre>java.lang.AssertionError: The following asserts failed:
+	[EP4_TC301 | epic4 | payment] Visa number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Visa brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc301_cardNumberAutoFormatAndBrandIcon(PaymentPageTest.java:244)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>14</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc256_loginDuringCheckoutKeepsGuestCart()'><b>ep4_tc256_loginDuringCheckoutKeepsGuestCart</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC256 Verify returning user can login during checkout and merge guest cart with saved profile</td>
+<td><div><pre>java.lang.AssertionError: [EP4_TC256 | epic4 | auth] Guest cart item should be kept after login at URL: https://www.automationexercise.com/view_cart expected [1] but found [0]
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc256_loginDuringCheckoutKeepsGuestCart(CheckoutPageTest.java:161)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 36 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1317441269", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1317441269'><pre>java.lang.AssertionError: [EP4_TC256 | epic4 | auth] Guest cart item should be kept after login at URL: https://www.automationexercise.com/view_cart expected [1] but found [0]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc256_loginDuringCheckoutKeepsGuestCart(CheckoutPageTest.java:161)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>10</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc309_refreshAndBackDoNotResubmitPayment()'><b>ep4_tc309_refreshAndBackDoNotResubmitPayment</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC309 Verify refreshing or pressing Back button on Order Confirmation page does not resubmit payment</td>
+<td><div><pre>java.lang.AssertionError: [EP4_TC309 | epic4 | confirmation] Payment form must not be pre-filled / resubmitted at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc309_refreshAndBackDoNotResubmitPayment(PaymentPageTest.java:280)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace761863997", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace761863997'><pre>java.lang.AssertionError: [EP4_TC309 | epic4 | confirmation] Payment form must not be pre-filled / resubmitted at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc309_refreshAndBackDoNotResubmitPayment(PaymentPageTest.java:280)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>9</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc310_otherUserCannotViewConfirmationUrl()'><b>ep4_tc310_otherUserCannotViewConfirmationUrl</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC310 Verify unauthorized user cannot view another user’s Order Confirmation page via URL manipulation</td>
+<td><div><pre>java.lang.AssertionError: [EP4_TC310 | epic4 | confirmation] User B must not access User A&apos;s confirmation page at URL: https://www.automationexercise.com/payment_done/500 expected [false] but found [true]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc310_otherUserCannotViewConfirmationUrl(PaymentPageTest.java:305)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace619241052", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace619241052'><pre>java.lang.AssertionError: [EP4_TC310 | epic4 | confirmation] User B must not access User A&apos;s confirmation page at URL: https://www.automationexercise.com/payment_done/500 expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc310_otherUserCannotViewConfirmationUrl(PaymentPageTest.java:305)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>32</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc299_invalidLuhnCardIsRejected()'><b>ep4_tc299_invalidLuhnCardIsRejected</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC299 Verify Luhn algorithm validation rejects invalid credit card numbers prior to submission</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7777, ms:edgeOptions: {debuggerAddress: localhost:34017}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:34017/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 65c3b60557fb3b1e3846bcba67225fea
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc299_invalidLuhnCardIsRejected(PaymentPageTest.java:226)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1699265405", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1699265405'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7777, ms:edgeOptions: {debuggerAddress: localhost:34017}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:34017/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 65c3b60557fb3b1e3846bcba67225fea
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc299_invalidLuhnCardIsRejected(PaymentPageTest.java:226)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>41</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc297_expiredCardAndShortCvcAreRejected()'><b>ep4_tc297_expiredCardAndShortCvcAreRejected</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC297 Verify validation on expired card or invalid CVC format</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5505, ms:edgeOptions: {debuggerAddress: localhost:38335}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38335/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d001ed04231c4c9f4e4f86708075368
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc297_expiredCardAndShortCvcAreRejected(PaymentPageTest.java:165)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace310276293", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace310276293'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5505, ms:edgeOptions: {debuggerAddress: localhost:38335}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38335/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d001ed04231c4c9f4e4f86708075368
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc297_expiredCardAndShortCvcAreRejected(PaymentPageTest.java:165)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>30</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc250_registerDuringCheckoutKeepsCartItems()'><b>ep4_tc250_registerDuringCheckoutKeepsCartItems</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC250 Verify first-time buyer can register during checkout and retain cart items</td>
+<td></td>
+<td>11</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc306_orderConfirmationPageDetails()'><b>ep4_tc306_orderConfirmationPageDetails</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC306 Verify Order Confirmation Page details upon successful transaction</td>
+<td></td>
+<td>23</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc313_continueReturnsToHomePage()'><b>ep4_tc313_continueReturnsToHomePage</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC313 Verify clicking 'Continue Shopping' clears checkout session & returns to Homepage</td>
+<td></td>
+<td>25</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc304_paymentFormBlocksEmptySubmission()'><b>ep4_tc304_paymentFormBlocksEmptySubmission</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC304 Verify Payment form blocks submission when mandatory fields (Name, Card Number, CVC, Expiry Month/Year) are empty</td>
+<td></td>
+<td>13</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc243_guestIsPromptedOnProceedToCheckout()'><b>ep4_tc243_guestIsPromptedOnProceedToCheckout</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC243 Verify guest user is prompted to Login/Register when clicking 'Proceed to Checkout'</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc244_modalNavigatesToSignupPage()'><b>ep4_tc244_modalNavigatesToSignupPage</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC244 Verify guest can navigate to Signup page from modal prompt</td>
+<td></td>
+<td>4</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc246_loggedInUserBypassesLoginModal()'><b>ep4_tc246_loggedInUserBypassesLoginModal</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC246 Verify already logged-in user bypasses Login/Register modal prompt</td>
+<td></td>
+<td>16</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc257_invalidLoginDuringCheckoutShowsError()'><b>ep4_tc257_invalidLoginDuringCheckoutShowsError</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC257 Verify invalid login attempt during checkout shows error message<br>Parameters: tc_auth_missing_user_2@gmail.com, 12345678</td>
+<td></td>
+<td>7</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc249_continueOnCartClosesModalAndStaysOnCart()'><b>ep4_tc249_continueOnCartClosesModalAndStaysOnCart</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC249 Verify 'Continue On Cart' link inside Checkout modal closes modal and keeps user on Cart</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.PaymentPageTest.ep4_tc305_alphabeticCardFieldsAreRejected()'><b>ep4_tc305_alphabeticCardFieldsAreRejected</b><br>Test class: com.automationexercise.tests.PaymentPageTest<br>Test method: EP4_TC305 Verify Payment form rejects alphabetic characters in Card Number, CVC, and Expiration fields</td>
+<td></td>
+<td>19</td>
+<td>com.automationexercise.tests.PaymentPageTest@16aa0a0a</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc282_removingProductUpdatesCart()'><b>ep4_tc282_removingProductUpdatesCart</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC282 Verify removing a product from Cart updates Checkout Order Review items and Grand Total</td>
+<td></td>
+<td>3</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+<tr>
+<td title='com.automationexercise.tests.CheckoutPageTest.ep4_tc248_emptyCartHasNoCheckoutOption()'><b>ep4_tc248_emptyCartHasNoCheckoutOption</b><br>Test class: com.automationexercise.tests.CheckoutPageTest<br>Test method: EP4_TC248 Verify Proceed to Checkout button behavior when cart is empty</td>
+<td></td>
+<td>5</td>
+<td>com.automationexercise.tests.CheckoutPageTest@290d210d</td></tr>
+</table><p>
+</body>
+</html>

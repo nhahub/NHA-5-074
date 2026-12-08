@@ -1,0 +1,247 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Surefire suite</th></tr>
+<tr><td><a href="#t0">Surefire test</a></td><td class="num">12</td><td class="num">0</td><td class="num">0</td><td class="num attn">18</td><td class="num">990,564</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="4">com.automationexercise.tests.CheckoutPageTest</td><td><a href="#m0">ep4_tc256_loginDuringCheckoutKeepsGuestCart</a></td><td rowspan="1">1796735357613</td><td rowspan="1">10187</td></tr><tr class="failedeven"><td><a href="#m1">ep4_tc257_invalidLoginDuringCheckoutShowsError</a></td><td rowspan="1">1796735376190</td><td rowspan="1">36518</td></tr><tr class="failedeven"><td><a href="#m2">ep4_tc285_placeOrderWithEmptyCommentSucceeds</a></td><td rowspan="1">1796735482104</td><td rowspan="1">14372</td></tr><tr class="failedeven"><td><a href="#m3">ep4_tc289_placeOrderRedirectsToPaymentPage</a></td><td rowspan="1">1796735427206</td><td rowspan="1">44058</td></tr><tr class="failedodd"><td rowspan="14">com.automationexercise.tests.PaymentPageTest</td><td><a href="#m4">ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview</a></td><td rowspan="1">1796734884889</td><td rowspan="1">30449</td></tr><tr class="failedodd"><td><a href="#m5">ep4_tc294_backFromPaymentPreservesOrderDetails</a></td><td rowspan="1">1796734963309</td><td rowspan="1">8537</td></tr><tr class="failedodd"><td><a href="#m6">ep4_tc295_successfulPaymentWithValidCard</a></td><td rowspan="1">1796734548913</td><td rowspan="1">30320</td></tr><tr class="failedodd"><td><a href="#m7">ep4_tc296_declinedCardIsRejected</a></td><td rowspan="1">1796734763901</td><td rowspan="1">44052</td></tr><tr class="failedodd"><td><a href="#m8">ep4_tc297_expiredCardAndShortCvcAreRejected</a></td><td rowspan="1">1796734813360</td><td rowspan="1">30445</td></tr><tr class="failedodd"><td><a href="#m9">ep4_tc298_successfulPaymentWithMastercardAndAmex</a></td><td rowspan="2">1796735015303</td><td rowspan="2">41593</td></tr><tr class="failedodd"><td><a href="#m10">ep4_tc298_successfulPaymentWithMastercardAndAmex</a></td></tr><tr class="failedodd"><td><a href="#m11">ep4_tc299_invalidLuhnCardIsRejected</a></td><td rowspan="1">1796735111371</td><td rowspan="1">41274</td></tr><tr class="failedodd"><td><a href="#m12">ep4_tc301_cardNumberAutoFormatAndBrandIcon</a></td><td rowspan="1">1796735159099</td><td rowspan="1">14351</td></tr><tr class="failedodd"><td><a href="#m13">ep4_tc307_confirmationShowsMaskedCardAndAddress</a></td><td rowspan="1">1796735202859</td><td rowspan="1">23033</td></tr><tr class="failedodd"><td><a href="#m14">ep4_tc309_refreshAndBackDoNotResubmitPayment</a></td><td rowspan="1">1796735229604</td><td rowspan="1">9607</td></tr><tr class="failedodd"><td><a href="#m15">ep4_tc310_otherUserCannotViewConfirmationUrl</a></td><td rowspan="1">1796735255790</td><td rowspan="1">32539</td></tr><tr class="failedodd"><td><a href="#m16">ep4_tc311_directPaymentDoneUrlTamperingIsBlocked</a></td><td rowspan="1">1796735243095</td><td rowspan="1">6740</td></tr><tr class="failedodd"><td><a href="#m17">ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly</a></td><td rowspan="1">1796734689987</td><td rowspan="1">46687</td></tr><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="8">com.automationexercise.tests.CheckoutPageTest</td><td><a href="#m18">ep4_tc243_guestIsPromptedOnProceedToCheckout</a></td><td rowspan="1">1796735296306</td><td rowspan="1">3292</td></tr><tr class="passedeven"><td><a href="#m19">ep4_tc244_modalNavigatesToSignupPage</a></td><td rowspan="1">1796735301599</td><td rowspan="1">4143</td></tr><tr class="passedeven"><td><a href="#m20">ep4_tc246_loggedInUserBypassesLoginModal</a></td><td rowspan="1">1796735311990</td><td rowspan="1">16327</td></tr><tr class="passedeven"><td><a href="#m21">ep4_tc248_emptyCartHasNoCheckoutOption</a></td><td rowspan="1">1796735334749</td><td rowspan="1">5583</td></tr><tr class="passedeven"><td><a href="#m22">ep4_tc249_continueOnCartClosesModalAndStaysOnCart</a></td><td rowspan="1">1796735307241</td><td rowspan="1">3491</td></tr><tr class="passedeven"><td><a href="#m23">ep4_tc250_registerDuringCheckoutKeepsCartItems</a></td><td rowspan="1">1796735342692</td><td rowspan="1">11113</td></tr><tr class="passedeven"><td><a href="#m24">ep4_tc257_invalidLoginDuringCheckoutShowsError</a></td><td rowspan="1">1796735415633</td><td rowspan="1">7229</td></tr><tr class="passedeven"><td><a href="#m25">ep4_tc282_removingProductUpdatesCart</a></td><td rowspan="1">1796735476087</td><td rowspan="1">3794</td></tr><tr class="passedodd"><td rowspan="4">com.automationexercise.tests.PaymentPageTest</td><td><a href="#m26">ep4_tc304_paymentFormBlocksEmptySubmission</a></td><td rowspan="1">1796734742935</td><td rowspan="1">13812</td></tr><tr class="passedodd"><td><a href="#m27">ep4_tc305_alphabeticCardFieldsAreRejected</a></td><td rowspan="1">1796735176765</td><td rowspan="1">19275</td></tr><tr class="passedodd"><td><a href="#m28">ep4_tc306_orderConfirmationPageDetails</a></td><td rowspan="1">1796734624092</td><td rowspan="1">23284</td></tr><tr class="passedodd"><td><a href="#m29">ep4_tc313_continueReturnsToHomePage</a></td><td rowspan="1">1796734656105</td><td rowspan="1">25174</td></tr></tbody>
+</table>
+<h2>Surefire test</h2><h3 id="m0">com.automationexercise.tests.CheckoutPageTest#ep4_tc256_loginDuringCheckoutKeepsGuestCart</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_TC256 | epic4 | auth] Guest cart item should be kept after login at URL: https://www.automationexercise.com/view_cart expected [1] but found [0]
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc256_loginDuringCheckoutKeepsGuestCart(CheckoutPageTest.java:161)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 36 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.automationexercise.tests.CheckoutPageTest#ep4_tc257_invalidLoginDuringCheckoutShowsError</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>tc_auth_missing_user_1@gmail.com</td><td>wrong-password</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;login-email&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 12418, ms:edgeOptions: {debuggerAddress: localhost:44235}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:44235/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6214458ed5aeacbf8b786a8c493b0216
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.enterLoginEmail(CheckoutPage.java:206)
+	at com.automationexercise.pages.CheckoutPage.login(CheckoutPage.java:218)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc257_invalidLoginDuringCheckoutShowsError(CheckoutPageTest.java:179)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.automationexercise.tests.CheckoutPageTest#ep4_tc285_placeOrderWithEmptyCommentSucceeds</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_TC285 | epic4 | checkout] Order should succeed when the comment is empty at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc285_placeOrderWithEmptyCommentSucceeds(CheckoutPageTest.java:207)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.automationexercise.tests.CheckoutPageTest#ep4_tc289_placeOrderRedirectsToPaymentPage</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/payment&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 13143, ms:edgeOptions: {debuggerAddress: localhost:41935}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41935/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ab0eb3401bd0c165fbb113c021d45a6
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickPlaceOrder(CheckoutPage.java:280)
+	at com.automationexercise.tests.CheckoutPageTest.openPaymentAsLoggedInUser(CheckoutPageTest.java:64)
+	at com.automationexercise.tests.CheckoutPageTest.ep4_tc289_placeOrderRedirectsToPaymentPage(CheckoutPageTest.java:187)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.automationexercise.tests.PaymentPageTest#ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 6089, ms:edgeOptions: {debuggerAddress: localhost:38129}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38129/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5fd3361792f37e771d95655971a46157
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc293_paymentPageIsHttpsAndTotalMatchesReview(PaymentPageTest.java:173)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.automationexercise.tests.PaymentPageTest#ep4_tc294_backFromPaymentPreservesOrderDetails</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_PRE | epic4 | payment] Precondition failed: account was not created at URL: https://www.automationexercise.com/signup expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:48)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc294_backFromPaymentPreservesOrderDetails(PaymentPageTest.java:193)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.automationexercise.tests.PaymentPageTest#ep4_tc295_successfulPaymentWithValidCard</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;signup-name&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 3138, ms:edgeOptions: {debuggerAddress: localhost:36661}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36661/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c0d7d29cf44574f05d3d8112acb0eb2d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.enterText(CheckoutPage.java:97)
+	at com.automationexercise.pages.CheckoutPage.registerAccount(CheckoutPage.java:228)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:47)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:69)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc295_successfulPaymentWithValidCard(PaymentPageTest.java:104)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.automationexercise.tests.PaymentPageTest#ep4_tc296_declinedCardIsRejected</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5100, ms:edgeOptions: {debuggerAddress: localhost:46359}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:46359/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 42df890c78393b251333089b1edc7426
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc296_declinedCardIsRejected(PaymentPageTest.java:157)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.automationexercise.tests.PaymentPageTest#ep4_tc297_expiredCardAndShortCvcAreRejected</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: a[href=&apos;/login&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 5505, ms:edgeOptions: {debuggerAddress: localhost:38335}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38335/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d001ed04231c4c9f4e4f86708075368
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:74)
+	at com.automationexercise.pages.CheckoutPage.safeClick(CheckoutPage.java:88)
+	at com.automationexercise.pages.CheckoutPage.clickSignupLoginLink(CheckoutPage.java:198)
+	at com.automationexercise.tests.PaymentPageTest.registerUserFromHome(PaymentPageTest.java:46)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:58)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc297_expiredCardAndShortCvcAreRejected(PaymentPageTest.java:165)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.automationexercise.tests.PaymentPageTest#ep4_tc298_successfulPaymentWithMastercardAndAmex</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Mastercard</td><td>5555555555554444</td><td>123</td></tr><tr><th colspan="3">Exception</th></tr><tr><td colspan="3"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7035, ms:edgeOptions: {debuggerAddress: localhost:39565}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:39565/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f9941f16cd2798e111d8b948d4740f6d
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.automationexercise.tests.PaymentPageTest#ep4_tc298_successfulPaymentWithMastercardAndAmex</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>American Express</td><td>371449635398431</td><td>1234</td></tr><tr><th colspan="3">Exception</th></tr><tr><td colspan="3"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7402, ms:edgeOptions: {debuggerAddress: localhost:43607}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43607/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09526eaca5cafe01e48d296d9eb7ba1f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:78)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc298_successfulPaymentWithMastercardAndAmex(PaymentPageTest.java:218)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.automationexercise.tests.PaymentPageTest#ep4_tc299_invalidLuhnCardIsRejected</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: cartModal
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 7777, ms:edgeOptions: {debuggerAddress: localhost:34017}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:34017/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 65c3b60557fb3b1e3846bcba67225fea
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.CheckoutPage.waitForVisible(CheckoutPage.java:79)
+	at com.automationexercise.pages.CheckoutPage.clickAddToCart(CheckoutPage.java:140)
+	at com.automationexercise.pages.CheckoutPage.addProductAndOpenCart(CheckoutPage.java:149)
+	at com.automationexercise.tests.PaymentPageTest.guestCartWithProduct(PaymentPageTest.java:54)
+	at com.automationexercise.tests.PaymentPageTest.openCheckoutAsLoggedInUser(PaymentPageTest.java:59)
+	at com.automationexercise.tests.PaymentPageTest.openPaymentAsLoggedInUser(PaymentPageTest.java:64)
+	at com.automationexercise.tests.PaymentPageTest.payWithCard(PaymentPageTest.java:77)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc299_invalidLuhnCardIsRejected(PaymentPageTest.java:226)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.automationexercise.tests.PaymentPageTest#ep4_tc301_cardNumberAutoFormatAndBrandIcon</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: The following asserts failed:
+	[EP4_TC301 | epic4 | payment] Visa number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Visa brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Mastercard brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex number should be auto-formatted with spaces at URL: https://www.automationexercise.com/payment expected [true] but found [false],
+	[EP4_TC301 | epic4 | payment] Amex brand icon should be displayed at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc301_cardNumberAutoFormatAndBrandIcon(PaymentPageTest.java:244)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.automationexercise.tests.PaymentPageTest#ep4_tc307_confirmationShowsMaskedCardAndAddress</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: The following asserts failed:
+	[EP4_TC307 | epic4 | confirmation] Masked card last 4 digits should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Shipping address should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false],
+	[EP4_TC307 | epic4 | confirmation] Order ID should be shown at URL: https://www.automationexercise.com/payment_done/500 expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc307_confirmationShowsMaskedCardAndAddress(PaymentPageTest.java:265)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.automationexercise.tests.PaymentPageTest#ep4_tc309_refreshAndBackDoNotResubmitPayment</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_TC309 | epic4 | confirmation] Payment form must not be pre-filled / resubmitted at URL: https://www.automationexercise.com/payment expected [true] but found [false]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc309_refreshAndBackDoNotResubmitPayment(PaymentPageTest.java:280)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.automationexercise.tests.PaymentPageTest#ep4_tc310_otherUserCannotViewConfirmationUrl</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_TC310 | epic4 | confirmation] User B must not access User A&apos;s confirmation page at URL: https://www.automationexercise.com/payment_done/500 expected [false] but found [true]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc310_otherUserCannotViewConfirmationUrl(PaymentPageTest.java:305)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.automationexercise.tests.PaymentPageTest#ep4_tc311_directPaymentDoneUrlTamperingIsBlocked</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: [EP4_TC311 | epic4 | confirmation] Confirmation must not be shown for an order that was never placed at URL: https://www.automationexercise.com/payment_done/99999 expected [false] but found [true]
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc311_directPaymentDoneUrlTamperingIsBlocked(PaymentPageTest.java:290)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.automationexercise.tests.PaymentPageTest#ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element found by By.cssSelector: [data-qa=&apos;name-on-card&apos;]
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+System info: os.name: &apos;Linux&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;7.0.0-1020-azure&apos;, java.version: &apos;26.0.2.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.61, fedcm:accounts: true, goog:processID: 4422, ms:edgeOptions: {debuggerAddress: localhost:41143}, msedge: {msedgedriverVersion: 158.0.4370.45 (b68f96124790..., userDataDir: /tmp/com.microsoft.Edge.sco...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:41143/devtoo..., se:cdpVersion: 158.0.4370.61, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bfbc0e2d2a133c84bbe89509f1d885e2
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.automationexercise.pages.PaymentPage.waitForVisible(PaymentPage.java:39)
+	at com.automationexercise.pages.PaymentPage.enterText(PaymentPage.java:62)
+	at com.automationexercise.pages.PaymentPage.enterCardDetails(PaymentPage.java:89)
+	at com.automationexercise.tests.PaymentPageTest.placeOrderSuccessfully(PaymentPageTest.java:72)
+	at com.automationexercise.tests.PaymentPageTest.ep4_tc317_deleteAccountAfterOrderEndsSessionCleanly(PaymentPageTest.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m18">com.automationexercise.tests.CheckoutPageTest#ep4_tc243_guestIsPromptedOnProceedToCheckout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m19">com.automationexercise.tests.CheckoutPageTest#ep4_tc244_modalNavigatesToSignupPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m20">com.automationexercise.tests.CheckoutPageTest#ep4_tc246_loggedInUserBypassesLoginModal</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m21">com.automationexercise.tests.CheckoutPageTest#ep4_tc248_emptyCartHasNoCheckoutOption</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m22">com.automationexercise.tests.CheckoutPageTest#ep4_tc249_continueOnCartClosesModalAndStaysOnCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m23">com.automationexercise.tests.CheckoutPageTest#ep4_tc250_registerDuringCheckoutKeepsCartItems</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m24">com.automationexercise.tests.CheckoutPageTest#ep4_tc257_invalidLoginDuringCheckoutShowsError</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>tc_auth_missing_user_2@gmail.com</td><td>12345678</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m25">com.automationexercise.tests.CheckoutPageTest#ep4_tc282_removingProductUpdatesCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m26">com.automationexercise.tests.PaymentPageTest#ep4_tc304_paymentFormBlocksEmptySubmission</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m27">com.automationexercise.tests.PaymentPageTest#ep4_tc305_alphabeticCardFieldsAreRejected</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m28">com.automationexercise.tests.PaymentPageTest#ep4_tc306_orderConfirmationPageDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m29">com.automationexercise.tests.PaymentPageTest#ep4_tc313_continueReturnsToHomePage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
