@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="com.automationexercise.tests.ProductsPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ep2_tc130_addProductWithEmptyQuantity"/>
+          <include name="ep2_tc080_filterProductsByKidsDress"/>
+          <include name="ep2_tc061_searchWithSpacesOnly"/>
+          <include name="ep2_tc058_verifyResultsMatchKeywordDress"/>
+          <include name="ep2_tc129_addProductWithNegativeQuantity"/>
+          <include name="ep2_tc145_submitReviewWithScriptTagsInNameField"/>
+          <include name="setUp"/>
+          <include name="ep2_tc056_searchProductUsingEnterKey"/>
+          <include name="ep2_tc055_searchWithLeadingAndTrailingSpaces"/>
+          <include name="ep2_tc128_addProductWithQuantityZero"/>
+          <include name="ep2_tc060_searchWithEmptySearchBox"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ProductsPageTest -->
+      <class name="com.automationexercise.tests.ViewCartPageTest">
+        <methods>
+          <include name="bug023_modalButtonsKeyboardAccessible"/>
+          <include name="tearDown"/>
+          <include name="bug027_decreaseQuantityByOneInCart"/>
+          <include name="bug025_rejectNegativeQuantityFromProductDetails"/>
+          <include name="bug022_modalDoesNotReappearOnBrowserBackFromCart"/>
+          <include name="bug028_wrongCartUrlShouldNotRedirectToHome"/>
+          <include name="setUp"/>
+          <include name="bug024_rejectZeroQuantityFromProductDetails"/>
+          <include name="bug021_escKeyClosesConfirmationModal"/>
+          <include name="bug029_nonExistentProductIdShouldNotRenderIncompletePage"/>
+          <include name="prepareCartScenario"/>
+          <include name="bug026_extremeQuantityHandledGracefully"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ViewCartPageTest -->
+      <class name="com.automationexercise.tests.ContactUsPageTest">
+        <methods>
+          <include name="ep5_tc356_duplicateSubscriptionRefused"/>
+          <include name="ep5_tc334_blankSubjectBlocksSubmit"/>
+          <include name="setUp"/>
+          <include name="ep5_tc336_malformedEmailBlocksSubmit"/>
+          <include name="openContactUsPage"/>
+          <include name="ep5_tc344_tooLongNameRefused"/>
+          <include name="ep5_tc341_digitsAndSymbolsInNameRefused"/>
+          <include name="ep5_tc324_specialCharactersInMessageRefused"/>
+          <include name="ep5_tc330_submitWithoutAttachment"/>
+          <include name="tearDown"/>
+          <include name="ep5_tc335_blankMessageBlocksSubmit"/>
+          <include name="ep5_tc350_whitespaceOnlyNameRefused"/>
+          <include name="ep5_tc333_blankNameBlocksSubmit"/>
+          <include name="ep5_tc434_emailWithoutTldRefused"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ContactUsPageTest -->
+      <class name="com.automationexercise.tests.SignUpPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="ep1_tc015_verifyMobileNumberFieldRejectsNonNumericCharacters"/>
+          <include name="ep1_tc005_verifySignupBlockedWhenEmailMissingComExtension"/>
+          <include name="deleteAccountCreatedByTest"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.SignUpPageTest -->
+      <class name="com.automationexercise.tests.HeaderNavigationPageTest">
+        <methods>
+          <include name="ep6_tc006_verifyAllStandardHeaderLinksArePresentForLoggedOutUser"/>
+          <include name="tearDown"/>
+          <include name="ep6_tc014_verifyClickingLinkOfPageAlreadyOpenDoesNotBreakPage"/>
+          <include name="ep6_tc056_verifyLoggedInSessionIsKeptWhileNavigatingBetweenPages"/>
+          <include name="ensureTestAccountExists"/>
+          <include name="ep6_tc041_verifyMainPagesOpenWhenTheirUrlsAreTypedDirectly"/>
+          <include name="setUp"/>
+          <include name="ep6_tc040_verifyCartPageOpensFromHeaderForGuest"/>
+          <include name="ep6_tc011_verifyNavigatingFromHomeToProductsCartAndContactUsInTurn"/>
+          <include name="ep6_tc008_verifyHeaderIsDisplayedWithSameLinksOnEveryMainPage"/>
+          <include name="ep6_tc037_verifyHeaderLinksAreReachableByKeyboardTabKey"/>
+          <include name="ep6_tc013_verifyBrowserBackAndForwardButtonsWorkAfterHeaderNavigation"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.HeaderNavigationPageTest -->
+      <class name="com.automationexercise.tests.TestCasesPageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="ep6_tc021_verifyOpeningAnotherTestCaseDoesNotHidePageContent"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.TestCasesPageTest -->
+      <class name="com.automationexercise.tests.PaymentPageTest">
+        <methods>
+          <include name="ep4_tc309_refreshAndBackDoNotResubmitPayment"/>
+          <include name="tearDown"/>
+          <include name="deleteCreatedUser"/>
+          <include name="ep4_tc299_invalidLuhnCardIsRejected"/>
+          <include name="ep4_tc307_confirmationShowsMaskedCardAndAddress"/>
+          <include name="initPage"/>
+          <include name="setUp"/>
+          <include name="ep4_tc311_directPaymentDoneUrlTamperingIsBlocked"/>
+          <include name="ep4_tc301_cardNumberAutoFormatAndBrandIcon"/>
+          <include name="ep4_tc297_expiredCardAndShortCvcAreRejected"/>
+          <include name="ep4_tc310_otherUserCannotViewConfirmationUrl"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.PaymentPageTest -->
+      <class name="com.automationexercise.tests.ResponsiveLayoutPageTest">
+        <methods>
+          <include name="ep6_tc028_verifyHamburgerToggleReplacesNavigationMenuBelow768Px"/>
+          <include name="tearDown"/>
+          <include name="ep6_tc030_verifyTappingHamburgerShowsLinksAndProductsOpensProductsPage"/>
+          <include name="ep6_tc049_verifyNavigationToggleInMobileLandscapeOrientation"/>
+          <include name="ep6_tc031_verifyTappingHamburgerAgainCollapsesNavigationLinks"/>
+          <include name="ep6_tc029_verifyLayoutSwitchAt768PxBreakpoint"/>
+          <include name="setUp"/>
+          <include name="ep6_tc050_verifyCartAndContactUsPagesAreUsableOnMobileViewport"/>
+          <include name="ep6_tc060_verifySignupLoginOpensFromMobileHamburgerMenu"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.ResponsiveLayoutPageTest -->
+      <class name="com.automationexercise.tests.HomePageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ep6_tc003_verifyCategoryAndBrandsSidebarsListTheirEntries"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.automationexercise.tests.HomePageTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
